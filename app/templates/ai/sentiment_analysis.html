@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Sentiment Analysis{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Feedback Sentiment Analysis</h1><p class="page-subtitle">Model 7: {{ data.algorithm }} • {{ data.total }} feedback messages analyzed</p></div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Positive</div><div class="kpi-value text-success">{{ data.distribution_pct.get('Positive', 0) }}%</div><div class="small text-muted-glass">{{ data.distribution.get('Positive', 0) }} entries</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Neutral</div><div class="kpi-value text-cyan">{{ data.distribution_pct.get('Neutral', 0) }}%</div><div class="small text-muted-glass">{{ data.distribution.get('Neutral', 0) }} entries</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Negative</div><div class="kpi-value text-danger">{{ data.distribution_pct.get('Negative', 0) }}%</div><div class="small text-muted-glass">{{ data.distribution.get('Negative', 0) }} entries</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Avg Compound</div><div class="kpi-value">{{ "%+.2f"|format(data.avg_score) }}</div></div></div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-4"><div class="glass-card h-100"><h6 class="mb-2">Sentiment Breakdown</h6><div class="chart-box-sm"><canvas id="sentPieChart"></canvas></div></div></div>
+  <div class="col-lg-5"><div class="glass-card h-100"><h6 class="mb-2">Monthly Sentiment Trend</h6><div class="chart-box-sm"><canvas id="sentTrendChart"></canvas></div></div></div>
+  <div class="col-lg-3">
+    <div class="glass-card h-100">
+      <h6 class="mb-3">Top Concern Terms</h6>
+      <div class="d-flex flex-wrap gap-2">
+        {% for c in data.concerns %}
+          <span class="badge-glass badge-danger">{{ c.term }} ({{ c.count }})</span>
+        {% else %}
+          <span class="text-muted-glass small">No negative concern terms found.</span>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-5">
+    <div class="glass-card h-100">
+      <h5 class="mb-3"><i class="fa-solid fa-pen-to-square text-cyan me-1"></i> Analyze New Feedback</h5>
+      <form method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="row g-2 mb-2">
+          <div class="col-6"><select name="source_type" class="form-select form-select-glass"><option>Donor</option><option>Volunteer</option></select></div>
+          <div class="col-6"><select name="category" class="form-select form-select-glass"><option>Logistics</option><option>Transparency</option><option>Communication</option><option>Distribution</option><option>Support</option></select></div>
+        </div>
+        <textarea name="message" rows="3" class="form-control form-control-glass mb-3" placeholder="Paste donor or volunteer feedback to score immediately..." required></textarea>
+        <button class="btn-cyan w-100" type="submit">Score &amp; Save Feedback</button>
+      </form>
+    </div>
+  </div>
+  <div class="col-lg-7">
+    <div class="glass-card h-100">
+      <h5 class="mb-3">Anonymized Examples</h5>
+      <div class="small fw-semibold text-success mb-2">Positive Highlights</div>
+      {% for x in data.positive_examples[:2] %}<div class="stat-pill mb-2 small">"{{ x.message }}" <span class="badge-glass badge-success ms-1">{{ x.sentiment_score }}</span></div>{% endfor %}
+      <div class="small fw-semibold text-danger mt-3 mb-2">Concerns Requiring Attention</div>
+      {% for x in data.negative_examples[:2] %}<div class="stat-pill mb-2 small">"{{ x.message }}" <span class="badge-glass badge-danger ms-1">{{ x.sentiment_score }}</span></div>{% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  const dist = {{ data.distribution|tojson }};
+  makeDoughnutChart('sentPieChart', ['Positive', 'Neutral', 'Negative'], [dist.Positive || 0, dist.Neutral || 0, dist.Negative || 0]);
+  const trend = {{ data.monthly_trend|tojson }};
+  makeLineChart('sentTrendChart', trend.map(x => x.period), [
+    { label: 'Positive', data: trend.map(x => x.Positive), borderColor: '#10B981', tension: 0.3 },
+    { label: 'Neutral', data: trend.map(x => x.Neutral), borderColor: '#38BDF8', tension: 0.3 },
+    { label: 'Negative', data: trend.map(x => x.Negative), borderColor: '#FB7185', tension: 0.3 },
+  ]);
+</script>
+{% endblock %}

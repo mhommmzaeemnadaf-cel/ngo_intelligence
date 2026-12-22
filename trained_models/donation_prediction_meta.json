@@ -1,0 +1,29 @@
+{
+  "model_key": "donation_prediction",
+  "model_name": "Donation Prediction",
+  "algorithm": "Random Forest Regression",
+  "task_type": "Regression",
+  "dataset_size": 33,
+  "train_size": 27,
+  "test_size": 6,
+  "metrics": {
+    "MAE": 534811.43,
+    "RMSE": 663350.4403,
+    "R2": 0.0586
+  },
+  "feature_importance": {
+    "tx_count": 0.3827,
+    "lag_1": 0.226,
+    "donor_count": 0.1373,
+    "rolling_3m": 0.1033,
+    "lag_2": 0.093,
+    "lag_3": 0.0388,
+    "month_sin": 0.0142,
+    "month_cos": 0.0047
+  },
+  "status": "Trained",
+  "data_source_note": "Synthetic Demonstration Dataset (seed=42) - Not proof of real-world accuracy",
+  "trained_at": "2026-12-20T06:21:03.858626",
+  "saved_at": "2026-12-20T06:21:03.882842",
+  "artifact_path": "donation_prediction.joblib"
+}

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}My Profile{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">User Profile &amp; Security</h1>
+    <p class="page-subtitle">Manage your account information and credentials</p>
+  </div>
+  <span class="badge-glass badge-cyan">{{ current_user.role_name }}</span>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-6">
+    <div class="glass-card">
+      <h5 class="mb-3"><i class="fa-regular fa-id-card text-cyan me-2"></i>Account Details</h5>
+      <form method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="action" value="update_profile">
+        <div class="mb-3">
+          <label class="form-label-glass">Full Name</label>
+          <input name="full_name" value="{{ current_user.full_name }}" class="form-control form-control-glass" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label-glass">Email (read-only)</label>
+          <input value="{{ current_user.email }}" class="form-control form-control-glass" readonly>
+        </div>
+        <div class="row g-2 mb-3">
+          <div class="col-6">
+            <label class="form-label-glass">Phone</label>
+            <input name="phone" value="{{ current_user.phone or '' }}" class="form-control form-control-glass">
+          </div>
+          <div class="col-6">
+            <label class="form-label-glass">Department</label>
+            <input name="department" value="{{ current_user.department or '' }}" class="form-control form-control-glass">
+          </div>
+        </div>
+        <button class="btn-cyan" type="submit">Save Profile</button>
+      </form>
+    </div>
+  </div>
+  <div class="col-lg-6">
+    <div class="glass-card">
+      <h5 class="mb-3"><i class="fa-solid fa-lock text-cyan me-2"></i>Change Password</h5>
+      <form method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="action" value="change_password">
+        <div class="mb-3">
+          <label class="form-label-glass">Current Password</label>
+          <input name="current_password" type="password" class="form-control form-control-glass" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label-glass">New Password (min 8 characters)</label>
+          <input name="new_password" type="password" minlength="8" class="form-control form-control-glass" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label-glass">Confirm New Password</label>
+          <input name="confirm_password" type="password" minlength="8" class="form-control form-control-glass" required>
+        </div>
+        <button class="btn-glass" type="submit">Update Password</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

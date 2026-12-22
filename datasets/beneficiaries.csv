@@ -1,0 +1,121 @@
+beneficiary_code,display_name,anonymized_id,location,family_size,primary_need,requirements_detail,urgency_level,urgency_score,assistance_count,current_status,registered_date
+BEN-0001,Household 001 (Menon Family),HH-ANON-0001,Chennai Ward 16,5,Educational materials,Requires regular educational materials assistance for 5 member(s),High,3,3,Active,2026-12-02
+BEN-0002,Household 002 (Nair Family),HH-ANON-0002,Pune Ward 13,8,Food,Requires regular food assistance for 8 member(s),Medium,2,13,Active,2025-08-08
+BEN-0003,Household 003 (Hegde Family),HH-ANON-0003,Mumbai Ward 12,4,Food,Requires regular food assistance for 4 member(s),Low,1,13,Supported,2026-11-07
+BEN-0004,Household 004 (Pillai Family),HH-ANON-0004,Mumbai Ward 17,6,Medicines,Requires regular medicines assistance for 6 member(s),Critical,4,13,Active,2026-04-19
+BEN-0005,Household 005 (Singh Family),HH-ANON-0005,Delhi Ward 2,6,Food,Requires regular food assistance for 6 member(s),Critical,4,2,Active,2026-05-03
+BEN-0006,Household 006 (Singh Family),HH-ANON-0006,Jaipur Ward 15,1,Food,Requires regular food assistance for 1 member(s),Low,1,4,Active,2026-07-01
+BEN-0007,Household 007 (Gupta Family),HH-ANON-0007,Delhi Ward 12,5,Medicines,Requires regular medicines assistance for 5 member(s),High,3,4,Supported,2024-09-13
+BEN-0008,Household 008 (Nair Family),HH-ANON-0008,Kochi Ward 14,3,Medicines,Requires regular medicines assistance for 3 member(s),Low,1,2,Active,2025-05-11
+BEN-0009,Household 009 (Hegde Family),HH-ANON-0009,Jaipur Ward 6,6,Medicines,Requires regular medicines assistance for 6 member(s),High,3,6,Active,2024-09-22
+BEN-0010,Household 010 (Deshmukh Family),HH-ANON-0010,Pune Ward 12,8,Food,Requires regular food assistance for 8 member(s),Critical,4,12,Pending Review,2024-10-30
+BEN-0011,Household 011 (Joshi Family),HH-ANON-0011,Delhi Ward 17,4,Medicines,Requires regular medicines assistance for 4 member(s),High,3,13,Pending Review,2026-02-02
+BEN-0012,Household 012 (Joshi Family),HH-ANON-0012,Bengaluru Ward 11,5,Educational materials,Requires regular educational materials assistance for 5 member(s),High,3,3,Active,2025-12-19
+BEN-0013,Household 013 (Rao Family),HH-ANON-0013,Pune Ward 10,5,Food,Requires regular food assistance for 5 member(s),Critical,4,4,Active,2026-09-04
+BEN-0014,Household 014 (Nair Family),HH-ANON-0014,Hyderabad Ward 11,5,Food,Requires regular food assistance for 5 member(s),High,3,6,Pending Review,2024-11-15
+BEN-0015,Household 015 (Hegde Family),HH-ANON-0015,Pune Ward 8,6,Clothes,Requires regular clothes assistance for 6 member(s),High,3,3,Active,2026-01-02
+BEN-0016,Household 016 (Joshi Family),HH-ANON-0016,Hyderabad Ward 2,3,Medicines,Requires regular medicines assistance for 3 member(s),Medium,2,5,Pending Review,2025-01-22
+BEN-0017,Household 017 (Singh Family),HH-ANON-0017,Hyderabad Ward 12,5,Food,Requires regular food assistance for 5 member(s),Critical,4,9,Active,2026-01-25
+BEN-0018,Household 018 (Hegde Family),HH-ANON-0018,Mumbai Ward 5,8,Medicines,Requires regular medicines assistance for 8 member(s),Critical,4,2,Active,2026-05-27
+BEN-0019,Household 019 (Patel Family),HH-ANON-0019,Jaipur Ward 11,6,Medicines,Requires regular medicines assistance for 6 member(s),Medium,2,10,Active,2025-06-06
+BEN-0020,Household 020 (Patel Family),HH-ANON-0020,Jaipur Ward 4,4,Food,Requires regular food assistance for 4 member(s),Medium,2,8,Active,2025-04-09
+BEN-0021,Household 021 (Sharma Family),HH-ANON-0021,Kochi Ward 6,2,Medicines,Requires regular medicines assistance for 2 member(s),High,3,8,Pending Review,2024-12-11
+BEN-0022,Household 022 (Rao Family),HH-ANON-0022,Chennai Ward 7,3,Educational materials,Requires regular educational materials assistance for 3 member(s),Low,1,0,Pending Review,2025-12-10
+BEN-0023,Household 023 (Iyer Family),HH-ANON-0023,Delhi Ward 7,6,Food,Requires regular food assistance for 6 member(s),Critical,4,0,Active,2025-05-12
+BEN-0024,Household 024 (Nair Family),HH-ANON-0024,Bengaluru Ward 4,2,Food,Requires regular food assistance for 2 member(s),High,3,4,Active,2026-11-28
+BEN-0025,Household 025 (Nair Family),HH-ANON-0025,Hyderabad Ward 8,3,Food,Requires regular food assistance for 3 member(s),Medium,2,0,Supported,2026-08-17
+BEN-0026,Household 026 (Verma Family),HH-ANON-0026,Bengaluru Ward 4,3,Educational materials,Requires regular educational materials assistance for 3 member(s),High,3,4,Active,2026-02-27
+BEN-0027,Household 027 (Kulkarni Family),HH-ANON-0027,Kochi Ward 8,2,Food,Requires regular food assistance for 2 member(s),Low,1,4,Active,2026-11-07
+BEN-0028,Household 028 (Hegde Family),HH-ANON-0028,Bengaluru Ward 9,4,Educational materials,Requires regular educational materials assistance for 4 member(s),Low,1,9,Active,2026-04-07
+BEN-0029,Household 029 (Pillai Family),HH-ANON-0029,Bengaluru Ward 2,4,Medicines,Requires regular medicines assistance for 4 member(s),Low,1,0,Active,2026-05-08
+BEN-0030,Household 030 (Deshmukh Family),HH-ANON-0030,Delhi Ward 1,5,Food,Requires regular food assistance for 5 member(s),Critical,4,10,Active,2024-07-16
+BEN-0031,Household 031 (Reddy Family),HH-ANON-0031,Hyderabad Ward 11,6,Medicines,Requires regular medicines assistance for 6 member(s),Critical,4,8,Supported,2026-06-27
+BEN-0032,Household 032 (Verma Family),HH-ANON-0032,Kochi Ward 14,3,Food,Requires regular food assistance for 3 member(s),High,3,3,Active,2024-10-31
+BEN-0033,Household 033 (Rao Family),HH-ANON-0033,Mumbai Ward 1,1,Educational materials,Requires regular educational materials assistance for 1 member(s),Low,1,9,Active,2025-07-21
+BEN-0034,Household 034 (Deshmukh Family),HH-ANON-0034,Pune Ward 10,1,Clothes,Requires regular clothes assistance for 1 member(s),Low,1,2,Active,2025-01-04
+BEN-0035,Household 035 (Nair Family),HH-ANON-0035,Delhi Ward 6,1,Food,Requires regular food assistance for 1 member(s),Medium,2,4,Active,2025-09-24
+BEN-0036,Household 036 (Kulkarni Family),HH-ANON-0036,Bengaluru Ward 3,2,Food,Requires regular food assistance for 2 member(s),Medium,2,4,Supported,2025-12-02
+BEN-0037,Household 037 (Gupta Family),HH-ANON-0037,Hyderabad Ward 1,6,Food,Requires regular food assistance for 6 member(s),High,3,9,Active,2026-09-21
+BEN-0038,Household 038 (Singh Family),HH-ANON-0038,Bengaluru Ward 8,3,Food,Requires regular food assistance for 3 member(s),Medium,2,11,Active,2026-06-20
+BEN-0039,Household 039 (Menon Family),HH-ANON-0039,Hyderabad Ward 16,4,Medicines,Requires regular medicines assistance for 4 member(s),High,3,12,Pending Review,2025-04-18
+BEN-0040,Household 040 (Patel Family),HH-ANON-0040,Mumbai Ward 1,6,Food,Requires regular food assistance for 6 member(s),High,3,7,Active,2026-01-25
+BEN-0041,Household 041 (Iyer Family),HH-ANON-0041,Kochi Ward 10,4,Clothes,Requires regular clothes assistance for 4 member(s),Low,1,10,Active,2026-10-04
+BEN-0042,Household 042 (Gupta Family),HH-ANON-0042,Delhi Ward 12,1,Medicines,Requires regular medicines assistance for 1 member(s),Medium,2,2,Supported,2025-01-11
+BEN-0043,Household 043 (Gupta Family),HH-ANON-0043,Kochi Ward 15,6,Clothes,Requires regular clothes assistance for 6 member(s),High,3,0,Supported,2025-03-30
+BEN-0044,Household 044 (Bhat Family),HH-ANON-0044,Kochi Ward 4,7,Medicines,Requires regular medicines assistance for 7 member(s),High,3,11,Active,2025-08-12
+BEN-0045,Household 045 (Reddy Family),HH-ANON-0045,Mumbai Ward 7,2,Food,Requires regular food assistance for 2 member(s),Medium,2,3,Active,2025-09-29
+BEN-0046,Household 046 (Reddy Family),HH-ANON-0046,Delhi Ward 15,8,Food,Requires regular food assistance for 8 member(s),High,3,5,Supported,2025-06-28
+BEN-0047,Household 047 (Kulkarni Family),HH-ANON-0047,Chennai Ward 2,4,Medicines,Requires regular medicines assistance for 4 member(s),High,3,13,Active,2026-09-12
+BEN-0048,Household 048 (Patel Family),HH-ANON-0048,Delhi Ward 2,3,Medicines,Requires regular medicines assistance for 3 member(s),High,3,2,Active,2024-08-01
+BEN-0049,Household 049 (Nair Family),HH-ANON-0049,Pune Ward 11,4,Medicines,Requires regular medicines assistance for 4 member(s),Low,1,5,Active,2026-11-27
+BEN-0050,Household 050 (Reddy Family),HH-ANON-0050,Mumbai Ward 4,5,Food,Requires regular food assistance for 5 member(s),Critical,4,8,Active,2024-08-10
+BEN-0051,Household 051 (Pillai Family),HH-ANON-0051,Mumbai Ward 15,6,Food,Requires regular food assistance for 6 member(s),High,3,2,Active,2024-12-26
+BEN-0052,Household 052 (Deshmukh Family),HH-ANON-0052,Hyderabad Ward 10,5,Clothes,Requires regular clothes assistance for 5 member(s),Low,1,8,Active,2025-02-16
+BEN-0053,Household 053 (Iyer Family),HH-ANON-0053,Delhi Ward 3,2,Food,Requires regular food assistance for 2 member(s),Medium,2,13,Active,2024-08-16
+BEN-0054,Household 054 (Sharma Family),HH-ANON-0054,Kochi Ward 5,4,Clothes,Requires regular clothes assistance for 4 member(s),Medium,2,12,Pending Review,2025-01-14
+BEN-0055,Household 055 (Kulkarni Family),HH-ANON-0055,Bengaluru Ward 17,8,Educational materials,Requires regular educational materials assistance for 8 member(s),Medium,2,8,Pending Review,2026-02-06
+BEN-0056,Household 056 (Nair Family),HH-ANON-0056,Kochi Ward 13,3,Educational materials,Requires regular educational materials assistance for 3 member(s),Low,1,12,Active,2026-03-07
+BEN-0057,Household 057 (Gupta Family),HH-ANON-0057,Jaipur Ward 15,4,Food,Requires regular food assistance for 4 member(s),High,3,8,Pending Review,2025-02-08
+BEN-0058,Household 058 (Gupta Family),HH-ANON-0058,Jaipur Ward 1,1,Educational materials,Requires regular educational materials assistance for 1 member(s),Low,1,0,Supported,2025-03-09
+BEN-0059,Household 059 (Verma Family),HH-ANON-0059,Pune Ward 2,5,Food,Requires regular food assistance for 5 member(s),High,3,7,Supported,2024-11-15
+BEN-0060,Household 060 (Sharma Family),HH-ANON-0060,Mumbai Ward 7,3,Food,Requires regular food assistance for 3 member(s),High,3,1,Active,2025-02-28
+BEN-0061,Household 061 (Kulkarni Family),HH-ANON-0061,Delhi Ward 14,2,Medicines,Requires regular medicines assistance for 2 member(s),Medium,2,3,Active,2026-11-24
+BEN-0062,Household 062 (Nair Family),HH-ANON-0062,Mumbai Ward 5,7,Educational materials,Requires regular educational materials assistance for 7 member(s),High,3,1,Supported,2024-12-31
+BEN-0063,Household 063 (Pillai Family),HH-ANON-0063,Bengaluru Ward 17,5,Clothes,Requires regular clothes assistance for 5 member(s),Medium,2,13,Active,2026-03-21
+BEN-0064,Household 064 (Singh Family),HH-ANON-0064,Kochi Ward 7,3,Food,Requires regular food assistance for 3 member(s),High,3,8,Active,2026-06-09
+BEN-0065,Household 065 (Verma Family),HH-ANON-0065,Hyderabad Ward 7,1,Clothes,Requires regular clothes assistance for 1 member(s),Low,1,6,Supported,2024-11-23
+BEN-0066,Household 066 (Sharma Family),HH-ANON-0066,Kochi Ward 7,7,Educational materials,Requires regular educational materials assistance for 7 member(s),Medium,2,0,Pending Review,2025-08-08
+BEN-0067,Household 067 (Reddy Family),HH-ANON-0067,Pune Ward 9,3,Educational materials,Requires regular educational materials assistance for 3 member(s),Medium,2,2,Supported,2025-06-22
+BEN-0068,Household 068 (Reddy Family),HH-ANON-0068,Hyderabad Ward 14,3,Medicines,Requires regular medicines assistance for 3 member(s),Medium,2,2,Supported,2024-08-28
+BEN-0069,Household 069 (Sharma Family),HH-ANON-0069,Pune Ward 14,1,Medicines,Requires regular medicines assistance for 1 member(s),Medium,2,1,Supported,2025-08-23
+BEN-0070,Household 070 (Menon Family),HH-ANON-0070,Bengaluru Ward 10,6,Food,Requires regular food assistance for 6 member(s),Critical,4,3,Active,2025-02-09
+BEN-0071,Household 071 (Nair Family),HH-ANON-0071,Hyderabad Ward 16,3,Food,Requires regular food assistance for 3 member(s),Medium,2,2,Supported,2026-09-26
+BEN-0072,Household 072 (Pillai Family),HH-ANON-0072,Hyderabad Ward 2,6,Educational materials,Requires regular educational materials assistance for 6 member(s),High,3,11,Pending Review,2026-02-07
+BEN-0073,Household 073 (Menon Family),HH-ANON-0073,Pune Ward 11,4,Food,Requires regular food assistance for 4 member(s),Medium,2,10,Active,2026-04-17
+BEN-0074,Household 074 (Singh Family),HH-ANON-0074,Mumbai Ward 4,7,Food,Requires regular food assistance for 7 member(s),Critical,4,12,Pending Review,2025-11-22
+BEN-0075,Household 075 (Sharma Family),HH-ANON-0075,Bengaluru Ward 6,6,Food,Requires regular food assistance for 6 member(s),Critical,4,9,Active,2026-04-09
+BEN-0076,Household 076 (Hegde Family),HH-ANON-0076,Hyderabad Ward 12,5,Medicines,Requires regular medicines assistance for 5 member(s),Critical,4,4,Pending Review,2025-10-18
+BEN-0077,Household 077 (Singh Family),HH-ANON-0077,Delhi Ward 14,5,Food,Requires regular food assistance for 5 member(s),High,3,6,Pending Review,2025-08-25
+BEN-0078,Household 078 (Iyer Family),HH-ANON-0078,Jaipur Ward 12,8,Food,Requires regular food assistance for 8 member(s),High,3,1,Active,2026-05-31
+BEN-0079,Household 079 (Bhat Family),HH-ANON-0079,Hyderabad Ward 12,1,Food,Requires regular food assistance for 1 member(s),Medium,2,13,Active,2024-10-24
+BEN-0080,Household 080 (Nair Family),HH-ANON-0080,Pune Ward 1,8,Clothes,Requires regular clothes assistance for 8 member(s),High,3,7,Active,2025-03-07
+BEN-0081,Household 081 (Rao Family),HH-ANON-0081,Mumbai Ward 12,3,Educational materials,Requires regular educational materials assistance for 3 member(s),Low,1,10,Supported,2025-03-07
+BEN-0082,Household 082 (Singh Family),HH-ANON-0082,Hyderabad Ward 5,5,Medicines,Requires regular medicines assistance for 5 member(s),Medium,2,9,Active,2026-12-08
+BEN-0083,Household 083 (Menon Family),HH-ANON-0083,Hyderabad Ward 6,5,Food,Requires regular food assistance for 5 member(s),High,3,10,Pending Review,2024-08-26
+BEN-0084,Household 084 (Singh Family),HH-ANON-0084,Kochi Ward 15,7,Educational materials,Requires regular educational materials assistance for 7 member(s),High,3,0,Active,2025-08-22
+BEN-0085,Household 085 (Pillai Family),HH-ANON-0085,Delhi Ward 13,3,Food,Requires regular food assistance for 3 member(s),High,3,4,Supported,2026-06-23
+BEN-0086,Household 086 (Singh Family),HH-ANON-0086,Kochi Ward 9,7,Clothes,Requires regular clothes assistance for 7 member(s),Medium,2,8,Pending Review,2025-08-24
+BEN-0087,Household 087 (Sharma Family),HH-ANON-0087,Bengaluru Ward 7,6,Food,Requires regular food assistance for 6 member(s),High,3,2,Pending Review,2026-10-09
+BEN-0088,Household 088 (Sharma Family),HH-ANON-0088,Hyderabad Ward 14,8,Food,Requires regular food assistance for 8 member(s),Low,1,13,Active,2026-07-03
+BEN-0089,Household 089 (Joshi Family),HH-ANON-0089,Delhi Ward 15,7,Clothes,Requires regular clothes assistance for 7 member(s),Low,1,2,Active,2025-01-06
+BEN-0090,Household 090 (Bhat Family),HH-ANON-0090,Delhi Ward 14,1,Food,Requires regular food assistance for 1 member(s),Medium,2,1,Pending Review,2025-10-01
+BEN-0091,Household 091 (Deshmukh Family),HH-ANON-0091,Kochi Ward 12,5,Medicines,Requires regular medicines assistance for 5 member(s),High,3,1,Pending Review,2025-04-04
+BEN-0092,Household 092 (Nair Family),HH-ANON-0092,Delhi Ward 2,1,Educational materials,Requires regular educational materials assistance for 1 member(s),Medium,2,5,Supported,2026-03-19
+BEN-0093,Household 093 (Singh Family),HH-ANON-0093,Chennai Ward 16,6,Medicines,Requires regular medicines assistance for 6 member(s),High,3,6,Active,2026-04-22
+BEN-0094,Household 094 (Sharma Family),HH-ANON-0094,Kochi Ward 16,7,Clothes,Requires regular clothes assistance for 7 member(s),Medium,2,0,Supported,2025-03-07
+BEN-0095,Household 095 (Verma Family),HH-ANON-0095,Bengaluru Ward 16,1,Food,Requires regular food assistance for 1 member(s),Medium,2,4,Active,2025-10-26
+BEN-0096,Household 096 (Pillai Family),HH-ANON-0096,Pune Ward 6,1,Educational materials,Requires regular educational materials assistance for 1 member(s),Low,1,0,Pending Review,2026-03-28
+BEN-0097,Household 097 (Kulkarni Family),HH-ANON-0097,Bengaluru Ward 6,1,Food,Requires regular food assistance for 1 member(s),Low,1,0,Active,2025-03-23
+BEN-0098,Household 098 (Joshi Family),HH-ANON-0098,Hyderabad Ward 9,4,Food,Requires regular food assistance for 4 member(s),Low,1,1,Active,2026-04-19
+BEN-0099,Household 099 (Hegde Family),HH-ANON-0099,Pune Ward 16,5,Educational materials,Requires regular educational materials assistance for 5 member(s),High,3,7,Supported,2026-04-09
+BEN-0100,Household 100 (Pillai Family),HH-ANON-0100,Kochi Ward 10,2,Food,Requires regular food assistance for 2 member(s),High,3,12,Active,2024-07-08
+BEN-0101,Household 101 (Kulkarni Family),HH-ANON-0101,Pune Ward 7,4,Medicines,Requires regular medicines assistance for 4 member(s),Critical,4,4,Active,2026-01-16
+BEN-0102,Household 102 (Patel Family),HH-ANON-0102,Pune Ward 12,6,Food,Requires regular food assistance for 6 member(s),Critical,4,9,Active,2025-04-18
+BEN-0103,Household 103 (Hegde Family),HH-ANON-0103,Hyderabad Ward 12,6,Medicines,Requires regular medicines assistance for 6 member(s),High,3,10,Active,2026-02-02
+BEN-0104,Household 104 (Hegde Family),HH-ANON-0104,Bengaluru Ward 16,8,Clothes,Requires regular clothes assistance for 8 member(s),Critical,4,2,Pending Review,2026-02-15
+BEN-0105,Household 105 (Hegde Family),HH-ANON-0105,Bengaluru Ward 9,1,Food,Requires regular food assistance for 1 member(s),Medium,2,10,Active,2025-06-26
+BEN-0106,Household 106 (Singh Family),HH-ANON-0106,Mumbai Ward 2,8,Clothes,Requires regular clothes assistance for 8 member(s),High,3,3,Pending Review,2025-04-30
+BEN-0107,Household 107 (Menon Family),HH-ANON-0107,Pune Ward 17,5,Clothes,Requires regular clothes assistance for 5 member(s),Medium,2,5,Active,2026-06-16
+BEN-0108,Household 108 (Kulkarni Family),HH-ANON-0108,Delhi Ward 16,8,Clothes,Requires regular clothes assistance for 8 member(s),Low,1,10,Active,2025-09-04
+BEN-0109,Household 109 (Verma Family),HH-ANON-0109,Delhi Ward 17,2,Clothes,Requires regular clothes assistance for 2 member(s),Medium,2,0,Active,2024-09-22
+BEN-0110,Household 110 (Verma Family),HH-ANON-0110,Kochi Ward 3,6,Clothes,Requires regular clothes assistance for 6 member(s),High,3,2,Active,2025-09-24
+BEN-0111,Household 111 (Kulkarni Family),HH-ANON-0111,Mumbai Ward 17,5,Medicines,Requires regular medicines assistance for 5 member(s),High,3,11,Pending Review,2025-06-24
+BEN-0112,Household 112 (Gupta Family),HH-ANON-0112,Pune Ward 7,8,Educational materials,Requires regular educational materials assistance for 8 member(s),High,3,8,Active,2026-02-03
+BEN-0113,Household 113 (Gupta Family),HH-ANON-0113,Bengaluru Ward 8,3,Medicines,Requires regular medicines assistance for 3 member(s),Medium,2,1,Active,2026-11-03
+BEN-0114,Household 114 (Bhat Family),HH-ANON-0114,Delhi Ward 13,1,Medicines,Requires regular medicines assistance for 1 member(s),High,3,4,Pending Review,2026-11-17
+BEN-0115,Household 115 (Nair Family),HH-ANON-0115,Bengaluru Ward 12,2,Clothes,Requires regular clothes assistance for 2 member(s),Medium,2,7,Active,2025-03-26
+BEN-0116,Household 116 (Sharma Family),HH-ANON-0116,Pune Ward 4,8,Food,Requires regular food assistance for 8 member(s),Medium,2,1,Active,2025-03-11
+BEN-0117,Household 117 (Singh Family),HH-ANON-0117,Delhi Ward 8,3,Food,Requires regular food assistance for 3 member(s),High,3,0,Pending Review,2026-06-22
+BEN-0118,Household 118 (Nair Family),HH-ANON-0118,Hyderabad Ward 1,6,Food,Requires regular food assistance for 6 member(s),High,3,4,Pending Review,2025-10-26
+BEN-0119,Household 119 (Deshmukh Family),HH-ANON-0119,Mumbai Ward 7,7,Medicines,Requires regular medicines assistance for 7 member(s),Medium,2,13,Supported,2025-12-28
+BEN-0120,Household 120 (Iyer Family),HH-ANON-0120,Mumbai Ward 7,4,Food,Requires regular food assistance for 4 member(s),High,3,9,Active,2026-08-22

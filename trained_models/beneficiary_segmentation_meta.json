@@ -1,0 +1,23 @@
+{
+  "model_key": "beneficiary_segmentation",
+  "model_name": "Beneficiary Segmentation",
+  "algorithm": "K-Means Clustering",
+  "task_type": "Clustering",
+  "dataset_size": 120,
+  "metrics": {
+    "silhouette_score": 0.2884,
+    "n_clusters": 4,
+    "inertia": 217.9769
+  },
+  "feature_importance": {
+    "family_size": 0.25,
+    "urgency_score": 0.25,
+    "assistance_count": 0.25,
+    "need_weight": 0.25
+  },
+  "status": "Trained",
+  "data_source_note": "Synthetic Demonstration Dataset (seed=42) - Not proof of real-world accuracy",
+  "trained_at": "2026-12-20T06:21:05.050552",
+  "saved_at": "2026-12-20T06:21:05.051304",
+  "artifact_path": "beneficiary_segmentation.joblib"
+}

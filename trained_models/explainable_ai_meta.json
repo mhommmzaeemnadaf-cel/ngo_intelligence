@@ -1,0 +1,27 @@
+{
+  "model_key": "explainable_ai",
+  "model_name": "Explainable AI (SHAP)",
+  "algorithm": "SHAP Tree/Linear Explainer",
+  "task_type": "Interpretability",
+  "dataset_size": 13,
+  "metrics": {
+    "shap_installed": 1,
+    "models_explained": 3,
+    "top_donation_driver": "tx_count"
+  },
+  "feature_importance": {
+    "tx_count": 445417.2757,
+    "lag_1": 269235.4584,
+    "donor_count": 177380.632,
+    "rolling_3m": 130381.8493,
+    "lag_2": 128193.4535,
+    "lag_3": 51101.6172,
+    "month_sin": 18137.9603,
+    "month_cos": 10731.2427
+  },
+  "status": "Trained",
+  "data_source_note": "Synthetic Demonstration Dataset (seed=42) - Not proof of real-world accuracy",
+  "trained_at": "2026-12-20T06:21:05.571190",
+  "saved_at": "2026-12-20T06:21:05.571384",
+  "artifact_path": "explainable_ai.joblib"
+}

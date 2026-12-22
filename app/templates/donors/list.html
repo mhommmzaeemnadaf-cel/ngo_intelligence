@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block title %}Donors{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Donor Management</h1><p class="page-subtitle">Profiles, contribution analytics &amp; ML segment tags</p></div>
+  <a href="{{ url_for('donors.add_donor') }}" class="btn-cyan"><i class="fa-solid fa-user-plus me-1"></i> Register Donor</a>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-6"><div class="glass-card"><h6 class="mb-2">Donors by AI Segment</h6><div class="chart-box-sm"><canvas id="donorSegChart"></canvas></div></div></div>
+  <div class="col-lg-6"><div class="glass-card"><h6 class="mb-2">Total Contributions by Donor Type (INR)</h6><div class="chart-box-sm"><canvas id="donorTypeChart"></canvas></div></div></div>
+</div>
+
+<div class="glass-card mb-3 py-3">
+  <form class="row g-2 align-items-end" method="get">
+    <div class="col-md-5"><label class="form-label-glass">Search</label><input name="q" value="{{ filters.q }}" class="form-control form-control-glass" placeholder="Name, code, city, email..."></div>
+    <div class="col-md-3"><label class="form-label-glass">Segment</label>
+      <select name="segment" class="form-select form-select-glass"><option value="">All Segments</option>{% for s in ['High-value','Regular','Occasional','New','Inactive'] %}<option value="{{ s }}" {% if filters.segment == s %}selected{% endif %}>{{ s }}</option>{% endfor %}</select>
+    </div>
+    <div class="col-md-2"><label class="form-label-glass">Type</label>
+      <select name="donor_type" class="form-select form-select-glass"><option value="">All</option>{% for t in ['Individual','Corporate','Foundation','Community Group'] %}<option value="{{ t }}" {% if filters.donor_type == t %}selected{% endif %}>{{ t }}</option>{% endfor %}</select>
+    </div>
+    <div class="col-md-2"><button class="btn-cyan w-100" type="submit">Filter</button></div>
+  </form>
+</div>
+
+<div class="glass-card">
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Code</th><th>Name</th><th>Type</th><th>City</th><th>Donations</th><th>Total Contributed</th><th>Segment</th><th>Retention Prob.</th></tr></thead>
+      <tbody>
+        {% for d in donors %}
+          <tr>
+            <td><span class="text-cyan small">{{ d.donor_code }}</span></td>
+            <td><a href="{{ url_for('donors.detail', donor_id=d.id) }}" class="fw-semibold">{{ d.full_name }}</a></td>
+            <td>{{ d.donor_type }}</td>
+            <td class="text-muted-glass">{{ d.city or '-' }}</td>
+            <td>{{ d.donation_count }}</td>
+            <td class="fw-semibold">{{ d.total_contributed|inr }}</td>
+            <td><span class="badge-glass badge-{{ 'cyan' if d.segment_label == 'High-value' else ('success' if d.segment_label == 'Regular' else ('danger' if d.segment_label == 'Inactive' else 'blue')) }}">{{ d.segment_label }}</span></td>
+            <td>{% if d.retention_probability is not none %}{{ "%.0f"|format(d.retention_probability * 100) }}%{% else %}-{% endif %}</td>
+          </tr>
+        {% else %}
+          <tr><td colspan="8" class="text-center text-muted-glass py-4">No donors found.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if pagination.pages > 1 %}
+  <div class="d-flex justify-content-between mt-3">
+    <small class="text-muted-glass">Page {{ pagination.page }} of {{ pagination.pages }}</small>
+    <div class="d-flex gap-2">
+      {% if pagination.has_prev %}<a class="btn-glass py-1 px-3" href="{{ url_for('donors.list_donors', page=pagination.prev_num, q=filters.q, segment=filters.segment) }}">Prev</a>{% endif %}
+      {% if pagination.has_next %}<a class="btn-glass py-1 px-3" href="{{ url_for('donors.list_donors', page=pagination.next_num, q=filters.q, segment=filters.segment) }}">Next</a>{% endif %}
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  const segChart = {{ seg_chart|tojson }};
+  const typeChart = {{ type_chart|tojson }};
+  makeDoughnutChart('donorSegChart', segChart.labels, segChart.values);
+  makeBarChart('donorTypeChart', typeChart.labels, typeChart.values, 'INR', false, '#00E5FF');
+</script>
+{% endblock %}

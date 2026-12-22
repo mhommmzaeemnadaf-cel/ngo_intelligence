@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Donations{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">Donation Management</h1>
+    <p class="page-subtitle">Filtered total (non-cancelled): <strong class="text-cyan">{{ total_filtered|inr }}</strong></p>
+  </div>
+  <div class="d-flex gap-2">
+    <a href="{{ url_for('donations.export_csv') }}" class="btn-glass"><i class="fa-solid fa-download me-1"></i> Export CSV</a>
+    <a href="{{ url_for('donations.add_donation') }}" class="btn-cyan"><i class="fa-solid fa-plus me-1"></i> Add Donation</a>
+  </div>
+</div>
+
+<div class="glass-card mb-3 py-3">
+  <form class="row g-2 align-items-end" method="get">
+    <div class="col-md-4"><label class="form-label-glass">Search</label><input name="q" value="{{ filters.q }}" class="form-control form-control-glass" placeholder="Receipt, donor, description..."></div>
+    <div class="col-md-3"><label class="form-label-glass">Category</label>
+      <select name="category" class="form-select form-select-glass"><option value="">All Categories</option>{% for c in categories %}<option value="{{ c }}" {% if filters.category == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select>
+    </div>
+    <div class="col-md-2"><label class="form-label-glass">Status</label>
+      <select name="status" class="form-select form-select-glass"><option value="">All</option>{% for s in statuses %}<option value="{{ s }}" {% if filters.status == s %}selected{% endif %}>{{ s }}</option>{% endfor %}</select>
+    </div>
+    <div class="col-md-1">
+      <label class="form-check-label small text-muted-glass d-flex align-items-center gap-1 mb-2"><input type="checkbox" name="anomaly" value="1" class="form-check-input mt-0" {% if filters.anomaly %}checked{% endif %}> Flagged</label>
+    </div>
+    <div class="col-md-2 d-flex gap-2"><button class="btn-cyan w-100" type="submit">Filter</button><a href="{{ url_for('donations.list_donations') }}" class="btn-glass">Reset</a></div>
+  </form>
+</div>
+
+<div class="glass-card">
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Receipt</th><th>Date</th><th>Donor</th><th>Category</th><th>Amount</th><th>Qty</th><th>Method</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody>
+        {% for d in donations %}
+          <tr>
+            <td><a href="{{ url_for('donations.receipt', donation_id=d.id) }}" class="fw-semibold">{{ d.receipt_number }}</a></td>
+            <td>{{ d.donation_date.isoformat() }}</td>
+            <td>{% if d.donor %}<a href="{{ url_for('donors.detail', donor_id=d.donor.id) }}">{{ d.donor.full_name }}</a>{% endif %}</td>
+            <td><span class="badge-glass badge-blue">{{ d.category }}</span></td>
+            <td class="fw-semibold">{{ d.amount|inr }}</td>
+            <td>{{ "{:,.1f}".format(d.quantity) }} {{ d.unit }}</td>
+            <td class="text-muted-glass small">{{ d.payment_method }}</td>
+            <td>
+              {% if d.is_anomaly %}<span class="badge-glass badge-warning" title="{{ d.anomaly_reason }}"><i class="fa-solid fa-flag"></i> Review</span>
+              {% else %}<span class="badge-glass badge-{{ 'success' if d.status in ['Completed', 'Verified'] else ('danger' if d.status == 'Cancelled' else 'muted') }}">{{ d.status }}</span>{% endif %}
+            </td>
+            <td class="d-flex gap-1">
+              <a href="{{ url_for('donations.receipt', donation_id=d.id) }}" class="btn-glass py-1 px-2" title="Receipt"><i class="fa-solid fa-receipt"></i></a>
+              <a href="{{ url_for('donations.edit_donation', donation_id=d.id) }}" class="btn-glass py-1 px-2" title="Edit"><i class="fa-solid fa-pen"></i></a>
+              {% if current_user.has_permission('delete_records') %}
+              <form method="post" action="{{ url_for('donations.delete_donation', donation_id=d.id) }}" data-confirm="Delete donation {{ d.receipt_number }}?">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <button class="btn-danger-glass py-1 px-2" type="submit" title="Delete"><i class="fa-solid fa-trash"></i></button>
+              </form>
+              {% endif %}
+            </td>
+          </tr>
+        {% else %}
+          <tr><td colspan="9" class="text-center text-muted-glass py-4">No donations match your filter.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if pagination.pages > 1 %}
+  <div class="d-flex justify-content-between align-items-center mt-3">
+    <small class="text-muted-glass">Page {{ pagination.page }} of {{ pagination.pages }} ({{ pagination.total }} records)</small>
+    <div class="d-flex gap-2">
+      {% if pagination.has_prev %}<a class="btn-glass py-1 px-3" href="{{ url_for('donations.list_donations', page=pagination.prev_num, q=filters.q, category=filters.category, status=filters.status) }}">Prev</a>{% endif %}
+      {% if pagination.has_next %}<a class="btn-glass py-1 px-3" href="{{ url_for('donations.list_donations', page=pagination.next_num, q=filters.q, category=filters.category, status=filters.status) }}">Next</a>{% endif %}
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

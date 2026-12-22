@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Resource Optimization{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Smart Resource Allocation</h1><p class="page-subtitle">Model 9: {{ data.algorithm }} • Requires administrator approval before dispatching</p></div>
+  <form method="get" class="d-flex gap-2 flex-wrap">
+    <select name="category" class="form-select form-select-glass" style="width:170px">
+      {% for c in categories %}<option value="{{ c }}" {% if selected_category == c %}selected{% endif %}>{{ c }}</option>{% endfor %}
+    </select>
+    <input name="capacity" type="number" step="1" min="1" value="{{ capacity }}" placeholder="Max dispatch cap" class="form-control form-control-glass" style="width:160px">
+    <button class="btn-cyan" type="submit">Optimize</button>
+  </form>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Available Stock</div><div class="kpi-value">{{ data.available_stock }}</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Total Requested</div><div class="kpi-value">{{ data.total_requested }}</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">LP Allocated</div><div class="kpi-value text-cyan">{{ data.total_allocated }}</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Demand Coverage</div><div class="kpi-value text-success">{{ data.coverage_pct }}%</div></div></div>
+</div>
+
+<div class="glass-card">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h5 class="mb-0">Optimal Allocation Proposal — {{ data.category }}</h5>
+    <span class="badge-glass badge-cyan">{{ data.status }}</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Request</th><th>Beneficiary (Anon)</th><th>Urgency</th><th>Family</th><th>Requested</th><th>Allocated</th><th>Fulfillment</th><th>Action</th></tr></thead>
+      <tbody>
+        {% for a in data.allocations %}
+          <tr>
+            <td class="text-cyan">{{ a.request_code }}</td>
+            <td>{{ a.anonymized_id }}</td>
+            <td><span class="badge-glass badge-{{ 'danger' if a.urgency_level == 'Critical' else ('warning' if a.urgency_level == 'High' else 'cyan') }}">{{ a.urgency_level }}</span></td>
+            <td>{{ a.family_size }}</td>
+            <td>{{ a.quantity_requested }} {{ a.unit }}</td>
+            <td class="fw-bold text-cyan">{{ a.quantity_allocated }} {{ a.unit }}</td>
+            <td>{{ a.fulfillment_pct }}%</td>
+            <td>
+              {% if a.request_id and a.quantity_allocated > 0 and current_user.has_permission('distributions') %}
+                <form method="post" action="{{ url_for('distributions.approve_ai_allocation') }}">
+                  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                  <input type="hidden" name="request_id" value="{{ a.request_id }}">
+                  <input type="hidden" name="category" value="{{ data.category }}">
+                  <input type="hidden" name="quantity_allocated" value="{{ a.quantity_allocated }}">
+                  <button class="btn-cyan py-1 px-2" type="submit" style="font-size:12px">Approve</button>
+                </form>
+              {% else %}
+                <span class="small text-muted-glass">{{ 'Preview only' if not a.request_id else '-' }}</span>
+              {% endif %}
+            </td>
+          </tr>
+        {% else %}
+          <tr><td colspan="8" class="text-center text-muted-glass py-4">No requests available for optimization in this category.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

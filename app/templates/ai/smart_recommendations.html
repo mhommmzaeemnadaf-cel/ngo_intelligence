@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Smart Recommendations{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Smart Donation Recommendations</h1><p class="page-subtitle">Model 8: {{ data.algorithm }} • Balances inventory gaps, beneficiary demand &amp; donor preference</p></div>
+  <form method="get" class="d-flex gap-2 align-items-center">
+    <select name="preferred" class="form-select form-select-glass" onchange="this.form.submit()" style="width:210px">
+      <option value="">All Donor Preferences</option>
+      {% for c in categories %}<option value="{{ c }}" {% if data.preferred_category == c %}selected{% endif %}>Donor prefers: {{ c }}</option>{% endfor %}
+    </select>
+  </form>
+</div>
+
+<div class="row g-3">
+  {% for r in data.recommendations %}
+    <div class="col-lg-4 col-md-6">
+      <div class="glass-card h-100">
+        <div class="d-flex justify-content-between align-items-start mb-2">
+          <h5 class="mb-0">{{ r.category }}</h5>
+          <span class="badge-glass badge-{{ 'danger' if r.priority == 'Critical' else ('warning' if r.priority == 'High' else 'cyan') }}">{{ r.priority }}</span>
+        </div>
+        <div class="kpi-value text-cyan">{{ r.score }} <span class="fs-6 text-muted-glass">/ 100</span></div>
+        <div class="progress-glass mb-3"><div class="bar" style="width:{{ [r.score, 100]|min }}%"></div></div>
+        <div class="small text-muted-glass mb-2">Stock: <strong>{{ r.stock_qty }}</strong> • Min: {{ r.min_stock_total }} • Households: {{ r.beneficiary_count }}</div>
+        <ul class="small text-light ps-3 mb-0">
+          {% for reason in r.reasons %}<li>{{ reason }}</li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+{% endblock %}

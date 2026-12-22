@@ -1,0 +1,43 @@
+# NGO Intelligence - Python Dependencies
+# Core Web Framework
+Flask>=2.3.3,<3.2
+Flask-SQLAlchemy>=3.0.5,<3.2
+Flask-Login>=0.6.2
+Flask-WTF>=1.1.1
+Flask-Migrate>=4.0.4
+WTForms>=3.0.1
+Werkzeug>=2.3.7,<3.2
+python-dotenv>=1.0.0
+email-validator>=2.0.0
+
+# Database (MySQL Primary)
+PyMySQL>=1.1.0
+cryptography>=41.0.0
+SQLAlchemy>=2.0.19
+
+# Data Science & Machine Learning
+numpy>=1.24.0,<2.0
+pandas>=2.0.0,<2.3
+scipy>=1.10.0
+scikit-learn>=1.3.0
+xgboost>=1.7.6
+joblib>=1.3.0
+
+# NLP & Sentiment Analysis
+nltk>=3.8.1
+vaderSentiment>=3.3.2
+# Optional transformer backend (install if needed for heavy transformer inference):
+# transformers>=4.35.0
+# torch>=2.0.0
+
+# Explainable AI
+shap>=0.42.1
+
+# Offline Visualization & PDF Reports
+matplotlib>=3.7.0
+seaborn>=0.12.2
+reportlab>=4.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-flask>=1.2.0

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}{{ beneficiary.public_label(anonymize) }}{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">{{ beneficiary.public_label(anonymize) }}</h1><p class="page-subtitle">{{ beneficiary.location }} • Family of {{ beneficiary.family_size }} • Urgency: {{ beneficiary.urgency_level }}</p></div>
+  <div class="d-flex gap-2"><a href="{{ url_for('beneficiaries.edit_beneficiary', ben_id=beneficiary.id) }}" class="btn-glass">Edit</a><a href="{{ url_for('beneficiaries.list_beneficiaries') }}" class="btn-glass">← Back</a></div>
+</div>
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="glass-card">
+      <h5 class="mb-3">Submit Resource Request</h5>
+      <form method="post" action="{{ url_for('beneficiaries.add_request', ben_id=beneficiary.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="mb-2"><label class="form-label-glass">Category</label><select name="category" class="form-select form-select-glass">{% for c in categories %}<option value="{{ c }}" {% if c == beneficiary.primary_need %}selected{% endif %}>{{ c }}</option>{% endfor %}</select></div>
+        <div class="row g-2 mb-2">
+          <div class="col-6"><label class="form-label-glass">Quantity</label><input name="quantity_requested" type="number" step="0.5" min="1" value="15" class="form-control form-control-glass" required></div>
+          <div class="col-6"><label class="form-label-glass">Unit</label><input name="unit" value="kg" class="form-control form-control-glass"></div>
+        </div>
+        <div class="mb-2"><label class="form-label-glass">Urgency</label><select name="urgency_level" class="form-select form-select-glass">{% for u in ['Low','Medium','High','Critical'] %}<option value="{{ u }}" {% if u == beneficiary.urgency_level %}selected{% endif %}>{{ u }}</option>{% endfor %}</select></div>
+        <div class="mb-3"><label class="form-label-glass">Notes</label><textarea name="notes" rows="2" class="form-control form-control-glass"></textarea></div>
+        <button class="btn-cyan w-100" type="submit">Create Request</button>
+      </form>
+    </div>
+  </div>
+  <div class="col-lg-8">
+    <div class="glass-card mb-3">
+      <h5 class="mb-3">Requests</h5>
+      <table class="table-glass">
+        <thead><tr><th>Code</th><th>Category</th><th>Requested</th><th>Urgency</th><th>Status</th></tr></thead>
+        <tbody>{% for r in requests_list %}<tr><td>{{ r.request_code }}</td><td>{{ r.category }}</td><td>{{ r.quantity_requested }} {{ r.unit }}</td><td>{{ r.urgency_level }}</td><td><span class="badge-glass badge-{{ 'success' if r.status == 'Fulfilled' else 'warning' }}">{{ r.status }}</span></td></tr>{% else %}<tr><td colspan="5" class="text-center text-muted-glass py-2">No requests.</td></tr>{% endfor %}</tbody>
+      </table>
+    </div>
+    <div class="glass-card">
+      <h5 class="mb-3">Assistance History ({{ beneficiary.assistance_count }})</h5>
+      <table class="table-glass">
+        <thead><tr><th>Code</th><th>Date</th><th>Category</th><th>Qty</th><th>Source</th></tr></thead>
+        <tbody>{% for d in history %}<tr><td>{{ d.distribution_code }}</td><td>{{ d.distribution_date.isoformat() }}</td><td>{{ d.category }}</td><td>{{ d.quantity_distributed }} {{ d.unit }}</td><td>{{ d.allocation_source }}</td></tr>{% else %}<tr><td colspan="5" class="text-center text-muted-glass py-2">No distributions recorded yet.</td></tr>{% endfor %}</tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

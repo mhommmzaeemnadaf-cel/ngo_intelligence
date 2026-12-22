@@ -1,0 +1,26 @@
+{
+  "model_key": "inventory_forecasting",
+  "model_name": "Inventory Forecasting",
+  "algorithm": "Random Forest Regression",
+  "task_type": "Regression",
+  "dataset_size": 108,
+  "metrics": {
+    "MAE": 27.0472,
+    "RMSE": 36.0038,
+    "R2": 0.717
+  },
+  "feature_importance": {
+    "cat_idx": 0.6152,
+    "lag_2": 0.1086,
+    "avg_urgency": 0.0766,
+    "lag_1": 0.0761,
+    "avg_family_size": 0.0513,
+    "month_sin": 0.0458,
+    "month_cos": 0.0264
+  },
+  "status": "Trained",
+  "data_source_note": "Synthetic Demonstration Dataset (seed=42) - Not proof of real-world accuracy",
+  "trained_at": "2026-12-20T06:21:04.964157",
+  "saved_at": "2026-12-20T06:21:04.987491",
+  "artifact_path": "inventory_forecasting.joblib"
+}

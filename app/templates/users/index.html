@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}User Management{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">User Management &amp; Audit Logs</h1><p class="page-subtitle">Role-based access control (Super Admin, NGO Administrator, Staff Member, Volunteer)</p></div>
+</div>
+
+<div class="row g-4 mb-4">
+  {% if current_user.role_name == 'Super Admin' %}
+  <div class="col-lg-4">
+    <div class="glass-card">
+      <h5 class="mb-3">Create User</h5>
+      <form method="post" action="{{ url_for('users.add_user') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="mb-2"><label class="form-label-glass">Full Name *</label><input name="full_name" class="form-control form-control-glass" required></div>
+        <div class="mb-2"><label class="form-label-glass">Email *</label><input name="email" type="email" class="form-control form-control-glass" required></div>
+        <div class="mb-2"><label class="form-label-glass">Password (min 8) *</label><input name="password" type="password" minlength="8" class="form-control form-control-glass" required></div>
+        <div class="mb-2"><label class="form-label-glass">Role</label><select name="role_id" class="form-select form-select-glass">{% for r in roles %}<option value="{{ r.id }}">{{ r.name }}</option>{% endfor %}</select></div>
+        <div class="mb-3"><label class="form-label-glass">Department</label><input name="department" class="form-control form-control-glass"></div>
+        <button class="btn-cyan w-100" type="submit">Add User</button>
+      </form>
+    </div>
+  </div>
+  {% endif %}
+  <div class="col-lg-{{ '8' if current_user.role_name == 'Super Admin' else '12' }}">
+    <div class="glass-card">
+      <h5 class="mb-3">Registered Users ({{ users|length }})</h5>
+      <div class="table-responsive">
+        <table class="table-glass">
+          <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Last Login</th><th>Actions</th></tr></thead>
+          <tbody>
+            {% for u in users %}
+              <tr>
+                <td class="fw-semibold">{{ u.full_name }}</td>
+                <td class="small">{{ u.email }}</td>
+                <td>
+                  {% if current_user.role_name == 'Super Admin' %}
+                  <form method="post" action="{{ url_for('users.change_role', user_id=u.id) }}" class="d-flex gap-1">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <select name="role_id" class="form-select form-select-glass py-1 px-2" onchange="this.form.submit()" style="font-size:12px">
+                      {% for r in roles %}<option value="{{ r.id }}" {% if r.id == u.role_id %}selected{% endif %}>{{ r.name }}</option>{% endfor %}
+                    </select>
+                  </form>
+                  {% else %}<span class="badge-glass badge-cyan">{{ u.role_name }}</span>{% endif %}
+                </td>
+                <td><span class="badge-glass badge-{{ 'success' if u.is_active else 'danger' }}">{{ 'Active' if u.is_active else 'Disabled' }}</span></td>
+                <td class="small text-muted-glass">{{ u.last_login_at.strftime('%Y-%m-%d %H:%M') if u.last_login_at else 'Never' }}</td>
+                <td>
+                  {% if current_user.role_name == 'Super Admin' and u.id != current_user.id %}
+                  <form method="post" action="{{ url_for('users.toggle_user', user_id=u.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn-glass py-1 px-2" type="submit">{{ 'Disable' if u.is_active else 'Enable' }}</button></form>
+                  {% endif %}
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="glass-card">
+  <h5 class="mb-3"><i class="fa-solid fa-clock-rotate-left text-cyan me-2"></i>Recent Security Audit Logs</h5>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Timestamp</th><th>User</th><th>Action</th><th>Entity</th><th>Details</th><th>IP</th></tr></thead>
+      <tbody>
+        {% for log in audit_logs %}
+          <tr>
+            <td class="small">{{ log.created_at.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+            <td>{{ log.user.full_name if log.user else 'System' }}</td>
+            <td><span class="badge-glass badge-blue">{{ log.action }}</span></td>
+            <td class="small">{{ log.entity_type }} #{{ log.entity_id or '-' }}</td>
+            <td class="small text-muted-glass">{{ log.details or '' }}</td>
+            <td class="small text-muted-glass">{{ log.ip_address or '-' }}</td>
+          </tr>
+        {% else %}
+          <tr><td colspan="6" class="text-center text-muted-glass py-3">No audit logs recorded yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if donation else 'Add' }} Donation{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">{{ 'Edit Donation ' + donation.receipt_number if donation else 'Record New Donation' }}</h1>
+    <p class="page-subtitle">Saved directly to {{ db_backend_label }} and linked to donor history</p>
+  </div>
+  <a href="{{ url_for('donations.list_donations') }}" class="btn-glass">← Back</a>
+</div>
+
+<div class="glass-card" style="max-width:780px">
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label-glass">Donor *</label>
+        <select name="donor_id" class="form-select form-select-glass" required>
+          <option value="">Select Donor...</option>
+          {% for d in donors %}<option value="{{ d.id }}" {% if donation and donation.donor_id == d.id %}selected{% endif %}>{{ d.full_name }} ({{ d.donor_code }})</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label-glass">Category *</label>
+        <select name="category" class="form-select form-select-glass" required>
+          {% for c in categories %}<option value="{{ c }}" {% if donation and donation.category == c %}selected{% endif %}>{{ c }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label-glass">Amount (INR) *</label>
+        <input name="amount" type="number" step="0.01" min="0" value="{{ donation.amount if donation else '' }}" class="form-control form-control-glass" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label-glass">Quantity</label>
+        <input name="quantity" type="number" step="0.01" min="0" value="{{ donation.quantity if donation else '' }}" class="form-control form-control-glass">
+      </div>
+      <div class="col-md-4">
+        <label class="form-label-glass">Unit</label>
+        <input name="unit" value="{{ donation.unit if donation else 'INR' }}" class="form-control form-control-glass">
+      </div>
+      <div class="col-md-4">
+        <label class="form-label-glass">Donation Date *</label>
+        <input name="donation_date" type="date" value="{{ donation.donation_date.isoformat() if donation else today }}" class="form-control form-control-glass" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label-glass">Payment Method</label>
+        <select name="payment_method" class="form-select form-select-glass">
+          {% for m in methods %}<option value="{{ m }}" {% if donation and donation.payment_method == m %}selected{% endif %}>{{ m }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label-glass">Status</label>
+        <select name="status" class="form-select form-select-glass">
+          {% for s in statuses %}<option value="{{ s }}" {% if donation and donation.status == s %}selected{% endif %}>{{ s }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-12">
+        <label class="form-label-glass">Description / Notes</label>
+        <textarea name="description" rows="3" class="form-control form-control-glass">{{ donation.description if donation else '' }}</textarea>
+      </div>
+    </div>
+    <div class="mt-4 d-flex gap-2">
+      <button type="submit" class="btn-cyan"><i class="fa-solid fa-save me-1"></i> {{ 'Update Donation' if donation else 'Save Donation' }}</button>
+      <a href="{{ url_for('donations.list_donations') }}" class="btn-glass">Cancel</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

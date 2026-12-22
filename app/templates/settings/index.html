@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">System Settings &amp; Environment</h1><p class="page-subtitle">Database status, privacy protection, security posture &amp; AI maintenance</p></div>
+</div>
+<div class="row g-4">
+  <div class="col-lg-6">
+    <div class="glass-card h-100">
+      <h5 class="mb-3"><i class="fa-solid fa-database text-cyan me-2"></i>Database Status</h5>
+      <div class="stat-pill d-flex justify-content-between align-items-center mb-3">
+        <span>Active SQLAlchemy Backend</span>
+        <span class="badge-glass badge-cyan">{{ db_backend }}</span>
+      </div>
+      <div class="row g-2">
+        {% for label, count in db_counts.items() %}
+          <div class="col-6"><div class="stat-pill d-flex justify-content-between"><span class="small text-muted-glass">{{ label }}</span><strong>{{ count }}</strong></div></div>
+        {% endfor %}
+      </div>
+      <div class="data-source-banner mt-3 small">Primary configured database in <code>.env</code> is MySQL (<code>ngo_intelligence_db</code>). Run <code>scripts/schema.sql</code> in MySQL Workbench for full MySQL setup.</div>
+    </div>
+  </div>
+  <div class="col-lg-6">
+    <div class="glass-card h-100">
+      <h5 class="mb-3"><i class="fa-solid fa-shield-halved text-cyan me-2"></i>Privacy, Security &amp; AI</h5>
+      <div class="stat-pill d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <div class="fw-semibold">Beneficiary Anonymization</div>
+          <div class="small text-muted-glass">Mask real names across UI lists &amp; exported reports</div>
+        </div>
+        <form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="action" value="toggle_privacy">
+          <button class="btn-{{ 'cyan' if anonymize else 'glass' }} py-1 px-3" type="submit">{{ 'ON' if anonymize else 'OFF' }}</button>
+        </form>
+      </div>
+      <div class="stat-pill d-flex justify-content-between align-items-center mb-3">
+        <span>CSRF Protection</span><span class="badge-glass badge-{{ 'success' if csrf_enabled else 'warning' }}">{{ 'Enabled' if csrf_enabled else 'Disabled (Test)' }}</span>
+      </div>
+      <div class="stat-pill d-flex justify-content-between align-items-center mb-3">
+        <span>Reproducible ML Random Seed</span><span class="badge-glass badge-blue">{{ random_seed }}</span>
+      </div>
+      {% if current_user.is_admin() %}
+      <form method="post" action="{{ url_for('ai.retrain_models') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="btn-cyan w-100" type="submit"><i class="fa-solid fa-rotate me-2"></i>Retrain All 12 AI/ML Models from Live DB</button>
+      </form>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

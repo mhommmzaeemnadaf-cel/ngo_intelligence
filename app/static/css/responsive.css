@@ -1,0 +1,37 @@
+/* Responsive layout for laptop, tablet, and mobile */
+@media (max-width: 1199px) {
+  :root {
+    --sidebar-w: 248px;
+  }
+  .content-body { padding: 20px; }
+}
+
+@media (max-width: 991px) {
+  .glass-sidebar {
+    transform: translateX(-100%);
+  }
+  .glass-sidebar.open {
+    transform: translateX(0);
+    box-shadow: 20px 0 50px rgba(0, 0, 0, 0.65);
+  }
+  .main-area {
+    margin-left: 0;
+  }
+  .glass-topbar {
+    padding: 0 16px;
+  }
+  .search-wrap {
+    max-width: 240px;
+  }
+  .page-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 575px) {
+  .content-body { padding: 14px; }
+  .glass-card, .glass-card-static { padding: 16px; border-radius: 14px; }
+  .search-wrap { display: none; }
+  .kpi-value { font-size: 20px; }
+  .chart-box { height: 220px; }
+}

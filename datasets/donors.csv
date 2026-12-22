@@ -1,0 +1,161 @@
+donor_code,full_name,donor_type,email,phone,city,preferred_category,joined_date,total_contributed,donation_count,last_donation_date
+DNR-0001,Priya Patel,Community Group,donor1@example-synthetic.org,+91-9830719258,Mumbai,Money,2026-09-23,8804.69,2,2026-11-01
+DNR-0002,Ishita Menon,Foundation,donor2@example-synthetic.org,+91-9896689067,Pune,Medicines,2024-09-24,14862.29,7,2026-03-30
+DNR-0003,Karthik Singh,Individual,donor3@example-synthetic.org,+91-9856355141,Jaipur,Money,2025-03-31,25522.4,4,2026-03-01
+DNR-0004,Suresh Reddy,Individual,donor4@example-synthetic.org,+91-9897243596,Jaipur,Food,2026-11-27,5459.77,1,2026-12-01
+DNR-0005,Meridian Bank Relief Fund #5,Corporate,donor5@example-synthetic.org,+91-9886107842,Jaipur,Medicines,2025-10-19,1799815.5,16,2026-12-03
+DNR-0006,Meera Pillai,Individual,donor6@example-synthetic.org,+91-9838433614,Pune,Medicines,2024-12-07,13503.49,5,2025-09-22
+DNR-0007,Pooja Verma,Individual,donor7@example-synthetic.org,+91-9844199230,Pune,Medicines,2026-11-11,12625.71,2,2026-11-12
+DNR-0008,Aarav Pillai,Individual,donor8@example-synthetic.org,+91-9821048213,Jaipur,Medicines,2026-12-08,2918.4,1,2026-12-12
+DNR-0009,Ananya Gupta,Individual,donor9@example-synthetic.org,+91-9814030635,Mumbai,Educational materials,2024-05-03,63418.23,10,2026-10-03
+DNR-0010,Vikram Iyer,Corporate,donor10@example-synthetic.org,+91-9897464377,Hyderabad,Food,2024-08-17,70970.85,7,2026-05-10
+DNR-0011,Ananya Pillai,Individual,donor11@example-synthetic.org,+91-9811616527,Delhi,Money,2023-12-31,767352.79,18,2026-10-15
+DNR-0012,Shruti Patel,Individual,donor12@example-synthetic.org,+91-9872483618,Hyderabad,Food,2025-11-15,10262.63,3,2025-11-24
+DNR-0013,Karthik Hegde,Corporate,donor13@example-synthetic.org,+91-9884335845,Mumbai,Medicines,2025-08-15,32214.89,4,2026-08-28
+DNR-0014,Siddharth Patel,Community Group,donor14@example-synthetic.org,+91-9845782037,Mumbai,Money,2024-02-19,15804.56,3,2025-07-11
+DNR-0015,Neha Menon,Community Group,donor15@example-synthetic.org,+91-9896425599,Jaipur,Money,2025-05-01,27535.62,6,2026-02-01
+DNR-0016,Neha Sharma,Individual,donor16@example-synthetic.org,+91-9867057759,Delhi,Money,2024-04-10,181922.06,10,2026-05-01
+DNR-0017,Ananya Gupta,Community Group,donor17@example-synthetic.org,+91-9826332140,Jaipur,Food,2024-10-30,48491.27,6,2026-06-23
+DNR-0018,Sneha Bhat,Individual,donor18@example-synthetic.org,+91-9880628709,Delhi,Money,2025-04-09,862830.35,16,2026-08-18
+DNR-0019,Rohan Iyer,Corporate,donor19@example-synthetic.org,+91-9840081977,Chennai,Money,2025-09-03,28055.93,5,2025-11-04
+DNR-0020,Manish Kulkarni,Foundation,donor20@example-synthetic.org,+91-9864279643,Bengaluru,Money,2025-07-08,10574.95,4,2026-04-10
+DNR-0021,Arjun Pillai,Corporate,donor21@example-synthetic.org,+91-9834666880,Hyderabad,Educational materials,2026-11-06,19400.76,2,2026-11-25
+DNR-0022,Rahul Nair,Individual,donor22@example-synthetic.org,+91-9877141284,Jaipur,Medicines,2026-01-04,225941.35,13,2026-10-20
+DNR-0023,Rohan Pillai,Individual,donor23@example-synthetic.org,+91-9827307119,Kochi,Money,2024-02-08,22337.42,5,2025-08-07
+DNR-0024,Priya Iyer,Individual,donor24@example-synthetic.org,+91-9892887341,Mumbai,Money,2025-11-06,33340.8,4,2026-01-21
+DNR-0025,Vikram Kulkarni,Individual,donor25@example-synthetic.org,+91-9814985586,Mumbai,Money,2026-11-28,275739.01,2,2026-12-07
+DNR-0026,Karthik Hegde,Individual,donor26@example-synthetic.org,+91-9882279117,Hyderabad,Clothes,2024-01-30,79560.25,12,2026-11-28
+DNR-0027,Riya Rao,Individual,donor27@example-synthetic.org,+91-9888750443,Chennai,Educational materials,2025-06-25,28330.42,8,2026-09-25
+DNR-0028,Diya Deshmukh,Individual,donor28@example-synthetic.org,+91-9867830962,Chennai,Money,2024-05-05,879046.99,16,2026-09-25
+DNR-0029,Suresh Verma,Individual,donor29@example-synthetic.org,+91-9843625272,Jaipur,Food,2023-12-26,169457.96,13,2026-06-22
+DNR-0030,Rohan Patel,Individual,donor30@example-synthetic.org,+91-9872044503,Bengaluru,Educational materials,2026-10-05,3128.09,1,2026-11-09
+DNR-0031,Varun Hegde,Community Group,donor31@example-synthetic.org,+91-9898161360,Chennai,Medicines,2026-11-21,14592.29,2,2026-11-25
+DNR-0032,Manish Joshi,Corporate,donor32@example-synthetic.org,+91-9884344938,Chennai,Money,2025-04-15,16222.67,3,2025-05-28
+DNR-0033,Priya Menon,Foundation,donor33@example-synthetic.org,+91-9851651942,Delhi,Money,2025-09-06,115007.07,17,2026-09-20
+DNR-0034,Pooja Nair,Individual,donor34@example-synthetic.org,+91-9824860865,Hyderabad,Food,2024-07-07,731306.61,14,2026-09-03
+DNR-0035,Nikhil Nair,Individual,donor35@example-synthetic.org,+91-9842975320,Hyderabad,Money,2025-01-02,12989.01,6,2026-09-17
+DNR-0036,Kavya Reddy,Individual,donor36@example-synthetic.org,+91-9870375883,Jaipur,Educational materials,2025-05-18,250051.87,17,2026-08-10
+DNR-0037,Varun Deshmukh,Individual,donor37@example-synthetic.org,+91-9858189130,Hyderabad,Educational materials,2024-11-30,481541.26,18,2026-07-23
+DNR-0038,Pooja Nair,Individual,donor38@example-synthetic.org,+91-9816522037,Pune,Clothes,2025-08-15,26571.28,8,2026-07-20
+DNR-0039,Karthik Gupta,Individual,donor39@example-synthetic.org,+91-9872531830,Jaipur,Educational materials,2025-03-13,154741.56,10,2026-11-24
+DNR-0040,Ananya Singh,Individual,donor40@example-synthetic.org,+91-9862271201,Bengaluru,Medicines,2025-03-25,514137.15,6,2026-07-21
+DNR-0041,Rahul Pillai,Individual,donor41@example-synthetic.org,+91-9896299221,Hyderabad,Medicines,2025-12-09,27249.17,7,2026-05-25
+DNR-0042,Nikhil Deshmukh,Corporate,donor42@example-synthetic.org,+91-9818109488,Pune,Educational materials,2025-07-29,11150.84,2,2025-07-30
+DNR-0043,Sneha Kulkarni,Individual,donor43@example-synthetic.org,+91-9865454912,Mumbai,Money,2026-10-30,8285.03,2,2026-12-02
+DNR-0044,Ishita Sharma,Individual,donor44@example-synthetic.org,+91-9875497387,Kochi,Food,2025-02-22,111338.56,11,2026-09-30
+DNR-0045,Suresh Bhat,Individual,donor45@example-synthetic.org,+91-9863963409,Kochi,Educational materials,2024-06-14,11755.73,3,2024-08-28
+DNR-0046,Rohan Bhat,Individual,donor46@example-synthetic.org,+91-9875592974,Hyderabad,Clothes,2026-12-01,13966.99,2,2026-12-07
+DNR-0047,Suresh Bhat,Corporate,donor47@example-synthetic.org,+91-9840027397,Kochi,Educational materials,2025-06-20,223738.53,12,2026-06-11
+DNR-0048,Manish Joshi,Individual,donor48@example-synthetic.org,+91-9838171536,Mumbai,Money,2024-07-10,149376.54,13,2026-04-21
+DNR-0049,Shruti Reddy,Community Group,donor49@example-synthetic.org,+91-9849411362,Mumbai,Money,2026-10-27,18193.22,2,2026-10-30
+DNR-0050,Sneha Reddy,Community Group,donor50@example-synthetic.org,+91-9865140821,Hyderabad,Medicines,2025-02-07,188610.41,13,2026-10-21
+DNR-0051,Ananya Verma,Community Group,donor51@example-synthetic.org,+91-9874598420,Hyderabad,Other resources,2023-12-24,599013.98,17,2026-08-18
+DNR-0052,Rohan Iyer,Individual,donor52@example-synthetic.org,+91-9853035489,Chennai,Money,2025-09-18,2261742.5,21,2026-10-10
+DNR-0053,Aarav Joshi,Individual,donor53@example-synthetic.org,+91-9850888616,Hyderabad,Medicines,2026-12-03,20334.58,2,2026-12-13
+DNR-0054,Priya Singh,Individual,donor54@example-synthetic.org,+91-9856399900,Jaipur,Money,2024-11-28,11272.65,4,2026-03-17
+DNR-0055,Sneha Bhat,Individual,donor55@example-synthetic.org,+91-9899733118,Delhi,Educational materials,2026-11-09,487729.5,2,2026-11-17
+DNR-0056,Vikram Bhat,Individual,donor56@example-synthetic.org,+91-9812156988,Delhi,Other resources,2026-10-05,5074.72,2,2026-11-30
+DNR-0057,Ananya Joshi,Individual,donor57@example-synthetic.org,+91-9890733004,Mumbai,Money,2025-05-14,528857.96,5,2026-10-09
+DNR-0058,Meera Deshmukh,Corporate,donor58@example-synthetic.org,+91-9811311532,Jaipur,Money,2024-04-06,51083.85,8,2025-08-25
+DNR-0059,Vikram Joshi,Individual,donor59@example-synthetic.org,+91-9810488685,Kochi,Money,2023-12-25,270250.84,17,2026-09-26
+DNR-0060,Nikhil Singh,Individual,donor60@example-synthetic.org,+91-9832039450,Bengaluru,Educational materials,2025-08-13,1404992.46,15,2026-10-31
+DNR-0061,Aditya Bhat,Community Group,donor61@example-synthetic.org,+91-9879489755,Kochi,Clothes,2024-03-20,540158.12,6,2026-06-25
+DNR-0062,Varun Deshmukh,Individual,donor62@example-synthetic.org,+91-9872763657,Chennai,Money,2024-01-20,34783.49,7,2026-06-27
+DNR-0063,Rahul Gupta,Individual,donor63@example-synthetic.org,+91-9886601798,Kochi,Money,2024-02-23,35892.46,6,2026-07-11
+DNR-0064,Sneha Sharma,Individual,donor64@example-synthetic.org,+91-9857029781,Jaipur,Clothes,2026-11-25,277180.06,2,2026-11-27
+DNR-0065,Sneha Kulkarni,Individual,donor65@example-synthetic.org,+91-9865467806,Mumbai,Money,2024-02-11,65820.66,8,2026-07-28
+DNR-0066,Divya Deshmukh,Individual,donor66@example-synthetic.org,+91-9879322781,Mumbai,Money,2025-06-05,45910.74,6,2026-05-03
+DNR-0067,Kavya Singh,Individual,donor67@example-synthetic.org,+91-9880567284,Kochi,Clothes,2025-01-31,600215.96,8,2026-08-04
+DNR-0068,Ishita Deshmukh,Community Group,donor68@example-synthetic.org,+91-9847653149,Chennai,Money,2024-04-07,545692.14,18,2026-11-21
+DNR-0069,Rahul Gupta,Individual,donor69@example-synthetic.org,+91-9894653495,Hyderabad,Money,2024-11-17,1134438.59,14,2026-08-08
+DNR-0070,Rahul Gupta,Individual,donor70@example-synthetic.org,+91-9897606525,Mumbai,Money,2024-10-19,39805.8,8,2026-05-28
+DNR-0071,Suresh Iyer,Individual,donor71@example-synthetic.org,+91-9848511288,Hyderabad,Food,2025-03-26,235088.63,15,2026-12-02
+DNR-0072,Pooja Singh,Individual,donor72@example-synthetic.org,+91-9895422841,Chennai,Money,2024-10-24,22851.25,7,2026-09-15
+DNR-0073,Nikhil Rao,Individual,donor73@example-synthetic.org,+91-9847656003,Mumbai,Food,2024-08-01,26919.51,5,2025-05-06
+DNR-0074,Meera Patel,Individual,donor74@example-synthetic.org,+91-9859233198,Delhi,Clothes,2025-02-22,103600.01,10,2026-11-09
+DNR-0075,Nikhil Joshi,Individual,donor75@example-synthetic.org,+91-9880868899,Mumbai,Food,2024-06-22,937488.19,14,2026-11-13
+DNR-0076,Siddharth Menon,Individual,donor76@example-synthetic.org,+91-9882747035,Delhi,Food,2025-04-03,127681.66,12,2026-09-28
+DNR-0077,Ishita Pillai,Community Group,donor77@example-synthetic.org,+91-9855326962,Pune,Food,2025-09-18,76122.88,10,2026-09-20
+DNR-0078,Riya Nair,Foundation,donor78@example-synthetic.org,+91-9813749878,Bengaluru,Food,2024-08-12,21265.68,7,2026-07-06
+DNR-0079,Diya Patel,Foundation,donor79@example-synthetic.org,+91-9815001112,Chennai,Money,2025-08-28,23507.46,6,2026-07-24
+DNR-0080,Arjun Deshmukh,Individual,donor80@example-synthetic.org,+91-9891250954,Bengaluru,Medicines,2026-11-27,9487.35,2,2026-12-03
+DNR-0081,Siddharth Hegde,Foundation,donor81@example-synthetic.org,+91-9843503541,Mumbai,Money,2024-10-27,20551.97,4,2025-10-17
+DNR-0082,Nikhil Joshi,Individual,donor82@example-synthetic.org,+91-9816894944,Jaipur,Other resources,2024-03-19,43648.82,6,2026-07-05
+DNR-0083,Siddharth Bhat,Individual,donor83@example-synthetic.org,+91-9871889853,Kochi,Clothes,2026-10-10,6892.61,2,2026-10-31
+DNR-0084,Kavya Pillai,Individual,donor84@example-synthetic.org,+91-9878087384,Chennai,Money,2025-04-14,136140.71,12,2026-10-19
+DNR-0085,Neha Reddy,Individual,donor85@example-synthetic.org,+91-9885267385,Jaipur,Other resources,2024-10-29,1128711.61,14,2026-10-09
+DNR-0086,Ishita Nair,Community Group,donor86@example-synthetic.org,+91-9855261197,Hyderabad,Money,2025-09-10,1332783.66,19,2026-10-05
+DNR-0087,Varun Verma,Individual,donor87@example-synthetic.org,+91-9877979714,Hyderabad,Food,2026-10-05,6173.24,1,2026-10-22
+DNR-0088,Neha Pillai,Individual,donor88@example-synthetic.org,+91-9894664990,Bengaluru,Educational materials,2024-04-12,21897.38,8,2026-09-18
+DNR-0089,Pooja Nair,Individual,donor89@example-synthetic.org,+91-9854117778,Delhi,Food,2024-05-14,194328.16,17,2026-11-23
+DNR-0090,Neha Sharma,Individual,donor90@example-synthetic.org,+91-9886870923,Delhi,Educational materials,2024-02-22,25495.65,5,2026-07-17
+DNR-0091,Ishita Joshi,Corporate,donor91@example-synthetic.org,+91-9878661270,Delhi,Money,2025-08-07,200478.57,12,2026-11-16
+DNR-0092,Arjun Gupta,Individual,donor92@example-synthetic.org,+91-9839799631,Hyderabad,Educational materials,2026-10-28,7116.0,1,2026-11-09
+DNR-0093,Rahul Bhat,Foundation,donor93@example-synthetic.org,+91-9855431232,Pune,Educational materials,2024-09-23,33643.79,5,2026-08-24
+DNR-0094,Nikhil Patel,Individual,donor94@example-synthetic.org,+91-9886317867,Chennai,Food,2025-09-18,86836.2,16,2026-10-09
+DNR-0095,Rahul Patel,Individual,donor95@example-synthetic.org,+91-9892560389,Hyderabad,Clothes,2026-01-07,131619.41,12,2026-10-01
+DNR-0096,Karthik Sharma,Individual,donor96@example-synthetic.org,+91-9864716416,Jaipur,Money,2024-08-31,51841.5,7,2026-07-16
+DNR-0097,Aditya Deshmukh,Individual,donor97@example-synthetic.org,+91-9863862946,Hyderabad,Money,2024-04-05,71790.24,10,2026-09-17
+DNR-0098,Vikram Reddy,Individual,donor98@example-synthetic.org,+91-9882248637,Chennai,Other resources,2025-05-31,2196109.62,19,2026-12-05
+DNR-0099,Divya Deshmukh,Corporate,donor99@example-synthetic.org,+91-9891299507,Pune,Medicines,2025-04-22,922161.93,14,2026-10-28
+DNR-0100,Shruti Kulkarni,Foundation,donor100@example-synthetic.org,+91-9855640483,Delhi,Money,2025-07-29,8872.19,4,2025-08-08
+DNR-0101,Riya Deshmukh,Individual,donor101@example-synthetic.org,+91-9868869216,Bengaluru,Other resources,2025-12-11,18572.76,5,2025-12-17
+DNR-0102,Shruti Reddy,Corporate,donor102@example-synthetic.org,+91-9867330763,Pune,Medicines,2026-11-17,2268.01,1,2026-11-22
+DNR-0103,Aarav Patel,Individual,donor103@example-synthetic.org,+91-9879960880,Jaipur,Food,2025-01-05,181067.58,13,2026-09-17
+DNR-0104,Shruti Hegde,Community Group,donor104@example-synthetic.org,+91-9816662744,Kochi,Money,2024-12-03,18464.07,3,2025-04-28
+DNR-0105,Pooja Patel,Individual,donor105@example-synthetic.org,+91-9882185380,Hyderabad,Educational materials,2026-10-28,5679.94,2,2026-11-26
+DNR-0106,Riya Nair,Individual,donor106@example-synthetic.org,+91-9843208028,Bengaluru,Money,2026-12-08,7096.49,2,2026-12-14
+DNR-0107,Suresh Joshi,Corporate,donor107@example-synthetic.org,+91-9879634860,Delhi,Educational materials,2025-04-26,13604.93,4,2026-08-19
+DNR-0108,Sneha Verma,Individual,donor108@example-synthetic.org,+91-9819171011,Chennai,Money,2025-08-12,210127.61,13,2026-10-01
+DNR-0109,Meera Hegde,Individual,donor109@example-synthetic.org,+91-9856316640,Chennai,Clothes,2025-12-03,2220058.47,22,2026-12-02
+DNR-0110,Aarav Bhat,Foundation,donor110@example-synthetic.org,+91-9832918517,Mumbai,Clothes,2024-10-17,7585.86,2,2025-10-25
+DNR-0111,Kavya Hegde,Individual,donor111@example-synthetic.org,+91-9886801019,Delhi,Money,2025-07-27,14762.42,8,2026-05-16
+DNR-0112,Nikhil Deshmukh,Individual,donor112@example-synthetic.org,+91-9887970741,Mumbai,Educational materials,2024-10-13,175620.77,11,2026-06-12
+DNR-0113,Aditya Patel,Individual,donor113@example-synthetic.org,+91-9874587522,Chennai,Medicines,2024-11-22,78126.71,14,2026-10-30
+DNR-0114,Shruti Joshi,Individual,donor114@example-synthetic.org,+91-9820740885,Chennai,Money,2024-07-30,17368.62,4,2026-02-26
+DNR-0115,Karthik Singh,Corporate,donor115@example-synthetic.org,+91-9863569155,Hyderabad,Money,2025-06-24,136448.02,10,2026-10-08
+DNR-0116,Divya Nair,Individual,donor116@example-synthetic.org,+91-9817417915,Bengaluru,Money,2024-12-27,606798.77,4,2026-02-18
+DNR-0117,Arjun Nair,Individual,donor117@example-synthetic.org,+91-9850795192,Jaipur,Clothes,2026-11-16,7322.83,1,2026-11-19
+DNR-0118,Arjun Deshmukh,Community Group,donor118@example-synthetic.org,+91-9855280011,Chennai,Medicines,2026-11-07,5475.16,2,2026-11-19
+DNR-0119,Shruti Iyer,Foundation,donor119@example-synthetic.org,+91-9831158740,Jaipur,Money,2024-10-05,16643.94,6,2026-06-15
+DNR-0120,Divya Iyer,Corporate,donor120@example-synthetic.org,+91-9865790141,Delhi,Food,2025-01-21,52764.29,6,2026-08-03
+DNR-0121,Aarav Iyer,Individual,donor121@example-synthetic.org,+91-9839024310,Pune,Money,2024-08-01,30083.67,4,2026-01-18
+DNR-0122,Varun Sharma,Individual,donor122@example-synthetic.org,+91-9862651510,Kochi,Medicines,2024-07-20,19692.25,5,2026-03-17
+DNR-0123,Pooja Deshmukh,Individual,donor123@example-synthetic.org,+91-9899523156,Pune,Clothes,2025-12-02,621918.48,15,2026-10-17
+DNR-0124,Riya Joshi,Corporate,donor124@example-synthetic.org,+91-9825407694,Chennai,Money,2025-10-27,48551.08,6,2026-08-01
+DNR-0125,Priya Patel,Corporate,donor125@example-synthetic.org,+91-9895981447,Jaipur,Food,2024-08-16,950007.63,22,2026-10-26
+DNR-0126,Siddharth Reddy,Community Group,donor126@example-synthetic.org,+91-9836428544,Bengaluru,Money,2024-01-16,32107.6,4,2025-12-12
+DNR-0127,Diya Nair,Individual,donor127@example-synthetic.org,+91-9850960605,Kochi,Food,2025-12-28,649832.77,18,2026-10-04
+DNR-0128,Priya Sharma,Individual,donor128@example-synthetic.org,+91-9879976540,Bengaluru,Money,2024-01-28,302453.22,17,2026-10-26
+DNR-0129,Divya Gupta,Individual,donor129@example-synthetic.org,+91-9837186440,Mumbai,Money,2025-12-22,1352172.69,23,2026-09-06
+DNR-0130,Kavya Reddy,Individual,donor130@example-synthetic.org,+91-9824631231,Bengaluru,Educational materials,2023-12-22,46725.25,8,2026-08-07
+DNR-0131,Rohan Menon,Individual,donor131@example-synthetic.org,+91-9839978474,Chennai,Food,2024-01-11,111349.18,14,2026-10-24
+DNR-0132,Manish Deshmukh,Individual,donor132@example-synthetic.org,+91-9863771755,Mumbai,Money,2025-09-11,39202.6,5,2025-09-21
+DNR-0133,Divya Deshmukh,Corporate,donor133@example-synthetic.org,+91-9830542758,Mumbai,Money,2024-08-27,23692.51,8,2026-03-05
+DNR-0134,Suresh Deshmukh,Individual,donor134@example-synthetic.org,+91-9827222152,Mumbai,Clothes,2024-01-26,244024.12,15,2026-06-07
+DNR-0135,Nikhil Sharma,Individual,donor135@example-synthetic.org,+91-9892694086,Jaipur,Money,2024-01-05,17895.27,5,2025-08-02
+DNR-0136,Karthik Hegde,Individual,donor136@example-synthetic.org,+91-9852795182,Mumbai,Clothes,2024-01-13,1216883.36,17,2026-10-29
+DNR-0137,Rohan Kulkarni,Individual,donor137@example-synthetic.org,+91-9886449179,Pune,Money,2025-05-19,12407.41,5,2026-03-08
+DNR-0138,Varun Menon,Individual,donor138@example-synthetic.org,+91-9899566506,Kochi,Medicines,2025-03-29,20516.23,5,2026-06-17
+DNR-0139,Vikram Iyer,Community Group,donor139@example-synthetic.org,+91-9850901168,Jaipur,Food,2026-10-27,1585.04,1,2026-10-29
+DNR-0140,Shruti Patel,Foundation,donor140@example-synthetic.org,+91-9859335557,Kochi,Money,2024-09-17,938964.49,14,2026-09-28
+DNR-0141,Rohan Kulkarni,Individual,donor141@example-synthetic.org,+91-9847262348,Kochi,Money,2025-01-10,33151.88,7,2026-04-06
+DNR-0142,Diya Hegde,Individual,donor142@example-synthetic.org,+91-9873189000,Mumbai,Money,2024-01-12,48582.57,6,2026-01-22
+DNR-0143,Pooja Gupta,Corporate,donor143@example-synthetic.org,+91-9876472234,Bengaluru,Money,2024-08-03,10309.06,5,2025-08-17
+DNR-0144,Divya Reddy,Individual,donor144@example-synthetic.org,+91-9870320325,Delhi,Money,2025-03-10,14580.39,4,2026-09-14
+DNR-0145,Diya Reddy,Individual,donor145@example-synthetic.org,+91-9899259701,Jaipur,Money,2024-03-21,577130.11,9,2026-04-29
+DNR-0146,Aarav Menon,Individual,donor146@example-synthetic.org,+91-9861542263,Jaipur,Money,2026-01-03,242511.67,13,2026-11-02
+DNR-0147,Rohan Pillai,Individual,donor147@example-synthetic.org,+91-9865961282,Delhi,Money,2024-04-23,317813.43,17,2026-09-19
+DNR-0148,Diya Deshmukh,Individual,donor148@example-synthetic.org,+91-9897903809,Kochi,Clothes,2025-03-10,11163.47,6,2026-05-22
+DNR-0149,Karthik Sharma,Individual,donor149@example-synthetic.org,+91-9830815248,Kochi,Educational materials,2024-04-16,440989.74,5,2026-04-29
+DNR-0150,Vikram Kulkarni,Individual,donor150@example-synthetic.org,+91-9877649667,Delhi,Money,2025-03-23,773500.14,19,2026-09-26
+DNR-0151,Rahul Gupta,Individual,donor151@example-synthetic.org,+91-9878258000,Mumbai,Other resources,2024-07-08,33860.41,5,2025-04-12
+DNR-0152,Siddharth Pillai,Individual,donor152@example-synthetic.org,+91-9842258801,Chennai,Medicines,2025-01-09,4104.12,3,2025-06-17
+DNR-0153,Siddharth Verma,Individual,donor153@example-synthetic.org,+91-9890069077,Mumbai,Money,2025-07-22,116694.73,16,2026-10-22
+DNR-0154,Aditya Deshmukh,Community Group,donor154@example-synthetic.org,+91-9871377786,Mumbai,Money,2024-04-11,44471.4,7,2026-03-19
+DNR-0155,Suresh Hegde,Community Group,donor155@example-synthetic.org,+91-9829093266,Jaipur,Food,2024-06-20,483814.2,14,2026-10-07
+DNR-0156,Sneha Joshi,Individual,donor156@example-synthetic.org,+91-9817989497,Delhi,Food,2025-10-09,31341.48,5,2026-04-26
+DNR-0157,Pooja Gupta,Corporate,donor157@example-synthetic.org,+91-9861294043,Kochi,Money,2025-12-02,191751.5,17,2026-09-24
+DNR-0158,Divya Gupta,Corporate,donor158@example-synthetic.org,+91-9810292118,Mumbai,Money,2025-09-30,43307.23,8,2026-06-25
+DNR-0159,Siddharth Gupta,Individual,donor159@example-synthetic.org,+91-9898130216,Kochi,Money,2026-11-24,4037.95,1,2026-11-30
+DNR-0160,Sneha Pillai,Individual,donor160@example-synthetic.org,+91-9841328152,Chennai,Money,2026-09-30,3879.4,2,2026-11-17

@@ -1,0 +1,22 @@
+{
+  "model_key": "resource_optimization",
+  "model_name": "Smart Resource Allocation",
+  "algorithm": "SciPy Linear Programming (HiGHS)",
+  "task_type": "Optimization",
+  "dataset_size": 15,
+  "metrics": {
+    "sample_coverage_pct": 100.0,
+    "sample_objective_score": 2411.7092,
+    "solver": "HiGHS Linear Optimizer"
+  },
+  "feature_importance": {
+    "Urgency Score": 0.65,
+    "Family Size (sqrt equity)": 0.25,
+    "Available Stock Cap": 0.1
+  },
+  "status": "Ready",
+  "data_source_note": "Mathematical optimization solver (no training leakage applicable)",
+  "trained_at": "2026-12-20T06:21:05.072585",
+  "saved_at": "2026-12-20T06:21:05.072780",
+  "artifact_path": "resource_optimization.joblib"
+}

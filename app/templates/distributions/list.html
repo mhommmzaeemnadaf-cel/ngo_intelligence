@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Resource Distribution{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Resource Distribution</h1><p class="page-subtitle">{{ pending_requests|length }} pending requests • Connected to Smart Resource Allocation (SciPy LP)</p></div>
+  <div class="d-flex gap-2">
+    <a href="{{ url_for('ai.resource_optimization_page') }}" class="btn-glass"><i class="fa-solid fa-scale-balanced text-cyan me-1"></i> AI Optimizer</a>
+    <a href="{{ url_for('distributions.export_csv') }}" class="btn-glass"><i class="fa-solid fa-download me-1"></i> CSV</a>
+    <a href="{{ url_for('distributions.add_distribution') }}" class="btn-cyan"><i class="fa-solid fa-plus me-1"></i> Record Distribution</a>
+  </div>
+</div>
+
+{% if pending_requests %}
+<div class="glass-card mb-4">
+  <h5 class="mb-3"><i class="fa-solid fa-clock text-warning me-2"></i>Pending Assistance Requests ({{ pending_requests|length }})</h5>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Request</th><th>Beneficiary (Anon)</th><th>Category</th><th>Requested</th><th>Urgency</th><th>Requested Date</th></tr></thead>
+      <tbody>
+        {% for r in pending_requests[:10] %}
+          <tr>
+            <td class="text-cyan">{{ r.request_code }}</td>
+            <td>{{ r.beneficiary.anonymized_id if r.beneficiary else r.beneficiary_id }}</td>
+            <td>{{ r.category }}</td>
+            <td>{{ r.quantity_requested }} {{ r.unit }}</td>
+            <td><span class="badge-glass badge-{{ 'danger' if r.urgency_level == 'Critical' else ('warning' if r.urgency_level == 'High' else 'cyan') }}">{{ r.urgency_level }}</span></td>
+            <td class="text-muted-glass">{{ r.requested_date.isoformat() }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+
+<div class="glass-card">
+  <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+    <h5 class="mb-0">Distribution History</h5>
+    <form method="get" class="d-flex gap-2">
+      <select name="category" class="form-select form-select-glass" style="width:190px"><option value="">All Categories</option>{% for c in categories %}<option value="{{ c }}" {% if selected_category == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select>
+      <button class="btn-glass py-1 px-3" type="submit">Filter</button>
+    </form>
+  </div>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Code</th><th>Date</th><th>Beneficiary</th><th>Item</th><th>Category</th><th>Qty</th><th>Source</th></tr></thead>
+      <tbody>
+        {% for d in distributions %}
+          <tr>
+            <td class="text-cyan small">{{ d.distribution_code }}</td>
+            <td>{{ d.distribution_date.isoformat() }}</td>
+            <td>{{ d.beneficiary.anonymized_id if d.beneficiary else '-' }}</td>
+            <td>{{ d.inventory_item.item_name if d.inventory_item else '-' }}</td>
+            <td>{{ d.category }}</td>
+            <td class="fw-semibold">{{ d.quantity_distributed }} {{ d.unit }}</td>
+            <td><span class="badge-glass badge-{{ 'cyan' if 'AI' in d.allocation_source else 'muted' }}">{{ d.allocation_source }}</span></td>
+          </tr>
+        {% else %}
+          <tr><td colspan="7" class="text-center text-muted-glass py-4">No distributions recorded.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if pagination.pages > 1 %}
+  <div class="d-flex justify-content-between mt-3">
+    <small class="text-muted-glass">Page {{ pagination.page }} of {{ pagination.pages }}</small>
+    <div class="d-flex gap-2">
+      {% if pagination.has_prev %}<a class="btn-glass py-1 px-3" href="{{ url_for('distributions.list_distributions', page=pagination.prev_num, category=selected_category) }}">Prev</a>{% endif %}
+      {% if pagination.has_next %}<a class="btn-glass py-1 px-3" href="{{ url_for('distributions.list_distributions', page=pagination.next_num, category=selected_category) }}">Next</a>{% endif %}
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

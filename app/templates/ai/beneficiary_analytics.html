@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Beneficiary Analytics{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Beneficiary Analytics</h1><p class="page-subtitle">Model 6: K-Means Clustering • Silhouette Score: <strong class="text-cyan">{{ data.metrics.get('silhouette_score', 'N/A') }}</strong></p></div>
+</div>
+
+<div class="alert alert-glass alert-info mb-4">
+  <i class="fa-solid fa-scale-balanced me-1"></i> <strong>Ethical AI Guardrail:</strong> {{ data.ethics_note }}
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-5"><div class="glass-card h-100"><h6 class="mb-3">Cluster Distribution</h6><div class="chart-box"><canvas id="benClusterChart"></canvas></div></div></div>
+  <div class="col-lg-7">
+    <div class="glass-card h-100">
+      <h6 class="mb-3">Planning Group Statistics</h6>
+      <table class="table-glass">
+        <thead><tr><th>Planning Group</th><th>Households</th><th>Avg Family Size</th><th>Avg Urgency</th><th>Avg Assistance</th></tr></thead>
+        <tbody>
+          {% for s in data.summary %}
+            <tr>
+              <td class="fw-semibold text-cyan">{{ s.cluster_label }}</td>
+              <td>{{ s.count }}</td>
+              <td>{{ s.avg_family_size }}</td>
+              <td>{{ s.avg_urgency }} / 4</td>
+              <td>{{ s.avg_assistance }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="glass-card">
+  <h5 class="mb-3">Anonymized Beneficiary Group Assignments</h5>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Anonymized ID</th><th>Location</th><th>Family</th><th>Primary Need</th><th>Urgency</th><th>Group</th></tr></thead>
+      <tbody>
+        {% for b in data.beneficiaries[:30] %}
+          <tr>
+            <td class="text-cyan">{{ b.anonymized_id }}</td>
+            <td>{{ b.location }}</td>
+            <td>{{ b.family_size }}</td>
+            <td>{{ b.primary_need }}</td>
+            <td>{{ b.urgency_level }}</td>
+            <td><span class="badge-glass badge-blue">{{ b.cluster_label }}</span></td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  const groups = {{ data.groups|tojson }};
+  makeDoughnutChart('benClusterChart', Object.keys(groups), Object.values(groups));
+</script>
+{% endblock %}

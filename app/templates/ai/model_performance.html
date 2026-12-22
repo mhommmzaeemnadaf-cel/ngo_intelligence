@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Model Performance{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Model Performance &amp; Explainable AI</h1><p class="page-subtitle">Transparent holdout evaluation metrics across all 12 AI/ML modules</p></div>
+  {% if current_user.is_admin() %}
+  <form method="post" action="{{ url_for('ai.retrain_models') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="btn-cyan" type="submit"><i class="fa-solid fa-rotate me-1"></i> Retrain All Models</button>
+  </form>
+  {% endif %}
+</div>
+
+<div class="data-source-banner mb-4">
+  <i class="fa-solid fa-triangle-exclamation me-1"></i> Metrics shown below are computed by real Scikit-learn / XGBoost / SciPy / VADER evaluations on reproducible synthetic datasets (seed=42) and do <strong>not</strong> represent guaranteed real-world accuracy.
+</div>
+
+<div class="glass-card mb-4">
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Model</th><th>Algorithm</th><th>Type</th><th>N</th><th>Evaluation Metrics</th><th>Status</th><th>Last Trained</th></tr></thead>
+      <tbody>
+        {% for m in models %}
+          <tr>
+            <td class="fw-semibold text-cyan">{{ m.model_name }}</td>
+            <td class="small">{{ m.algorithm }}</td>
+            <td><span class="badge-glass badge-blue">{{ m.task_type }}</span></td>
+            <td>{{ m.dataset_size }}</td>
+            <td class="small">
+              {% for k, v in m.metrics.items() %}
+                {% if k not in ['confusion_matrix', 'labels'] %}<span class="badge-glass badge-muted me-1 mb-1">{{ k }}: {{ v }}</span>{% endif %}
+              {% endfor %}
+            </td>
+            <td><span class="badge-glass badge-{{ 'success' if m.status in ['Trained','Ready'] else 'warning' }}">{{ m.status }}</span></td>
+            <td class="small text-muted-glass">{{ m.trained_at.strftime('%Y-%m-%d %H:%M') if m.trained_at else 'Pending' }}</td>
+          </tr>
+        {% else %}
+          <tr><td colspan="7" class="text-center text-muted-glass py-4">No models trained yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="row g-3">
+  <div class="col-lg-6">
+    <div class="glass-card h-100">
+      <h5 class="mb-2">SHAP / Attribution — Donation Prediction</h5>
+      <p class="small text-muted-glass mb-3">{{ explainability.donation_explanation.method }}</p>
+      <div class="chart-box-sm"><canvas id="shapDonChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-6">
+    <div class="glass-card h-100">
+      <h5 class="mb-2">Retention Drivers — Logistic Regression</h5>
+      <p class="small text-muted-glass mb-3">{{ explainability.retention_explanation.method }}</p>
+      <div class="chart-box-sm"><canvas id="shapRetChart"></canvas></div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  const dFeats = {{ explainability.donation_explanation.features|tojson }};
+  makeBarChart('shapDonChart', dFeats.map(x => x.feature), dFeats.map(x => x.importance), 'Importance', true, '#00E5FF');
+  const rFeats = {{ explainability.retention_explanation.features|tojson }};
+  makeBarChart('shapRetChart', rFeats.map(x => x.feature), rFeats.map(x => x.importance), '|Coefficient|', true, '#2563EB');
+</script>
+{% endblock %}

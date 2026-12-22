@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if donor else 'Register' }} Donor{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1 class="page-title">{{ 'Edit Donor' if donor else 'Register Donor' }}</h1>
+  <a href="{{ url_for('donors.list_donors') }}" class="btn-glass">← Back</a>
+</div>
+<div class="glass-card" style="max-width:720px">
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label-glass">Full Name *</label><input name="full_name" value="{{ donor.full_name if donor else '' }}" class="form-control form-control-glass" required></div>
+      <div class="col-md-6"><label class="form-label-glass">Donor Type</label>
+        <select name="donor_type" class="form-select form-select-glass">{% for t in ['Individual','Corporate','Foundation','Community Group'] %}<option value="{{ t }}" {% if donor and donor.donor_type == t %}selected{% endif %}>{{ t }}</option>{% endfor %}</select>
+      </div>
+      <div class="col-md-6"><label class="form-label-glass">Email</label><input name="email" type="email" value="{{ donor.email if donor else '' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-6"><label class="form-label-glass">Phone</label><input name="phone" value="{{ donor.phone if donor else '' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-6"><label class="form-label-glass">City</label><input name="city" value="{{ donor.city if donor else '' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-6"><label class="form-label-glass">Preferred Category</label>
+        <select name="preferred_category" class="form-select form-select-glass">{% for c in categories %}<option value="{{ c }}" {% if donor and donor.preferred_category == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select>
+      </div>
+      <div class="col-12"><label class="form-label-glass">Notes</label><textarea name="notes" rows="3" class="form-control form-control-glass">{{ donor.notes if donor else '' }}</textarea></div>
+    </div>
+    <div class="mt-4 d-flex gap-2"><button class="btn-cyan" type="submit">Save Donor</button><a href="{{ url_for('donors.list_donors') }}" class="btn-glass">Cancel</a></div>
+  </form>
+</div>
+{% endblock %}

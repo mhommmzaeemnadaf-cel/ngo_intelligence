@@ -1,0 +1,214 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">Welcome back, {{ current_user.full_name.split(' ')[0] }}</h1>
+    <p class="page-subtitle">{{ today_str }} • Live operational metrics synced from {{ db_backend_label }}</p>
+  </div>
+  <div class="d-flex gap-2 flex-wrap">
+    <a href="{{ url_for('donations.add_donation') }}" class="btn-cyan"><i class="fa-solid fa-plus me-1"></i> Record Donation</a>
+    <a href="{{ url_for('ai.overview') }}" class="btn-glass"><i class="fa-solid fa-brain me-1 text-cyan"></i> AI Center</a>
+  </div>
+</div>
+
+<!-- 6 KPI Statistic Cards (Real Database Totals) -->
+<div class="row g-3 mb-4">
+  <div class="col-xl-2 col-md-4 col-sm-6">
+    <div class="glass-card kpi-card h-100">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="kpi-label">Total Donations</span>
+        <span class="kpi-icon"><i class="fa-solid fa-indian-rupee-sign"></i></span>
+      </div>
+      <div class="kpi-value">{{ kpis.total_donations|inr }}</div>
+      <div class="kpi-trend {% if kpis.donations_change >= 0 %}text-success{% else %}text-danger{% endif %}">
+        <i class="fa-solid fa-arrow-{% if kpis.donations_change >= 0 %}up{% else %}down{% endif %} me-1"></i>{{ kpis.donations_change }}% (30d)
+      </div>
+    </div>
+  </div>
+  <div class="col-xl-2 col-md-4 col-sm-6">
+    <div class="glass-card kpi-card h-100">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="kpi-label">Total Donors</span>
+        <span class="kpi-icon blue"><i class="fa-solid fa-users"></i></span>
+      </div>
+      <div class="kpi-value">{{ kpis.total_donors }}</div>
+      <div class="kpi-trend text-info"><i class="fa-solid fa-circle-dot me-1"></i>{{ kpis.donors_change }}% growth</div>
+    </div>
+  </div>
+  <div class="col-xl-2 col-md-4 col-sm-6">
+    <div class="glass-card kpi-card h-100">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="kpi-label">Active Volunteers</span>
+        <span class="kpi-icon green"><i class="fa-solid fa-people-group"></i></span>
+      </div>
+      <div class="kpi-value">{{ kpis.active_volunteers }}</div>
+      <div class="kpi-trend text-muted-glass">{{ kpis.total_vol_hours }} total hrs</div>
+    </div>
+  </div>
+  <div class="col-xl-2 col-md-4 col-sm-6">
+    <div class="glass-card kpi-card h-100">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="kpi-label">Beneficiaries</span>
+        <span class="kpi-icon blue"><i class="fa-solid fa-hands-holding-child"></i></span>
+      </div>
+      <div class="kpi-value">{{ kpis.total_beneficiaries }}</div>
+      <div class="kpi-trend text-success"><i class="fa-solid fa-shield-heart me-1"></i>Privacy protected</div>
+    </div>
+  </div>
+  <div class="col-xl-2 col-md-4 col-sm-6">
+    <div class="glass-card kpi-card h-100">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="kpi-label">Inventory Units</span>
+        <span class="kpi-icon amber"><i class="fa-solid fa-boxes-stacked"></i></span>
+      </div>
+      <div class="kpi-value">{{ "{:,.0f}".format(kpis.available_inventory) }}</div>
+      <div class="kpi-trend {% if kpis.low_stock_count > 0 %}text-warning{% else %}text-success{% endif %}">
+        {{ kpis.low_stock_count }} low • {{ kpis.expiring_soon_count }} expiring
+      </div>
+    </div>
+  </div>
+  <div class="col-xl-2 col-md-4 col-sm-6">
+    <div class="glass-card kpi-card h-100">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="kpi-label">Distributed</span>
+        <span class="kpi-icon green"><i class="fa-solid fa-truck-fast"></i></span>
+      </div>
+      <div class="kpi-value">{{ "{:,.0f}".format(kpis.resources_distributed) }}</div>
+      <div class="kpi-trend {% if kpis.distributed_change >= 0 %}text-success{% else %}text-warning{% endif %}">
+        {{ kpis.distributed_change }}% (30d)
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Row 1 Charts + AI Insights Panel -->
+<div class="row g-3 mb-4">
+  <div class="col-xl-8">
+    <div class="glass-card h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <h5 class="mb-0">Monthly Donation Trends</h5>
+          <small class="text-muted-glass">Actual historical contributions (INR)</small>
+        </div>
+        <span class="badge-glass badge-success">Historical Data</span>
+      </div>
+      <div class="chart-box"><canvas id="donationTrendChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-xl-4">
+    <div class="glass-card h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <h5 class="mb-0"><i class="fa-solid fa-sparkles text-cyan me-1"></i> AI Insights</h5>
+          <small class="text-muted-glass">Live trained model outputs</small>
+        </div>
+        <span class="badge-glass badge-cyan">ML Generated</span>
+      </div>
+      <div class="d-flex flex-column gap-2">
+        {% for ins in ai_insights %}
+          <a href="{{ ins.link }}" class="insight-item">
+            <div>
+              <div class="small fw-semibold text-light">{{ ins.title }}</div>
+              <div class="text-muted-glass" style="font-size:11.5px">{{ ins.detail }}</div>
+            </div>
+            <span class="badge-glass badge-{{ 'success' if ins.severity == 'success' else ('danger' if ins.severity == 'danger' else ('warning' if ins.severity == 'warning' else 'cyan')) }}">{{ ins.value }}</span>
+          </a>
+        {% else %}
+          <div class="text-muted-glass small py-4 text-center">
+            Run <code>scripts/train_all_models.py</code> or click Retrain in Model Performance to populate ML insights.
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Row 2 Charts: Category Distribution, Inventory Consumption, Beneficiary Growth, Volunteers -->
+<div class="row g-3 mb-4">
+  <div class="col-lg-4">
+    <div class="glass-card h-100">
+      <h6 class="mb-3">Donation Category Distribution</h6>
+      <div class="chart-box-sm"><canvas id="donationCatChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="glass-card h-100">
+      <h6 class="mb-3">Inventory Consumption</h6>
+      <div class="chart-box-sm"><canvas id="invConsumptionChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="glass-card h-100">
+      <h6 class="mb-3">Volunteer Hours by City</h6>
+      <div class="chart-box-sm"><canvas id="volParticipationChart"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3">
+  <div class="col-xl-5">
+    <div class="glass-card h-100">
+      <h6 class="mb-3">Beneficiary Growth (Cumulative)</h6>
+      <div class="chart-box-sm"><canvas id="benGrowthChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-xl-7">
+    <div class="glass-card h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="mb-0">Recent Donations</h6>
+        <a href="{{ url_for('donations.list_donations') }}" class="small text-cyan">View all →</a>
+      </div>
+      <div class="table-responsive">
+        <table class="table-glass">
+          <thead><tr><th>Receipt</th><th>Donor</th><th>Category</th><th>Amount</th><th>Status</th></tr></thead>
+          <tbody>
+            {% for d in recent_donations %}
+              <tr>
+                <td><a href="{{ url_for('donations.receipt', donation_id=d.id) }}">{{ d.receipt_number }}</a></td>
+                <td>{{ d.donor.full_name if d.donor else 'N/A' }}</td>
+                <td><span class="badge-glass badge-blue">{{ d.category }}</span></td>
+                <td class="fw-semibold">{{ d.amount|inr }}</td>
+                <td>
+                  {% if d.is_anomaly %}<span class="badge-glass badge-warning">Review</span>
+                  {% else %}<span class="badge-glass badge-success">{{ d.status }}</span>{% endif %}
+                </td>
+              </tr>
+            {% else %}
+              <tr><td colspan="5" class="text-center text-muted-glass py-4">No donations recorded yet.</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const chartData = {{ charts|tojson }};
+  makeLineChart('donationTrendChart', chartData.donation_trend.labels, [{
+    label: 'Actual Donations (INR)',
+    data: chartData.donation_trend.values,
+    borderColor: '#00E5FF',
+    backgroundColor: 'rgba(0, 229, 255, 0.14)',
+    fill: true,
+    tension: 0.35,
+    pointRadius: 3,
+    pointBackgroundColor: '#00E5FF',
+  }], { legend: false });
+
+  makeDoughnutChart('donationCatChart', chartData.donation_categories.labels, chartData.donation_categories.values);
+  makeBarChart('invConsumptionChart', chartData.inv_consumption.labels, chartData.inv_consumption.values, 'Units Distributed', false, '#2563EB');
+  makeBarChart('volParticipationChart', chartData.volunteer_participation.labels, chartData.volunteer_participation.values, 'Hours', true, '#10B981');
+  makeLineChart('benGrowthChart', chartData.beneficiary_growth.labels, [{
+    label: 'Registered Households',
+    data: chartData.beneficiary_growth.values,
+    borderColor: '#67E8F9',
+    backgroundColor: 'rgba(37, 99, 235, 0.16)',
+    fill: true,
+    tension: 0.3,
+  }], { legend: false });
+</script>
+{% endblock %}

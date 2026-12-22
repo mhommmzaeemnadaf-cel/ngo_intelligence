@@ -1,0 +1,26 @@
+{
+  "model_key": "demand_forecasting",
+  "model_name": "Category Demand Forecasting",
+  "algorithm": "Gradient Boosting Regression",
+  "task_type": "Regression",
+  "dataset_size": 87,
+  "metrics": {
+    "MAE": 30.9226,
+    "RMSE": 42.1331,
+    "R2": 0.7962
+  },
+  "feature_importance": {
+    "cat_idx": 0.5487,
+    "tx_count": 0.3488,
+    "rolling_3m": 0.0362,
+    "lag_1": 0.0248,
+    "month_cos": 0.0211,
+    "lag_2": 0.0121,
+    "month_sin": 0.0083
+  },
+  "status": "Trained",
+  "data_source_note": "Synthetic Demonstration Dataset (seed=42) - Not proof of real-world accuracy",
+  "trained_at": "2026-12-20T06:21:05.460405",
+  "saved_at": "2026-12-20T06:21:05.462665",
+  "artifact_path": "demand_forecasting.joblib"
+}

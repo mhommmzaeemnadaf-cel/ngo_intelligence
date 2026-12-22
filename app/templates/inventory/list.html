@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Inventory{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Inventory Management</h1><p class="page-subtitle">Track NGO stock, low-stock alerts, expiry risk &amp; consumption history</p></div>
+  <a href="{{ url_for('inventory.add_item') }}" class="btn-cyan"><i class="fa-solid fa-plus me-1"></i> Add Stock Item</a>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Total Batches</div><div class="kpi-value">{{ summary.total_items }}</div></div></div>
+  <div class="col-md-3"><a href="{{ url_for('inventory.list_inventory', alert='low') }}" class="glass-card kpi-card d-block"><div class="kpi-label">Low Stock Alerts</div><div class="kpi-value text-warning">{{ summary.low_stock }}</div></a></div>
+  <div class="col-md-3"><a href="{{ url_for('inventory.list_inventory', alert='expiry') }}" class="glass-card kpi-card d-block"><div class="kpi-label">Expiring (≤30d)</div><div class="kpi-value text-danger">{{ summary.expiring_soon }}</div></a></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Expired Batches</div><div class="kpi-value text-danger">{{ summary.expired }}</div></div></div>
+</div>
+
+<div class="glass-card mb-3 py-3">
+  <form class="row g-2 align-items-end" method="get">
+    <div class="col-md-5"><label class="form-label-glass">Search</label><input name="q" value="{{ filters.q }}" class="form-control form-control-glass" placeholder="Item name, code, storage..."></div>
+    <div class="col-md-3"><label class="form-label-glass">Category</label>
+      <select name="category" class="form-select form-select-glass"><option value="">All Categories</option>{% for c in categories %}<option value="{{ c }}" {% if filters.category == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select>
+    </div>
+    <div class="col-md-2"><label class="form-label-glass">Alert</label>
+      <select name="alert" class="form-select form-select-glass"><option value="">All</option><option value="low" {% if filters.alert == 'low' %}selected{% endif %}>Low Stock</option><option value="expiry" {% if filters.alert == 'expiry' %}selected{% endif %}>Expiring Soon</option></select>
+    </div>
+    <div class="col-md-2"><button class="btn-cyan w-100" type="submit">Filter</button></div>
+  </form>
+</div>
+
+<div class="glass-card">
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Code</th><th>Item Name</th><th>Category</th><th>Qty</th><th>Min</th><th>Expiry</th><th>Location</th><th>Status</th><th>ML Risk</th></tr></thead>
+      <tbody>
+        {% for i in items %}
+          <tr>
+            <td class="text-cyan small">{{ i.item_code }}</td>
+            <td><a href="{{ url_for('inventory.detail', item_id=i.id) }}" class="fw-semibold">{{ i.item_name }}</a></td>
+            <td>{{ i.category }}</td>
+            <td class="fw-semibold">{{ "{:,.1f}".format(i.quantity) }} {{ i.unit }}</td>
+            <td class="text-muted-glass">{{ "{:,.1f}".format(i.minimum_stock) }}</td>
+            <td>{% if i.expiry_date %}{{ i.expiry_date.isoformat() }} <small class="text-muted-glass">({{ i.days_to_expiry }}d)</small>{% else %}<span class="text-muted-glass">N/A</span>{% endif %}</td>
+            <td class="small">{{ i.storage_location }}</td>
+            <td><span class="badge-glass badge-{{ 'success' if i.status == 'Available' else ('warning' if i.status in ['Low Stock','Expiring Soon'] else 'danger') }}">{{ i.status }}</span></td>
+            <td><span class="badge-glass badge-{{ 'danger' if i.expiry_risk_level == 'High' else ('warning' if i.expiry_risk_level == 'Medium' else 'success') }}">{{ i.expiry_risk_level }}</span></td>
+          </tr>
+        {% else %}
+          <tr><td colspan="9" class="text-center text-muted-glass py-4">No inventory items found.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

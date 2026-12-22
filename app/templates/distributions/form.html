@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Record Distribution{% endblock %}
+{% block content %}
+<div class="page-header"><h1 class="page-title">Record Resource Distribution</h1><a href="{{ url_for('distributions.list_distributions') }}" class="btn-glass">← Back</a></div>
+<div class="glass-card" style="max-width:740px">
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label-glass">Beneficiary (Anonymized) *</label>
+        <select name="beneficiary_id" class="form-select form-select-glass" required>{% for b in beneficiaries %}<option value="{{ b.id }}">{{ b.anonymized_id }} — {{ b.primary_need }} ({{ b.urgency_level }})</option>{% endfor %}</select>
+      </div>
+      <div class="col-md-6"><label class="form-label-glass">Inventory Batch *</label>
+        <select name="inventory_id" class="form-select form-select-glass" required>{% for i in items %}<option value="{{ i.id }}">{{ i.item_name }} — {{ "%.1f"|format(i.quantity) }} {{ i.unit }} avail</option>{% endfor %}</select>
+      </div>
+      <div class="col-md-4"><label class="form-label-glass">Quantity to Dispatch *</label><input name="quantity_distributed" type="number" step="0.1" min="0.1" value="5" class="form-control form-control-glass" required></div>
+      <div class="col-md-4"><label class="form-label-glass">Link Pending Request</label>
+        <select name="request_id" class="form-select form-select-glass"><option value="">Optional...</option>{% for r in pending_requests %}<option value="{{ r.id }}">{{ r.request_code }} ({{ r.category }} {{ r.quantity_requested }})</option>{% endfor %}</select>
+      </div>
+      <div class="col-md-4"><label class="form-label-glass">Assigned Volunteer</label>
+        <select name="volunteer_id" class="form-select form-select-glass"><option value="">Optional...</option>{% for v in volunteers %}<option value="{{ v.id }}">{{ v.full_name }}</option>{% endfor %}</select>
+      </div>
+      <div class="col-12"><label class="form-label-glass">Notes</label><textarea name="notes" rows="2" class="form-control form-control-glass"></textarea></div>
+    </div>
+    <div class="mt-4 d-flex gap-2"><button class="btn-cyan" type="submit">Dispatch &amp; Deduct Stock</button><a href="{{ url_for('distributions.list_distributions') }}" class="btn-glass">Cancel</a></div>
+  </form>
+</div>
+{% endblock %}

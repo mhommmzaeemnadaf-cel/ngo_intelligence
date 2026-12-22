@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}Donor Intelligence{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Donor Intelligence</h1><p class="page-subtitle">Models 2, 3 &amp; 4: K-Means Segmentation • Logistic Regression Retention • Isolation Forest Anomalies</p></div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-4"><div class="glass-card h-100"><h6 class="mb-2">Donor Segments (K-Means)</h6><div class="small text-muted-glass mb-2">Silhouette: <strong class="text-cyan">{{ intel.segmentation.metrics.get('silhouette_score', 'N/A') }}</strong></div><div class="chart-box-sm"><canvas id="segChart"></canvas></div></div></div>
+  <div class="col-lg-4"><div class="glass-card h-100"><h6 class="mb-2">Anomaly Score Distribution (IF)</h6><div class="small text-muted-glass mb-2">Flagged for review: <strong class="text-warning">{{ intel.anomalies.flagged|length }}</strong> / {{ intel.anomalies.total_scanned }}</div><div class="chart-box-sm"><canvas id="anomHistChart"></canvas></div></div></div>
+  <div class="col-lg-4">
+    <div class="glass-card h-100">
+      <h6 class="mb-2">Retention Drivers (LogReg)</h6>
+      <div class="small text-muted-glass mb-2">Accuracy: <strong class="text-success">{{ intel.retention.metrics.get('accuracy', 'N/A') }}</strong> • F1: {{ intel.retention.metrics.get('f1_score', 'N/A') }}</div>
+      {% for f in explain.features[:5] %}
+        <div class="d-flex justify-content-between small mb-1"><span>{{ f.feature }}</span><span class="badge-glass badge-{{ 'success' if f.coefficient >= 0 else 'danger' }} py-0">{{ "%+.2f"|format(f.coefficient) }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- At-Risk Donors -->
+<div class="glass-card mb-4">
+  <h5 class="mb-3"><i class="fa-solid fa-user-clock text-warning me-2"></i>At-Risk Donors (Retention &lt; 50%) — {{ intel.retention.at_risk|length }} donors</h5>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Donor</th><th>Total</th><th>Freq</th><th>Recency (d)</th><th>Retention Prob.</th><th>Risk</th><th>Suggested Engagement</th></tr></thead>
+      <tbody>
+        {% for d in intel.retention.at_risk[:15] %}
+          <tr>
+            <td class="fw-semibold">{{ d.full_name }} <span class="text-cyan small">({{ d.donor_code }})</span></td>
+            <td>{{ d.total_donations|inr }}</td>
+            <td>{{ d.frequency|int }}</td>
+            <td>{{ d.recency_days }}</td>
+            <td>{{ "%.0f"|format(d.retention_probability * 100) }}%</td>
+            <td><span class="badge-glass badge-{{ 'danger' if d.risk_level == 'High Risk' else 'warning' }}">{{ d.risk_level }}</span></td>
+            <td class="small text-muted-glass">{{ d.suggested_action }}</td>
+          </tr>
+        {% else %}
+          <tr><td colspan="7" class="text-center text-muted-glass py-3">No donors currently flagged below 50%.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Isolation Forest Flagged Transactions -->
+<div class="glass-card">
+  <div class="d-flex justify-content-between align-items-center mb-2">
+    <h5 class="mb-0"><i class="fa-solid fa-triangle-exclamation text-warning me-2"></i>Flagged Transactions for Audit Review</h5>
+    <span class="badge-glass badge-muted">Never auto-classifies fraud</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Receipt</th><th>Donor</th><th>Date</th><th>Category</th><th>Amount</th><th>Anomaly Score</th><th>Review Reason</th></tr></thead>
+      <tbody>
+        {% for a in intel.anomalies.flagged[:15] %}
+          <tr>
+            <td class="text-cyan">{{ a.receipt_number }}</td>
+            <td>{{ a.donor_code }}</td>
+            <td>{{ a.donation_date }}</td>
+            <td>{{ a.category }}</td>
+            <td class="fw-bold">{{ a.amount|inr }}</td>
+            <td><span class="badge-glass badge-warning">{{ "%.3f"|format(a.anomaly_score) }}</span></td>
+            <td class="small text-muted-glass">{{ a.reason }}</td>
+          </tr>
+        {% else %}
+          <tr><td colspan="7" class="text-center text-muted-glass py-3">No unusual patterns detected.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  const segs = {{ intel.segmentation.segments|tojson }};
+  makeDoughnutChart('segChart', Object.keys(segs), Object.values(segs));
+  const hist = {{ intel.anomalies.score_histogram|tojson }};
+  makeBarChart('anomHistChart', hist.map(x => x.bin.split(' ')[0]), hist.map(x => x.count), 'Tx Count', false, '#FBBF24');
+</script>
+{% endblock %}

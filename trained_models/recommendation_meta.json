@@ -1,0 +1,21 @@
+{
+  "model_key": "recommendation",
+  "model_name": "Donation Recommendation System",
+  "algorithm": "Content-Based Cosine Similarity",
+  "task_type": "Recommendation",
+  "dataset_size": 150,
+  "metrics": {
+    "top_priority_category": "Food",
+    "top_urgency_index": 0.4375,
+    "categories_evaluated": 6
+  },
+  "feature_importance": {
+    "Inventory Shortage Gap": 0.55,
+    "Beneficiary Urgency Demand": 0.45
+  },
+  "status": "Trained",
+  "data_source_note": "Synthetic Demonstration Dataset (seed=42) - Not proof of real-world accuracy",
+  "trained_at": "2026-12-20T06:21:05.065977",
+  "saved_at": "2026-12-20T06:21:05.066216",
+  "artifact_path": "recommendation.joblib"
+}

@@ -1,0 +1,23 @@
+{
+  "model_key": "sentiment_analysis",
+  "model_name": "Feedback Sentiment Analysis",
+  "algorithm": "VADER Lexicon Sentiment (NLTK/vaderSentiment)",
+  "task_type": "NLP Classification",
+  "dataset_size": 150,
+  "metrics": {
+    "positive_pct": 68.0,
+    "neutral_pct": 20.6667,
+    "negative_pct": 11.3333,
+    "avg_compound_score": 0.3811
+  },
+  "feature_importance": {
+    "Lexicon Polarity": 0.6,
+    "Intensifiers & Negation": 0.25,
+    "Punctuation Signals": 0.15
+  },
+  "status": "Trained",
+  "data_source_note": "Synthetic Demonstration Dataset (seed=42) - Not proof of real-world accuracy",
+  "trained_at": "2026-12-20T06:21:05.063983",
+  "saved_at": "2026-12-20T06:21:05.064221",
+  "artifact_path": "sentiment_analysis.joblib"
+}

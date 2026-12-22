@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Notifications{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Notification Center</h1><p class="page-subtitle">{{ unread }} unread alert(s) • Automated low stock, expiry, donor risk &amp; anomaly notifications</p></div>
+  <div class="d-flex gap-2">
+    <form method="post" action="{{ url_for('notifications.scan_alerts') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn-glass" type="submit"><i class="fa-solid fa-radar me-1"></i> Scan System Alerts</button></form>
+    <form method="post" action="{{ url_for('notifications.mark_all_read') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn-cyan" type="submit">Mark All Read</button></form>
+  </div>
+</div>
+
+<div class="d-flex gap-2 mb-3 flex-wrap">
+  {% for cat in ['', 'Inventory', 'Donations', 'Distribution', 'AI Alert'] %}
+    <a href="{{ url_for('notifications.index', category=cat) }}" class="btn-{{ 'cyan' if selected_category == cat else 'glass' }} py-1 px-3">{{ cat or 'All' }}</a>
+  {% endfor %}
+</div>
+
+<div class="d-flex flex-column gap-2">
+  {% for n in notifications %}
+    <div class="glass-card py-3 d-flex justify-content-between align-items-center gap-3 {% if n.is_read %}opacity-75{% endif %}">
+      <div>
+        <div class="d-flex align-items-center gap-2 mb-1">
+          <span class="badge-glass badge-{{ 'danger' if n.severity == 'danger' else ('warning' if n.severity == 'warning' else ('success' if n.severity == 'success' else 'cyan')) }}">{{ n.category }}</span>
+          <strong>{{ n.title }}</strong>
+          {% if not n.is_read %}<span class="badge-glass badge-cyan py-0 px-2">New</span>{% endif %}
+        </div>
+        <div class="small text-muted-glass">{{ n.message }} • {{ n.created_at.strftime('%Y-%m-%d %H:%M') }}</div>
+      </div>
+      <div class="d-flex gap-2">
+        {% if n.link_url %}<a href="{{ n.link_url }}" class="btn-glass py-1 px-3">Open</a>{% endif %}
+        {% if not n.is_read %}
+        <form method="post" action="{{ url_for('notifications.mark_read', notif_id=n.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn-glass py-1 px-2" type="submit" title="Mark read"><i class="fa-solid fa-check"></i></button></form>
+        {% endif %}
+      </div>
+    </div>
+  {% else %}
+    <div class="glass-card text-center text-muted-glass py-5">No notifications yet. Click <strong>Scan System Alerts</strong> to check inventory, expiry, and AI flags.</div>
+  {% endfor %}
+</div>
+{% endblock %}

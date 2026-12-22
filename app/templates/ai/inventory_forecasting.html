@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block title %}Inventory Forecasting{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Inventory &amp; Demand Forecasting</h1><p class="page-subtitle">Models 5, 10 &amp; 11: {{ intel.forecast.algorithm }} • Random Forest Expiry Risk • Gradient Boosting Demand</p></div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-md-4"><div class="glass-card kpi-card"><div class="kpi-label">Inv. Model R² / RMSE</div><div class="kpi-value text-cyan fs-4">{{ intel.forecast.metrics.get('R2', 'N/A') }} <small class="text-muted-glass">/ {{ intel.forecast.metrics.get('RMSE', 'N/A') }}</small></div></div></div>
+  <div class="col-md-4"><div class="glass-card kpi-card"><div class="kpi-label">Expiry Classifier Accuracy</div><div class="kpi-value text-success">{{ intel.expiry.metrics.get('accuracy', 'N/A') }}</div></div></div>
+  <div class="col-md-4"><div class="glass-card kpi-card"><div class="kpi-label">High Expiry Risk Batches</div><div class="kpi-value text-danger">{{ intel.expiry.counts.get('High', 0) }}</div></div></div>
+</div>
+
+{% if intel.demand.warnings %}
+<div class="alert alert-glass alert-warning mb-4">
+  <strong><i class="fa-solid fa-bolt me-1"></i> Demand Surge Warnings:</strong>
+  {% for w in intel.demand.warnings %} <span class="ms-2">• {{ w }}</span> {% endfor %}
+</div>
+{% endif %}
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-7">
+    <div class="glass-card h-100">
+      <h5 class="mb-3">30-Day Stock vs Predicted Demand</h5>
+      <div class="chart-box"><canvas id="invDemandChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="glass-card h-100">
+      <h5 class="mb-3">Expiry Risk Distribution</h5>
+      <div class="chart-box"><canvas id="expiryRiskChart"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<div class="glass-card mb-4">
+  <h5 class="mb-3">Category Restocking Forecast</h5>
+  <table class="table-glass">
+    <thead><tr><th>Category</th><th>Current Stock</th><th>Predicted 30d Demand</th><th>Projected Shortage</th><th>Recommended Restock</th><th>Status</th></tr></thead>
+    <tbody>
+      {% for f in intel.forecast.forecasts %}
+        <tr>
+          <td class="fw-semibold">{{ f.category }}</td>
+          <td>{{ f.current_stock }}</td>
+          <td>{{ f.predicted_demand_30d }}</td>
+          <td class="text-{{ 'danger' if f.projected_shortage > 0 else 'muted-glass' }}">{{ f.projected_shortage }}</td>
+          <td class="text-cyan fw-semibold">{{ f.recommended_restock }}</td>
+          <td><span class="badge-glass badge-{{ 'danger' if f.status == 'Shortage Risk' else ('warning' if f.status == 'Tight' else 'success') }}">{{ f.status }}</span></td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="glass-card">
+  <h5 class="mb-3">Perishable Batches — ML Expiry Risk + Deterministic Alerts</h5>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Item</th><th>Category</th><th>Qty</th><th>Expiry Date</th><th>Days Left</th><th>Days of Supply</th><th>Risk</th><th>Alert</th></tr></thead>
+      <tbody>
+        {% for x in intel.expiry['items'][:18] %}
+          <tr>
+            <td class="fw-semibold">{{ x.item_name }}</td>
+            <td>{{ x.category }}</td>
+            <td>{{ x.quantity }} {{ x.unit }}</td>
+            <td>{{ x.expiry_date }}</td>
+            <td>{{ x.days_to_expiry }}d</td>
+            <td>{{ x.days_of_supply }}d</td>
+            <td><span class="badge-glass badge-{{ 'danger' if x.risk_level == 'High' else ('warning' if x.risk_level == 'Medium' else 'success') }}">{{ x.risk_level }}</span></td>
+            <td class="small text-warning">{{ x.deterministic_alert or 'ML evaluated' }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  const invFc = {{ intel.forecast.forecasts|tojson }};
+  const el = document.getElementById('invDemandChart');
+  if (el) {
+    new Chart(el, {
+      type: 'bar',
+      data: {
+        labels: invFc.map(x => x.category),
+        datasets: [
+          { label: 'Current Stock', data: invFc.map(x => x.current_stock), backgroundColor: '#10B981AA', borderRadius: 6 },
+          { label: 'Predicted 30d Demand', data: invFc.map(x => x.predicted_demand_30d), backgroundColor: '#00E5FFCC', borderRadius: 6 },
+        ],
+      },
+      options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true } } },
+    });
+  }
+  const expCounts = {{ intel.expiry.counts|tojson }};
+  makeDoughnutChart('expiryRiskChart', ['High', 'Medium', 'Low'], [expCounts.High || 0, expCounts.Medium || 0, expCounts.Low || 0]);
+</script>
+{% endblock %}

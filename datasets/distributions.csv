@@ -1,0 +1,721 @@
+distribution_code,beneficiary_code,item_code,category,quantity_distributed,unit,distribution_date,status,allocation_source,family_size,urgency_score
+DST-2024-00718,BEN-0040,INV-0019,Other resources,21.6,units,2024-12-20,Completed,AI Optimized,6,3
+DST-2024-00191,BEN-0050,INV-0025,Food,17.9,liters,2024-12-20,Completed,Manual,5,4
+DST-2024-00044,BEN-0060,INV-0020,Other resources,9.5,kits,2024-12-20,Completed,AI Optimized,3,3
+DST-2024-00184,BEN-0021,INV-0004,Food,18.9,tins,2024-12-20,Completed,AI Optimized,2,3
+DST-2024-00097,BEN-0011,INV-0020,Other resources,15.2,kits,2024-12-21,Completed,Manual,4,3
+DST-2024-00222,BEN-0043,INV-0017,Educational materials,17.3,kits,2024-12-21,Completed,Manual,6,3
+DST-2024-00605,BEN-0120,INV-0010,Medicines,13.7,bottles,2024-12-22,Completed,Manual,4,3
+DST-2024-00374,BEN-0048,INV-0019,Other resources,8.8,units,2024-12-22,Completed,Manual,3,3
+DST-2024-00380,BEN-0047,INV-0001,Food,30.1,kg,2024-12-22,Completed,Manual,4,3
+DST-2024-00299,BEN-0060,INV-0006,Clothes,9.9,pieces,2024-12-22,Completed,AI Optimized,3,3
+DST-2024-00269,BEN-0045,INV-0014,Medicines,8.0,bottles,2024-12-22,Completed,Manual,2,2
+DST-2024-00550,BEN-0023,INV-0001,Food,19.2,kg,2024-12-23,Completed,Manual,6,4
+DST-2024-00102,BEN-0077,INV-0003,Food,24.8,kg,2024-12-23,Completed,Manual,5,3
+DST-2024-00146,BEN-0081,INV-0001,Food,17.3,kg,2024-12-24,Completed,AI Optimized,3,1
+DST-2024-00400,BEN-0034,INV-0029,Clothes,7.1,pieces,2024-12-24,Completed,AI Optimized,1,1
+DST-2024-00131,BEN-0103,INV-0003,Food,42.0,kg,2024-12-26,Completed,Manual,6,3
+DST-2024-00682,BEN-0052,INV-0021,Food,26.1,kg,2024-12-27,Completed,Manual,5,1
+DST-2024-00069,BEN-0087,INV-0028,Clothes,14.5,pieces,2024-12-27,Completed,Manual,6,3
+DST-2024-00006,BEN-0115,INV-0024,Food,18.9,tins,2024-12-28,Completed,Manual,2,2
+DST-2024-00713,BEN-0072,INV-0011,Medicines,16.6,packs,2024-12-28,Completed,Manual,6,3
+DST-2025-00162,BEN-0024,INV-0019,Other resources,9.3,units,2025-01-02,Completed,AI Optimized,2,3
+DST-2025-00110,BEN-0112,INV-0023,Food,29.9,kg,2025-01-04,Completed,Manual,8,3
+DST-2025-00150,BEN-0120,INV-0017,Educational materials,15.3,kits,2025-01-05,Completed,AI Optimized,4,3
+DST-2025-00130,BEN-0050,INV-0026,Clothes,9.9,pieces,2025-01-07,Completed,Manual,5,4
+DST-2025-00501,BEN-0015,INV-0016,Educational materials,13.9,sets,2025-01-07,Completed,Manual,6,3
+DST-2025-00640,BEN-0089,INV-0015,Educational materials,16.3,packs,2025-01-11,Completed,Manual,7,1
+DST-2025-00624,BEN-0067,INV-0020,Other resources,9.3,kits,2025-01-13,Completed,Manual,3,2
+DST-2025-00190,BEN-0059,INV-0022,Food,24.9,kg,2025-01-14,Completed,Manual,5,3
+DST-2025-00135,BEN-0044,INV-0019,Other resources,19.5,units,2025-01-15,Completed,Manual,7,3
+DST-2025-00272,BEN-0033,INV-0010,Medicines,6.2,bottles,2025-01-16,Completed,AI Optimized,1,1
+DST-2025-00462,BEN-0074,INV-0027,Clothes,26.4,sets,2025-01-16,Completed,Manual,7,4
+DST-2025-00002,BEN-0090,INV-0015,Educational materials,7.7,packs,2025-01-16,Completed,AI Optimized,1,2
+DST-2025-00048,BEN-0036,INV-0009,Clothes,7.3,pieces,2025-01-17,Completed,Manual,2,2
+DST-2025-00595,BEN-0003,INV-0012,Medicines,13.5,kits,2025-01-17,Completed,AI Optimized,4,1
+DST-2025-00458,BEN-0068,INV-0025,Food,18.8,liters,2025-01-17,Completed,Manual,3,2
+DST-2025-00356,BEN-0053,INV-0020,Other resources,11.3,kits,2025-01-19,Completed,AI Optimized,2,2
+DST-2025-00660,BEN-0088,INV-0004,Food,35.8,tins,2025-01-19,Completed,Manual,8,1
+DST-2025-00487,BEN-0081,INV-0021,Food,17.6,kg,2025-01-20,Completed,Manual,3,1
+DST-2025-00181,BEN-0013,INV-0028,Clothes,15.4,pieces,2025-01-21,Completed,AI Optimized,5,4
+DST-2025-00141,BEN-0030,INV-0008,Clothes,9.3,pieces,2025-01-21,Completed,Manual,5,4
+DST-2025-00247,BEN-0112,INV-0019,Other resources,16.3,units,2025-01-23,Completed,AI Optimized,8,3
+DST-2025-00078,BEN-0107,INV-0026,Clothes,13.3,pieces,2025-01-23,Completed,Manual,5,2
+DST-2025-00229,BEN-0070,INV-0021,Food,37.8,kg,2025-01-24,Completed,Manual,6,4
+DST-2025-00533,BEN-0059,INV-0001,Food,25.2,kg,2025-01-25,Completed,Manual,5,3
+DST-2025-00296,BEN-0070,INV-0013,Medicines,19.1,strips,2025-01-25,Completed,Manual,6,4
+DST-2025-00478,BEN-0040,INV-0011,Medicines,16.0,packs,2025-01-26,Completed,Manual,6,3
+DST-2025-00648,BEN-0104,INV-0010,Medicines,20.6,bottles,2025-01-26,Completed,Manual,8,4
+DST-2025-00057,BEN-0082,INV-0005,Food,46.5,liters,2025-01-27,Completed,Manual,5,2
+DST-2025-00010,BEN-0074,INV-0008,Clothes,13.6,pieces,2025-01-27,Completed,Manual,7,4
+DST-2025-00282,BEN-0036,INV-0008,Clothes,10.2,pieces,2025-01-28,Completed,Manual,2,2
+DST-2025-00417,BEN-0055,INV-0008,Clothes,23.6,pieces,2025-01-28,Completed,Manual,8,2
+DST-2025-00013,BEN-0025,INV-0013,Medicines,1.8,strips,2025-01-29,Completed,AI Optimized,3,2
+DST-2025-00091,BEN-0056,INV-0026,Clothes,9.2,pieces,2025-01-31,Completed,Manual,3,1
+DST-2025-00264,BEN-0053,INV-0001,Food,11.9,kg,2025-01-31,Completed,AI Optimized,2,2
+DST-2025-00121,BEN-0073,INV-0017,Educational materials,11.8,kits,2025-01-31,Completed,Manual,4,2
+DST-2025-00270,BEN-0084,INV-0026,Clothes,19.0,pieces,2025-01-31,Completed,Manual,7,3
+DST-2025-00239,BEN-0087,INV-0008,Clothes,14.6,pieces,2025-02-01,Completed,Manual,6,3
+DST-2025-00429,BEN-0105,INV-0023,Food,13.1,kg,2025-02-02,Completed,Manual,1,2
+DST-2025-00098,BEN-0102,INV-0022,Food,16.4,kg,2025-02-02,Completed,Manual,6,4
+DST-2025-00474,BEN-0028,INV-0011,Medicines,7.8,packs,2025-02-02,Completed,Manual,4,1
+DST-2025-00567,BEN-0037,INV-0004,Food,14.4,tins,2025-02-03,Completed,Manual,6,3
+DST-2025-00059,BEN-0098,INV-0030,Medicines,11.4,bottles,2025-02-04,Completed,Manual,4,1
+DST-2025-00093,BEN-0034,INV-0001,Food,8.2,kg,2025-02-05,Completed,Manual,1,1
+DST-2025-00347,BEN-0092,INV-0013,Medicines,6.1,strips,2025-02-09,Completed,Manual,1,2
+DST-2025-00357,BEN-0066,INV-0026,Clothes,11.4,pieces,2025-02-10,Completed,Manual,7,2
+DST-2025-00211,BEN-0016,INV-0002,Food,15.8,kg,2025-02-11,Completed,Manual,3,2
+DST-2025-00541,BEN-0116,INV-0011,Medicines,18.5,packs,2025-02-14,Completed,Manual,8,2
+DST-2025-00180,BEN-0003,INV-0016,Educational materials,10.3,sets,2025-02-15,Completed,AI Optimized,4,1
+DST-2025-00529,BEN-0099,INV-0028,Clothes,8.2,pieces,2025-02-15,Completed,Manual,5,3
+DST-2025-00521,BEN-0107,INV-0011,Medicines,10.0,packs,2025-02-16,Completed,Manual,5,2
+DST-2025-00477,BEN-0028,INV-0004,Food,16.2,tins,2025-02-17,Completed,Manual,4,1
+DST-2025-00494,BEN-0039,INV-0017,Educational materials,14.5,kits,2025-02-19,Completed,AI Optimized,4,3
+DST-2025-00321,BEN-0066,INV-0002,Food,21.1,kg,2025-02-19,Completed,Manual,7,2
+DST-2025-00218,BEN-0050,INV-0002,Food,15.0,kg,2025-02-21,Completed,Manual,5,4
+DST-2025-00227,BEN-0080,INV-0018,Educational materials,7.1,units,2025-02-22,Completed,Manual,8,3
+DST-2025-00047,BEN-0054,INV-0009,Clothes,10.5,pieces,2025-02-22,Completed,Manual,4,2
+DST-2025-00140,BEN-0098,INV-0028,Clothes,10.8,pieces,2025-02-24,Completed,Manual,4,1
+DST-2025-00422,BEN-0025,INV-0002,Food,11.4,kg,2025-02-26,Completed,Manual,3,2
+DST-2025-00489,BEN-0105,INV-0028,Clothes,5.8,pieces,2025-02-26,Completed,AI Optimized,1,2
+DST-2025-00022,BEN-0008,INV-0016,Educational materials,6.7,sets,2025-02-27,Completed,Manual,3,1
+DST-2025-00663,BEN-0105,INV-0026,Clothes,4.4,pieces,2025-02-27,Completed,Manual,1,2
+DST-2025-00322,BEN-0059,INV-0013,Medicines,8.6,strips,2025-02-27,Completed,Manual,5,3
+DST-2025-00206,BEN-0093,INV-0009,Clothes,15.0,pieces,2025-02-27,Completed,AI Optimized,6,3
+DST-2025-00517,BEN-0081,INV-0026,Clothes,8.9,pieces,2025-03-01,Completed,Manual,3,1
+DST-2025-00051,BEN-0044,INV-0022,Food,25.9,kg,2025-03-05,Completed,Manual,7,3
+DST-2025-00252,BEN-0028,INV-0015,Educational materials,10.9,packs,2025-03-05,Completed,Manual,4,1
+DST-2025-00524,BEN-0101,INV-0009,Clothes,8.0,pieces,2025-03-06,Completed,Manual,4,4
+DST-2025-00035,BEN-0083,INV-0014,Medicines,10.3,bottles,2025-03-08,Completed,Manual,5,3
+DST-2025-00327,BEN-0008,INV-0029,Clothes,7.6,pieces,2025-03-09,Completed,Manual,3,1
+DST-2025-00388,BEN-0039,INV-0015,Educational materials,10.8,packs,2025-03-10,Completed,Manual,4,3
+DST-2025-00187,BEN-0075,INV-0029,Clothes,11.2,pieces,2025-03-10,Completed,Manual,6,4
+DST-2025-00686,BEN-0082,INV-0011,Medicines,8.7,packs,2025-03-11,Completed,Manual,5,2
+DST-2025-00350,BEN-0062,INV-0005,Food,24.7,liters,2025-03-13,Completed,Manual,7,3
+DST-2025-00528,BEN-0103,INV-0024,Food,22.2,tins,2025-03-13,Completed,Manual,6,3
+DST-2025-00669,BEN-0044,INV-0027,Clothes,10.0,sets,2025-03-16,Completed,Manual,7,3
+DST-2025-00368,BEN-0001,INV-0015,Educational materials,13.8,packs,2025-03-16,Completed,Manual,5,3
+DST-2025-00408,BEN-0085,INV-0008,Clothes,5.8,pieces,2025-03-17,Completed,Manual,3,3
+DST-2025-00581,BEN-0101,INV-0009,Clothes,9.0,pieces,2025-03-17,Completed,Manual,4,4
+DST-2025-00119,BEN-0023,INV-0017,Educational materials,6.3,kits,2025-03-18,Completed,Manual,6,4
+DST-2025-00480,BEN-0050,INV-0027,Clothes,8.1,sets,2025-03-18,Completed,Manual,5,4
+DST-2025-00315,BEN-0077,INV-0008,Clothes,10.8,pieces,2025-03-23,Completed,Manual,5,3
+DST-2025-00200,BEN-0062,INV-0020,Other resources,15.7,kits,2025-03-24,Completed,AI Optimized,7,3
+DST-2025-00542,BEN-0036,INV-0007,Clothes,5.2,sets,2025-03-24,Completed,Manual,2,2
+DST-2025-00583,BEN-0102,INV-0005,Food,24.1,liters,2025-03-26,Completed,Manual,6,4
+DST-2025-00107,BEN-0039,INV-0012,Medicines,9.1,kits,2025-03-27,Completed,Manual,4,3
+DST-2025-00266,BEN-0048,INV-0016,Educational materials,7.8,sets,2025-03-28,Completed,AI Optimized,3,3
+DST-2025-00539,BEN-0037,INV-0026,Clothes,16.0,pieces,2025-03-28,Completed,Manual,6,3
+DST-2025-00023,BEN-0071,INV-0024,Food,17.6,tins,2025-03-30,Completed,AI Optimized,3,2
+DST-2025-00412,BEN-0023,INV-0010,Medicines,9.6,bottles,2025-03-31,Completed,Manual,6,4
+DST-2025-00503,BEN-0091,INV-0023,Food,25.2,kg,2025-03-31,Completed,Manual,5,3
+DST-2025-00440,BEN-0079,INV-0008,Clothes,6.7,pieces,2025-04-01,Completed,Manual,1,2
+DST-2025-00428,BEN-0093,INV-0012,Medicines,8.3,kits,2025-04-02,Completed,Manual,6,3
+DST-2025-00287,BEN-0113,INV-0026,Clothes,9.8,pieces,2025-04-03,Completed,Manual,3,2
+DST-2025-00561,BEN-0063,INV-0026,Clothes,11.6,pieces,2025-04-06,Completed,Manual,5,2
+DST-2025-00225,BEN-0107,INV-0025,Food,12.6,liters,2025-04-06,Completed,Manual,5,2
+DST-2025-00677,BEN-0071,INV-0014,Medicines,7.3,bottles,2025-04-07,Completed,Manual,3,2
+DST-2025-00142,BEN-0081,INV-0025,Food,16.8,liters,2025-04-08,Completed,Manual,3,1
+DST-2025-00332,BEN-0066,INV-0017,Educational materials,12.0,kits,2025-04-08,Completed,Manual,7,2
+DST-2025-00203,BEN-0080,INV-0010,Medicines,15.4,bottles,2025-04-08,Completed,AI Optimized,8,3
+DST-2025-00068,BEN-0017,INV-0014,Medicines,13.9,bottles,2025-04-09,Completed,Manual,5,4
+DST-2025-00455,BEN-0027,INV-0027,Clothes,3.2,sets,2025-04-09,Completed,AI Optimized,2,1
+DST-2025-00179,BEN-0022,INV-0009,Clothes,4.8,pieces,2025-04-13,Completed,Manual,3,1
+DST-2025-00120,BEN-0114,INV-0009,Clothes,6.3,pieces,2025-04-14,Completed,Manual,1,3
+DST-2025-00038,BEN-0029,INV-0018,Educational materials,9.6,units,2025-04-15,Completed,AI Optimized,4,1
+DST-2025-00331,BEN-0102,INV-0025,Food,14.8,liters,2025-04-16,Completed,Manual,6,4
+DST-2025-00613,BEN-0102,INV-0028,Clothes,10.7,pieces,2025-04-18,Completed,Manual,6,4
+DST-2025-00575,BEN-0050,INV-0028,Clothes,8.9,pieces,2025-04-19,Completed,Manual,5,4
+DST-2025-00442,BEN-0013,INV-0028,Clothes,12.9,pieces,2025-04-19,Completed,Manual,5,4
+DST-2025-00626,BEN-0073,INV-0030,Medicines,13.8,bottles,2025-04-19,Completed,Manual,4,2
+DST-2025-00050,BEN-0004,INV-0019,Other resources,11.1,units,2025-04-19,Completed,Manual,6,4
+DST-2025-00687,BEN-0050,INV-0027,Clothes,9.5,sets,2025-04-20,Completed,Manual,5,4
+DST-2025-00664,BEN-0064,INV-0018,Educational materials,6.4,units,2025-04-21,Completed,Manual,3,3
+DST-2025-00571,BEN-0055,INV-0013,Medicines,8.4,strips,2025-04-21,Completed,Manual,8,2
+DST-2025-00601,BEN-0002,INV-0030,Medicines,5.9,bottles,2025-04-23,Completed,Manual,8,2
+DST-2025-00707,BEN-0074,INV-0007,Clothes,17.2,sets,2025-04-24,Completed,Manual,7,4
+DST-2025-00484,BEN-0061,INV-0022,Food,8.9,kg,2025-04-25,Completed,Manual,2,2
+DST-2025-00001,BEN-0051,INV-0011,Medicines,14.3,packs,2025-04-26,Completed,AI Optimized,6,3
+DST-2025-00018,BEN-0022,INV-0017,Educational materials,5.7,kits,2025-04-28,Completed,Manual,3,1
+DST-2025-00496,BEN-0117,INV-0003,Food,9.9,kg,2025-05-02,Completed,Manual,3,3
+DST-2025-00133,BEN-0067,INV-0018,Educational materials,7.1,units,2025-05-03,Completed,Manual,3,2
+DST-2025-00537,BEN-0116,INV-0005,Food,21.5,liters,2025-05-04,Completed,Manual,8,2
+DST-2025-00449,BEN-0065,INV-0024,Food,9.6,tins,2025-05-05,Completed,Manual,1,1
+DST-2025-00255,BEN-0057,INV-0004,Food,19.5,tins,2025-05-06,Completed,AI Optimized,4,3
+DST-2025-00577,BEN-0099,INV-0002,Food,17.3,kg,2025-05-06,Completed,AI Optimized,5,3
+DST-2025-00258,BEN-0035,INV-0027,Clothes,5.4,sets,2025-05-07,Completed,Manual,1,2
+DST-2025-00168,BEN-0105,INV-0016,Educational materials,7.8,sets,2025-05-08,Completed,AI Optimized,1,2
+DST-2025-00569,BEN-0041,INV-0010,Medicines,8.8,bottles,2025-05-09,Completed,Manual,4,1
+DST-2025-00337,BEN-0021,INV-0026,Clothes,8.8,pieces,2025-05-09,Completed,Manual,2,3
+DST-2025-00402,BEN-0033,INV-0010,Medicines,3.3,bottles,2025-05-10,Completed,Manual,1,1
+DST-2025-00367,BEN-0091,INV-0003,Food,22.9,kg,2025-05-12,Completed,Manual,5,3
+DST-2025-00060,BEN-0107,INV-0016,Educational materials,11.5,sets,2025-05-14,Completed,Manual,5,2
+DST-2025-00622,BEN-0085,INV-0030,Medicines,8.2,bottles,2025-05-14,Completed,AI Optimized,3,3
+DST-2025-00410,BEN-0075,INV-0020,Other resources,11.0,kits,2025-05-14,Completed,Manual,6,4
+DST-2025-00646,BEN-0107,INV-0018,Educational materials,9.8,units,2025-05-16,Completed,Manual,5,2
+DST-2025-00712,BEN-0015,INV-0024,Food,28.4,tins,2025-05-19,Completed,Manual,6,3
+DST-2025-00036,BEN-0112,INV-0007,Clothes,15.2,sets,2025-05-27,Completed,Manual,8,3
+DST-2025-00557,BEN-0040,INV-0002,Food,20.0,kg,2025-05-27,Completed,Manual,6,3
+DST-2025-00300,BEN-0029,INV-0007,Clothes,10.9,sets,2025-05-29,Completed,Manual,4,1
+DST-2025-00536,BEN-0048,INV-0002,Food,15.9,kg,2025-06-01,Completed,Manual,3,3
+DST-2025-00027,BEN-0003,INV-0005,Food,20.8,liters,2025-06-02,Completed,Manual,4,1
+DST-2025-00149,BEN-0061,INV-0027,Clothes,11.7,sets,2025-06-02,Completed,Manual,2,2
+DST-2025-00336,BEN-0086,INV-0025,Food,24.6,liters,2025-06-03,Completed,Manual,7,2
+DST-2025-00084,BEN-0061,INV-0029,Clothes,7.6,pieces,2025-06-03,Completed,Manual,2,2
+DST-2025-00152,BEN-0120,INV-0008,Clothes,7.8,pieces,2025-06-05,Completed,Manual,4,3
+DST-2025-00498,BEN-0084,INV-0028,Clothes,15.3,pieces,2025-06-05,Completed,Manual,7,3
+DST-2025-00468,BEN-0052,INV-0012,Medicines,12.2,kits,2025-06-06,Completed,Manual,5,1
+DST-2025-00361,BEN-0098,INV-0007,Clothes,9.9,sets,2025-06-06,Completed,Manual,4,1
+DST-2025-00058,BEN-0027,INV-0022,Food,14.6,kg,2025-06-06,Completed,AI Optimized,2,1
+DST-2025-00205,BEN-0113,INV-0013,Medicines,5.9,strips,2025-06-07,Completed,Manual,3,2
+DST-2025-00426,BEN-0106,INV-0026,Clothes,19.2,pieces,2025-06-11,Completed,AI Optimized,8,3
+DST-2025-00703,BEN-0066,INV-0013,Medicines,7.0,strips,2025-06-12,Completed,Manual,7,2
+DST-2025-00585,BEN-0039,INV-0010,Medicines,8.2,bottles,2025-06-12,Completed,Manual,4,3
+DST-2025-00578,BEN-0077,INV-0023,Food,20.5,kg,2025-06-12,Completed,AI Optimized,5,3
+DST-2025-00490,BEN-0095,INV-0014,Medicines,7.8,bottles,2025-06-13,Completed,Manual,1,2
+DST-2025-00046,BEN-0026,INV-0022,Food,22.8,kg,2025-06-14,Completed,AI Optimized,3,3
+DST-2025-00467,BEN-0100,INV-0029,Clothes,8.0,pieces,2025-06-15,Completed,AI Optimized,2,3
+DST-2025-00158,BEN-0014,INV-0027,Clothes,11.7,sets,2025-06-17,Completed,Manual,5,3
+DST-2025-00021,BEN-0031,INV-0010,Medicines,13.4,bottles,2025-06-18,Completed,Manual,6,4
+DST-2025-00328,BEN-0116,INV-0005,Food,34.2,liters,2025-06-18,Completed,Manual,8,2
+DST-2025-00418,BEN-0063,INV-0022,Food,18.0,kg,2025-06-18,Completed,Manual,5,2
+DST-2025-00330,BEN-0098,INV-0015,Educational materials,9.0,packs,2025-06-19,Completed,Manual,4,1
+DST-2025-00531,BEN-0094,INV-0003,Food,35.8,kg,2025-06-20,Completed,Manual,7,2
+DST-2025-00276,BEN-0104,INV-0017,Educational materials,18.3,kits,2025-06-27,Completed,Manual,8,4
+DST-2025-00399,BEN-0017,INV-0003,Food,17.8,kg,2025-06-27,Completed,Manual,5,4
+DST-2025-00122,BEN-0024,INV-0007,Clothes,8.1,sets,2025-06-27,Completed,Manual,2,3
+DST-2025-00056,BEN-0090,INV-0022,Food,8.5,kg,2025-06-29,Completed,Manual,1,2
+DST-2025-00469,BEN-0104,INV-0004,Food,30.7,tins,2025-06-30,Completed,Manual,8,4
+DST-2025-00297,BEN-0014,INV-0014,Medicines,8.7,bottles,2025-06-30,Completed,Manual,5,3
+DST-2025-00338,BEN-0056,INV-0029,Clothes,10.1,pieces,2025-07-02,Completed,Manual,3,1
+DST-2025-00293,BEN-0016,INV-0005,Food,19.6,liters,2025-07-02,Completed,Manual,3,2
+DST-2025-00566,BEN-0102,INV-0029,Clothes,13.9,pieces,2025-07-06,Completed,AI Optimized,6,4
+DST-2025-00025,BEN-0029,INV-0007,Clothes,16.9,sets,2025-07-07,Completed,Manual,4,1
+DST-2025-00100,BEN-0043,INV-0008,Clothes,15.5,pieces,2025-07-08,Completed,Manual,6,3
+DST-2025-00453,BEN-0064,INV-0014,Medicines,7.6,bottles,2025-07-11,Completed,Manual,3,3
+DST-2025-00717,BEN-0075,INV-0007,Clothes,13.9,sets,2025-07-12,Completed,Manual,6,4
+DST-2025-00587,BEN-0031,INV-0026,Clothes,19.0,pieces,2025-07-13,Completed,Manual,6,4
+DST-2025-00668,BEN-0068,INV-0029,Clothes,8.0,pieces,2025-07-15,Completed,AI Optimized,3,2
+DST-2025-00316,BEN-0079,INV-0029,Clothes,6.6,pieces,2025-07-16,Completed,AI Optimized,1,2
+DST-2025-00492,BEN-0017,INV-0020,Other resources,15.8,kits,2025-07-17,Completed,Manual,5,4
+DST-2025-00324,BEN-0076,INV-0028,Clothes,14.0,pieces,2025-07-17,Completed,Manual,5,4
+DST-2025-00028,BEN-0087,INV-0030,Medicines,15.2,bottles,2025-07-18,Completed,Manual,6,3
+DST-2025-00253,BEN-0084,INV-0022,Food,20.0,kg,2025-07-20,Completed,Manual,7,3
+DST-2025-00212,BEN-0015,INV-0001,Food,44.9,kg,2025-07-20,Completed,Manual,6,3
+DST-2025-00159,BEN-0093,INV-0022,Food,24.8,kg,2025-07-20,Completed,AI Optimized,6,3
+DST-2025-00111,BEN-0031,INV-0030,Medicines,12.7,bottles,2025-07-21,Completed,Manual,6,4
+DST-2025-00138,BEN-0051,INV-0002,Food,21.8,kg,2025-07-22,Completed,Manual,6,3
+DST-2025-00439,BEN-0111,INV-0019,Other resources,13.9,units,2025-07-23,Completed,Manual,5,3
+DST-2025-00254,BEN-0053,INV-0011,Medicines,8.5,packs,2025-07-24,Completed,Manual,2,2
+DST-2025-00431,BEN-0013,INV-0029,Clothes,16.0,pieces,2025-07-26,Completed,Manual,5,4
+DST-2025-00407,BEN-0009,INV-0019,Other resources,7.0,units,2025-07-28,Completed,Manual,6,3
+DST-2025-00604,BEN-0060,INV-0015,Educational materials,10.3,packs,2025-07-28,Completed,Manual,3,3
+DST-2025-00618,BEN-0034,INV-0029,Clothes,4.4,pieces,2025-07-28,Completed,AI Optimized,1,1
+DST-2025-00302,BEN-0114,INV-0019,Other resources,6.3,units,2025-07-29,Completed,AI Optimized,1,3
+DST-2025-00346,BEN-0009,INV-0015,Educational materials,15.8,packs,2025-07-29,Completed,Manual,6,3
+DST-2025-00008,BEN-0091,INV-0019,Other resources,14.9,units,2025-07-29,Completed,Manual,5,3
+DST-2025-00041,BEN-0076,INV-0026,Clothes,14.4,pieces,2025-07-30,Completed,Manual,5,4
+DST-2025-00456,BEN-0048,INV-0008,Clothes,17.5,pieces,2025-07-30,Completed,Manual,3,3
+DST-2025-00384,BEN-0116,INV-0022,Food,38.0,kg,2025-08-03,Completed,Manual,8,2
+DST-2025-00092,BEN-0042,INV-0007,Clothes,12.0,sets,2025-08-06,Completed,AI Optimized,1,2
+DST-2025-00249,BEN-0107,INV-0003,Food,29.5,kg,2025-08-07,Completed,Manual,5,2
+DST-2025-00576,BEN-0010,INV-0016,Educational materials,18.1,sets,2025-08-08,Completed,Manual,8,4
+DST-2025-00628,BEN-0093,INV-0028,Clothes,15.3,pieces,2025-08-10,Completed,Manual,6,3
+DST-2025-00639,BEN-0062,INV-0001,Food,21.2,kg,2025-08-10,Completed,Manual,7,3
+DST-2025-00623,BEN-0009,INV-0025,Food,21.8,liters,2025-08-12,Completed,Manual,6,3
+DST-2025-00568,BEN-0060,INV-0020,Other resources,12.3,kits,2025-08-15,Completed,Manual,3,3
+DST-2025-00481,BEN-0010,INV-0026,Clothes,21.7,pieces,2025-08-15,Completed,Manual,8,4
+DST-2025-00360,BEN-0002,INV-0008,Clothes,18.4,pieces,2025-08-15,Completed,Manual,8,2
+DST-2025-00153,BEN-0050,INV-0009,Clothes,7.3,pieces,2025-08-15,Completed,AI Optimized,5,4
+DST-2025-00207,BEN-0044,INV-0009,Clothes,9.0,pieces,2025-08-15,Completed,Manual,7,3
+DST-2025-00148,BEN-0012,INV-0028,Clothes,10.7,pieces,2025-08-17,Completed,Manual,5,3
+DST-2025-00670,BEN-0100,INV-0013,Medicines,7.7,strips,2025-08-19,Completed,Manual,2,3
+DST-2025-00632,BEN-0009,INV-0020,Other resources,13.1,kits,2025-08-20,Completed,Manual,6,3
+DST-2025-00243,BEN-0030,INV-0021,Food,19.9,kg,2025-08-21,Completed,Manual,5,4
+DST-2025-00397,BEN-0090,INV-0012,Medicines,5.9,kits,2025-08-21,Completed,Manual,1,2
+DST-2025-00647,BEN-0120,INV-0012,Medicines,9.9,kits,2025-08-21,Completed,Manual,4,3
+DST-2025-00716,BEN-0036,INV-0014,Medicines,7.8,bottles,2025-08-23,Completed,Manual,2,2
+DST-2025-00448,BEN-0114,INV-0007,Clothes,3.4,sets,2025-08-24,Completed,Manual,1,3
+DST-2025-00644,BEN-0049,INV-0011,Medicines,14.7,packs,2025-08-25,Completed,Manual,4,1
+DST-2025-00553,BEN-0100,INV-0013,Medicines,12.6,strips,2025-08-25,Completed,Manual,2,3
+DST-2025-00221,BEN-0039,INV-0013,Medicines,13.9,strips,2025-08-25,Completed,Manual,4,3
+DST-2025-00588,BEN-0076,INV-0026,Clothes,3.6,pieces,2025-08-26,Completed,Manual,5,4
+DST-2025-00715,BEN-0115,INV-0025,Food,21.7,liters,2025-08-27,Completed,Manual,2,2
+DST-2025-00024,BEN-0014,INV-0001,Food,25.7,kg,2025-08-28,Completed,AI Optimized,5,3
+DST-2025-00320,BEN-0110,INV-0018,Educational materials,15.6,units,2025-08-29,Completed,AI Optimized,6,3
+DST-2025-00681,BEN-0006,INV-0023,Food,14.1,kg,2025-08-29,Completed,Manual,1,1
+DST-2025-00637,BEN-0099,INV-0001,Food,23.3,kg,2025-08-29,Completed,Manual,5,3
+DST-2025-00175,BEN-0043,INV-0012,Medicines,18.5,kits,2025-08-30,Completed,Manual,6,3
+DST-2025-00329,BEN-0063,INV-0003,Food,30.6,kg,2025-08-31,Completed,AI Optimized,5,2
+DST-2025-00268,BEN-0063,INV-0007,Clothes,6.2,sets,2025-09-01,Completed,Manual,5,2
+DST-2025-00459,BEN-0110,INV-0005,Food,26.0,liters,2025-09-01,Completed,Manual,6,3
+DST-2025-00607,BEN-0028,INV-0013,Medicines,11.1,strips,2025-09-03,Completed,Manual,4,1
+DST-2025-00500,BEN-0011,INV-0022,Food,16.3,kg,2025-09-03,Completed,Manual,4,3
+DST-2025-00409,BEN-0022,INV-0006,Clothes,6.7,pieces,2025-09-05,Completed,Manual,3,1
+DST-2025-00615,BEN-0042,INV-0020,Other resources,5.1,kits,2025-09-11,Completed,Manual,1,2
+DST-2025-00319,BEN-0074,INV-0024,Food,28.4,tins,2025-09-13,Completed,Manual,7,4
+DST-2025-00067,BEN-0076,INV-0027,Clothes,18.1,sets,2025-09-13,Completed,Manual,5,4
+DST-2025-00310,BEN-0002,INV-0018,Educational materials,20.5,units,2025-09-14,Completed,Manual,8,2
+DST-2025-00172,BEN-0119,INV-0018,Educational materials,9.6,units,2025-09-15,Completed,AI Optimized,7,2
+DST-2025-00523,BEN-0058,INV-0024,Food,13.6,tins,2025-09-17,Completed,Manual,1,1
+DST-2025-00177,BEN-0086,INV-0007,Clothes,17.9,sets,2025-09-18,Completed,Manual,7,2
+DST-2025-00113,BEN-0066,INV-0011,Medicines,14.3,packs,2025-09-18,Completed,Manual,7,2
+DST-2025-00223,BEN-0115,INV-0024,Food,11.4,tins,2025-09-19,Completed,AI Optimized,2,2
+DST-2025-00709,BEN-0006,INV-0006,Clothes,3.5,pieces,2025-09-21,Completed,Manual,1,1
+DST-2025-00679,BEN-0078,INV-0027,Clothes,12.1,sets,2025-09-21,Completed,Manual,8,3
+DST-2025-00652,BEN-0020,INV-0009,Clothes,9.8,pieces,2025-09-23,Completed,Manual,4,2
+DST-2025-00616,BEN-0005,INV-0005,Food,21.3,liters,2025-09-26,Completed,Manual,6,4
+DST-2025-00134,BEN-0002,INV-0012,Medicines,13.3,kits,2025-09-28,Completed,Manual,8,2
+DST-2025-00649,BEN-0085,INV-0025,Food,15.4,liters,2025-09-29,Completed,Manual,3,3
+DST-2025-00193,BEN-0107,INV-0024,Food,12.8,tins,2025-09-29,Completed,AI Optimized,5,2
+DST-2025-00070,BEN-0107,INV-0029,Clothes,10.4,pieces,2025-10-01,Completed,Manual,5,2
+DST-2025-00633,BEN-0010,INV-0020,Other resources,15.6,kits,2025-10-02,Completed,Manual,8,4
+DST-2025-00335,BEN-0102,INV-0005,Food,29.3,liters,2025-10-03,Completed,Manual,6,4
+DST-2025-00232,BEN-0052,INV-0003,Food,19.4,kg,2025-10-03,Completed,AI Optimized,5,1
+DST-2025-00307,BEN-0080,INV-0022,Food,28.5,kg,2025-10-05,Completed,Manual,8,3
+DST-2025-00033,BEN-0071,INV-0013,Medicines,4.3,strips,2025-10-05,Completed,Manual,3,2
+DST-2025-00174,BEN-0059,INV-0009,Clothes,2.5,pieces,2025-10-05,Completed,Manual,5,3
+DST-2025-00513,BEN-0027,INV-0017,Educational materials,9.1,kits,2025-10-06,Completed,Manual,2,1
+DST-2025-00112,BEN-0105,INV-0003,Food,5.7,kg,2025-10-08,Completed,Manual,1,2
+DST-2025-00245,BEN-0029,INV-0008,Clothes,5.8,pieces,2025-10-08,Completed,Manual,4,1
+DST-2025-00620,BEN-0084,INV-0005,Food,16.3,liters,2025-10-09,Completed,Manual,7,3
+DST-2025-00465,BEN-0052,INV-0018,Educational materials,12.5,units,2025-10-10,Completed,AI Optimized,5,1
+DST-2025-00643,BEN-0022,INV-0007,Clothes,6.6,sets,2025-10-11,Completed,Manual,3,1
+DST-2025-00087,BEN-0115,INV-0029,Clothes,7.5,pieces,2025-10-12,Completed,Manual,2,2
+DST-2025-00404,BEN-0064,INV-0017,Educational materials,7.5,kits,2025-10-12,Completed,Manual,3,3
+DST-2025-00040,BEN-0038,INV-0011,Medicines,7.3,packs,2025-10-12,Completed,AI Optimized,3,2
+DST-2025-00306,BEN-0110,INV-0006,Clothes,12.5,pieces,2025-10-14,Completed,AI Optimized,6,3
+DST-2025-00114,BEN-0030,INV-0004,Food,17.7,tins,2025-10-15,Completed,AI Optimized,5,4
+DST-2025-00004,BEN-0031,INV-0026,Clothes,15.5,pieces,2025-10-17,Completed,Manual,6,4
+DST-2025-00555,BEN-0005,INV-0018,Educational materials,2.8,units,2025-10-17,Completed,Manual,6,4
+DST-2025-00340,BEN-0048,INV-0024,Food,15.3,tins,2025-10-17,Completed,Manual,3,3
+DST-2025-00106,BEN-0075,INV-0026,Clothes,10.8,pieces,2025-10-18,Completed,AI Optimized,6,4
+DST-2025-00219,BEN-0108,INV-0024,Food,23.9,tins,2025-10-20,Completed,Manual,8,1
+DST-2025-00237,BEN-0085,INV-0006,Clothes,10.7,pieces,2025-10-20,Completed,Manual,3,3
+DST-2025-00090,BEN-0081,INV-0023,Food,10.9,kg,2025-10-22,Completed,Manual,3,1
+DST-2025-00341,BEN-0094,INV-0007,Clothes,15.2,sets,2025-10-23,Completed,Manual,7,2
+DST-2025-00518,BEN-0001,INV-0005,Food,19.5,liters,2025-10-25,Completed,AI Optimized,5,3
+DST-2025-00094,BEN-0071,INV-0023,Food,16.7,kg,2025-10-25,Completed,Manual,3,2
+DST-2025-00661,BEN-0056,INV-0011,Medicines,8.3,packs,2025-10-27,Completed,Manual,3,1
+DST-2025-00452,BEN-0052,INV-0019,Other resources,13.2,units,2025-10-28,Completed,Manual,5,1
+DST-2025-00491,BEN-0063,INV-0023,Food,13.4,kg,2025-10-28,Completed,Manual,5,2
+DST-2025-00343,BEN-0117,INV-0004,Food,14.1,tins,2025-10-30,Completed,Manual,3,3
+DST-2025-00621,BEN-0054,INV-0005,Food,23.1,liters,2025-10-31,Completed,AI Optimized,4,2
+DST-2025-00124,BEN-0082,INV-0012,Medicines,15.1,kits,2025-11-01,Completed,AI Optimized,5,2
+DST-2025-00012,BEN-0008,INV-0030,Medicines,9.3,bottles,2025-11-01,Completed,Manual,3,1
+DST-2025-00281,BEN-0029,INV-0020,Other resources,12.7,kits,2025-11-02,Completed,Manual,4,1
+DST-2025-00406,BEN-0087,INV-0018,Educational materials,21.0,units,2025-11-02,Completed,Manual,6,3
+DST-2025-00096,BEN-0082,INV-0024,Food,14.5,tins,2025-11-02,Completed,Manual,5,2
+DST-2025-00039,BEN-0022,INV-0014,Medicines,11.4,bottles,2025-11-03,Completed,AI Optimized,3,1
+DST-2025-00470,BEN-0020,INV-0014,Medicines,15.8,bottles,2025-11-03,Completed,AI Optimized,4,2
+DST-2025-00317,BEN-0042,INV-0010,Medicines,7.5,bottles,2025-11-05,Completed,Manual,1,2
+DST-2025-00353,BEN-0060,INV-0030,Medicines,6.6,bottles,2025-11-06,Completed,Manual,3,3
+DST-2025-00015,BEN-0060,INV-0009,Clothes,16.9,pieces,2025-11-06,Completed,Manual,3,3
+DST-2025-00289,BEN-0109,INV-0019,Other resources,11.2,units,2025-11-06,Completed,AI Optimized,2,2
+DST-2025-00697,BEN-0064,INV-0027,Clothes,12.6,sets,2025-11-07,Completed,Manual,3,3
+DST-2025-00651,BEN-0094,INV-0013,Medicines,16.4,strips,2025-11-07,Completed,Manual,7,2
+DST-2025-00220,BEN-0011,INV-0011,Medicines,8.9,packs,2025-11-08,Completed,AI Optimized,4,3
+DST-2025-00210,BEN-0003,INV-0010,Medicines,8.6,bottles,2025-11-08,Completed,Manual,4,1
+DST-2025-00602,BEN-0093,INV-0012,Medicines,13.0,kits,2025-11-09,Completed,Manual,6,3
+DST-2025-00072,BEN-0118,INV-0020,Other resources,10.4,kits,2025-11-10,Completed,Manual,6,3
+DST-2025-00054,BEN-0081,INV-0008,Clothes,10.0,pieces,2025-11-10,Completed,Manual,3,1
+DST-2025-00693,BEN-0095,INV-0008,Clothes,6.7,pieces,2025-11-15,Completed,Manual,1,2
+DST-2025-00684,BEN-0120,INV-0022,Food,20.9,kg,2025-11-15,Completed,Manual,4,3
+DST-2025-00667,BEN-0022,INV-0004,Food,25.7,tins,2025-11-16,Completed,Manual,3,1
+DST-2025-00194,BEN-0034,INV-0003,Food,11.6,kg,2025-11-16,Completed,Manual,1,1
+DST-2025-00704,BEN-0118,INV-0029,Clothes,19.9,pieces,2025-11-18,Completed,AI Optimized,6,3
+DST-2025-00080,BEN-0085,INV-0002,Food,18.0,kg,2025-11-19,Completed,Manual,3,3
+DST-2025-00284,BEN-0060,INV-0021,Food,20.9,kg,2025-11-19,Completed,AI Optimized,3,3
+DST-2025-00104,BEN-0016,INV-0012,Medicines,8.5,kits,2025-11-20,Completed,AI Optimized,3,2
+DST-2025-00086,BEN-0015,INV-0013,Medicines,17.3,strips,2025-11-21,Completed,Manual,6,3
+DST-2025-00128,BEN-0102,INV-0002,Food,30.9,kg,2025-11-25,Completed,AI Optimized,6,4
+DST-2025-00676,BEN-0109,INV-0003,Food,14.4,kg,2025-11-25,Completed,Manual,2,2
+DST-2025-00540,BEN-0082,INV-0016,Educational materials,22.0,sets,2025-11-26,Completed,Manual,5,2
+DST-2025-00438,BEN-0093,INV-0012,Medicines,13.3,kits,2025-11-26,Completed,Manual,6,3
+DST-2025-00695,BEN-0011,INV-0019,Other resources,13.0,units,2025-11-28,Completed,Manual,4,3
+DST-2025-00295,BEN-0088,INV-0011,Medicines,20.4,packs,2025-11-29,Completed,Manual,8,1
+DST-2025-00584,BEN-0052,INV-0011,Medicines,13.5,packs,2025-12-03,Completed,AI Optimized,5,1
+DST-2025-00433,BEN-0082,INV-0023,Food,25.0,kg,2025-12-03,Completed,AI Optimized,5,2
+DST-2025-00182,BEN-0064,INV-0008,Clothes,12.7,pieces,2025-12-08,Completed,Manual,3,3
+DST-2025-00063,BEN-0088,INV-0021,Food,39.5,kg,2025-12-08,Completed,Manual,8,1
+DST-2025-00052,BEN-0075,INV-0021,Food,29.0,kg,2025-12-08,Completed,Manual,6,4
+DST-2025-00265,BEN-0086,INV-0008,Clothes,25.7,pieces,2025-12-11,Completed,Manual,7,2
+DST-2025-00564,BEN-0023,INV-0006,Clothes,16.2,pieces,2025-12-12,Completed,AI Optimized,6,4
+DST-2025-00009,BEN-0078,INV-0027,Clothes,13.4,sets,2025-12-12,Completed,Manual,8,3
+DST-2025-00516,BEN-0030,INV-0005,Food,13.7,liters,2025-12-13,Completed,Manual,5,4
+DST-2025-00154,BEN-0078,INV-0007,Clothes,25.9,sets,2025-12-14,Completed,Manual,8,3
+DST-2025-00348,BEN-0115,INV-0012,Medicines,6.5,kits,2025-12-17,Completed,Manual,2,2
+DST-2025-00379,BEN-0036,INV-0021,Food,16.1,kg,2025-12-18,Completed,Manual,2,2
+DST-2025-00493,BEN-0054,INV-0002,Food,24.5,kg,2025-12-18,Completed,AI Optimized,4,2
+DST-2025-00259,BEN-0091,INV-0002,Food,21.2,kg,2025-12-19,Completed,Manual,5,3
+DST-2025-00189,BEN-0077,INV-0022,Food,30.5,kg,2025-12-19,Completed,AI Optimized,5,3
+DST-2025-00642,BEN-0012,INV-0003,Food,12.0,kg,2025-12-21,Completed,Manual,5,3
+DST-2025-00291,BEN-0025,INV-0004,Food,17.5,tins,2025-12-24,Completed,Manual,3,2
+DST-2025-00234,BEN-0077,INV-0015,Educational materials,18.9,packs,2025-12-25,Completed,Manual,5,3
+DST-2025-00519,BEN-0016,INV-0030,Medicines,12.1,bottles,2025-12-26,Completed,Manual,3,2
+DST-2025-00641,BEN-0110,INV-0007,Clothes,12.8,sets,2025-12-27,Completed,Manual,6,3
+DST-2025-00373,BEN-0094,INV-0003,Food,27.5,kg,2025-12-27,Completed,Manual,7,2
+DST-2025-00556,BEN-0120,INV-0016,Educational materials,16.5,sets,2025-12-28,Completed,Manual,4,3
+DST-2025-00701,BEN-0016,INV-0026,Clothes,11.1,pieces,2025-12-29,Completed,Manual,3,2
+DST-2025-00502,BEN-0078,INV-0021,Food,38.2,kg,2025-12-29,Completed,Manual,8,3
+DST-2025-00394,BEN-0070,INV-0013,Medicines,20.1,strips,2025-12-29,Completed,Manual,6,4
+DST-2025-00003,BEN-0029,INV-0008,Clothes,13.7,pieces,2025-12-30,Completed,Manual,4,1
+DST-2025-00170,BEN-0042,INV-0022,Food,10.5,kg,2025-12-31,Completed,Manual,1,2
+DST-2025-00244,BEN-0086,INV-0011,Medicines,20.2,packs,2025-12-31,Completed,Manual,7,2
+DST-2026-00117,BEN-0046,INV-0018,Educational materials,14.1,units,2026-01-01,Completed,AI Optimized,8,3
+DST-2026-00238,BEN-0032,INV-0001,Food,24.5,kg,2026-01-02,Completed,AI Optimized,3,3
+DST-2026-00603,BEN-0074,INV-0024,Food,34.7,tins,2026-01-02,Completed,Manual,7,4
+DST-2026-00446,BEN-0001,INV-0023,Food,39.0,kg,2026-01-03,Completed,AI Optimized,5,3
+DST-2026-00612,BEN-0043,INV-0015,Educational materials,19.6,packs,2026-01-03,Completed,AI Optimized,6,3
+DST-2026-00512,BEN-0039,INV-0002,Food,20.9,kg,2026-01-05,Completed,Manual,4,3
+DST-2026-00082,BEN-0103,INV-0003,Food,40.0,kg,2026-01-09,Completed,AI Optimized,6,3
+DST-2026-00304,BEN-0083,INV-0015,Educational materials,14.2,packs,2026-01-11,Completed,Manual,5,3
+DST-2026-00136,BEN-0113,INV-0003,Food,28.3,kg,2026-01-12,Completed,Manual,3,2
+DST-2026-00333,BEN-0112,INV-0007,Clothes,23.0,sets,2026-01-12,Completed,Manual,8,3
+DST-2026-00420,BEN-0056,INV-0012,Medicines,9.3,kits,2026-01-13,Completed,Manual,3,1
+DST-2026-00155,BEN-0012,INV-0003,Food,22.8,kg,2026-01-13,Completed,Manual,5,3
+DST-2026-00230,BEN-0014,INV-0007,Clothes,24.0,sets,2026-01-16,Completed,Manual,5,3
+DST-2026-00580,BEN-0112,INV-0020,Other resources,15.8,kits,2026-01-18,Completed,Manual,8,3
+DST-2026-00535,BEN-0017,INV-0011,Medicines,10.4,packs,2026-01-20,Completed,Manual,5,4
+DST-2026-00303,BEN-0011,INV-0028,Clothes,10.4,pieces,2026-01-21,Completed,Manual,4,3
+DST-2026-00275,BEN-0100,INV-0010,Medicines,8.0,bottles,2026-01-21,Completed,Manual,2,3
+DST-2026-00029,BEN-0087,INV-0030,Medicines,23.9,bottles,2026-01-23,Completed,Manual,6,3
+DST-2026-00014,BEN-0030,INV-0005,Food,32.5,liters,2026-01-23,Completed,AI Optimized,5,4
+DST-2026-00163,BEN-0098,INV-0011,Medicines,5.7,packs,2026-01-24,Completed,Manual,4,1
+DST-2026-00390,BEN-0101,INV-0006,Clothes,16.5,pieces,2026-01-26,Completed,AI Optimized,4,4
+DST-2026-00688,BEN-0039,INV-0021,Food,34.3,kg,2026-01-26,Completed,Manual,4,3
+DST-2026-00720,BEN-0076,INV-0024,Food,39.7,tins,2026-01-27,Completed,Manual,5,4
+DST-2026-00364,BEN-0027,INV-0030,Medicines,3.4,bottles,2026-01-27,Completed,Manual,2,1
+DST-2026-00471,BEN-0040,INV-0009,Clothes,6.1,pieces,2026-01-27,Completed,Manual,6,3
+DST-2026-00005,BEN-0081,INV-0007,Clothes,14.0,sets,2026-01-27,Completed,AI Optimized,3,1
+DST-2026-00271,BEN-0112,INV-0020,Other resources,36.1,kits,2026-01-29,Completed,AI Optimized,8,3
+DST-2026-00625,BEN-0040,INV-0030,Medicines,14.6,bottles,2026-01-29,Completed,AI Optimized,6,3
+DST-2026-00166,BEN-0014,INV-0005,Food,27.0,liters,2026-01-30,Completed,Manual,5,3
+DST-2026-00215,BEN-0082,INV-0014,Medicines,22.6,bottles,2026-01-30,Completed,Manual,5,2
+DST-2026-00377,BEN-0078,INV-0018,Educational materials,13.3,units,2026-02-02,Completed,AI Optimized,8,3
+DST-2026-00246,BEN-0118,INV-0024,Food,21.2,tins,2026-02-03,Completed,Manual,6,3
+DST-2026-00425,BEN-0041,INV-0006,Clothes,9.2,pieces,2026-02-04,Completed,Manual,4,1
+DST-2026-00198,BEN-0002,INV-0006,Clothes,20.2,pieces,2026-02-04,Completed,Manual,8,2
+DST-2026-00650,BEN-0058,INV-0021,Food,10.1,kg,2026-02-04,Completed,Manual,1,1
+DST-2026-00381,BEN-0005,INV-0022,Food,20.5,kg,2026-02-04,Completed,AI Optimized,6,4
+DST-2026-00463,BEN-0035,INV-0024,Food,12.4,tins,2026-02-05,Completed,Manual,1,2
+DST-2026-00450,BEN-0099,INV-0029,Clothes,11.9,pieces,2026-02-06,Completed,Manual,5,3
+DST-2026-00339,BEN-0049,INV-0012,Medicines,10.4,kits,2026-02-08,Completed,Manual,4,1
+DST-2026-00195,BEN-0116,INV-0009,Clothes,9.9,pieces,2026-02-10,Completed,Manual,8,2
+DST-2026-00043,BEN-0098,INV-0016,Educational materials,9.0,sets,2026-02-11,Completed,Manual,4,1
+DST-2026-00105,BEN-0096,INV-0002,Food,11.3,kg,2026-02-13,Completed,AI Optimized,1,1
+DST-2026-00037,BEN-0023,INV-0021,Food,12.9,kg,2026-02-15,Completed,Manual,6,4
+DST-2026-00334,BEN-0025,INV-0028,Clothes,10.5,pieces,2026-02-16,Completed,AI Optimized,3,2
+DST-2026-00358,BEN-0106,INV-0026,Clothes,16.6,pieces,2026-02-16,Completed,Manual,8,3
+DST-2026-00590,BEN-0008,INV-0002,Food,14.6,kg,2026-02-18,Completed,Manual,3,1
+DST-2026-00351,BEN-0082,INV-0006,Clothes,7.2,pieces,2026-02-19,Completed,Manual,5,2
+DST-2026-00405,BEN-0028,INV-0017,Educational materials,8.3,kits,2026-02-19,Completed,Manual,4,1
+DST-2026-00514,BEN-0094,INV-0004,Food,15.7,tins,2026-02-19,Completed,Manual,7,2
+DST-2026-00066,BEN-0025,INV-0030,Medicines,9.1,bottles,2026-02-20,Completed,Manual,3,2
+DST-2026-00549,BEN-0013,INV-0027,Clothes,14.6,sets,2026-02-20,Completed,Manual,5,4
+DST-2026-00103,BEN-0075,INV-0011,Medicines,12.9,packs,2026-02-23,Completed,Manual,6,4
+DST-2026-00485,BEN-0067,INV-0021,Food,5.8,kg,2026-02-24,Completed,Manual,3,2
+DST-2026-00711,BEN-0048,INV-0027,Clothes,12.0,sets,2026-02-25,Completed,Manual,3,3
+DST-2026-00126,BEN-0012,INV-0012,Medicines,13.8,kits,2026-02-28,Completed,AI Optimized,5,3
+DST-2026-00672,BEN-0075,INV-0010,Medicines,18.9,bottles,2026-03-01,Completed,Manual,6,4
+DST-2026-00318,BEN-0022,INV-0024,Food,17.7,tins,2026-03-02,Completed,Manual,3,1
+DST-2026-00144,BEN-0029,INV-0026,Clothes,8.5,pieces,2026-03-02,Completed,Manual,4,1
+DST-2026-00611,BEN-0088,INV-0024,Food,16.3,tins,2026-03-04,Completed,Manual,8,1
+DST-2026-00451,BEN-0107,INV-0008,Clothes,12.4,pieces,2026-03-05,Completed,Manual,5,2
+DST-2026-00392,BEN-0117,INV-0006,Clothes,5.0,pieces,2026-03-07,Completed,AI Optimized,3,3
+DST-2026-00344,BEN-0023,INV-0002,Food,32.2,kg,2026-03-07,Completed,Manual,6,4
+DST-2026-00294,BEN-0120,INV-0029,Clothes,4.5,pieces,2026-03-07,Completed,Manual,4,3
+DST-2026-00173,BEN-0098,INV-0016,Educational materials,13.8,sets,2026-03-08,Completed,Manual,4,1
+DST-2026-00101,BEN-0046,INV-0006,Clothes,19.4,pieces,2026-03-08,Completed,Manual,8,3
+DST-2026-00285,BEN-0092,INV-0013,Medicines,4.1,strips,2026-03-13,Completed,Manual,1,2
+DST-2026-00708,BEN-0062,INV-0016,Educational materials,9.9,sets,2026-03-15,Completed,Manual,7,3
+DST-2026-00437,BEN-0064,INV-0008,Clothes,7.3,pieces,2026-03-15,Completed,Manual,3,3
+DST-2026-00118,BEN-0101,INV-0008,Clothes,11.1,pieces,2026-03-16,Completed,Manual,4,4
+DST-2026-00678,BEN-0089,INV-0007,Clothes,14.1,sets,2026-03-16,Completed,Manual,7,1
+DST-2026-00164,BEN-0024,INV-0015,Educational materials,6.5,packs,2026-03-17,Completed,Manual,2,3
+DST-2026-00424,BEN-0029,INV-0030,Medicines,5.5,bottles,2026-03-18,Completed,Manual,4,1
+DST-2026-00685,BEN-0081,INV-0002,Food,18.8,kg,2026-03-21,Completed,Manual,3,1
+DST-2026-00125,BEN-0021,INV-0011,Medicines,6.8,packs,2026-03-24,Completed,Manual,2,3
+DST-2026-00108,BEN-0118,INV-0014,Medicines,10.5,bottles,2026-03-26,Completed,Manual,6,3
+DST-2026-00214,BEN-0039,INV-0026,Clothes,12.2,pieces,2026-03-30,Completed,Manual,4,3
+DST-2026-00256,BEN-0028,INV-0021,Food,21.8,kg,2026-03-31,Completed,AI Optimized,4,1
+DST-2026-00683,BEN-0039,INV-0020,Other resources,11.0,kits,2026-03-31,Completed,Manual,4,3
+DST-2026-00031,BEN-0078,INV-0030,Medicines,13.0,bottles,2026-03-31,Completed,AI Optimized,8,3
+DST-2026-00196,BEN-0067,INV-0016,Educational materials,9.3,sets,2026-04-03,Completed,AI Optimized,3,2
+DST-2026-00608,BEN-0118,INV-0002,Food,20.5,kg,2026-04-04,Completed,AI Optimized,6,3
+DST-2026-00391,BEN-0059,INV-0022,Food,17.1,kg,2026-04-04,Completed,AI Optimized,5,3
+DST-2026-00016,BEN-0113,INV-0014,Medicines,6.5,bottles,2026-04-06,Completed,Manual,3,2
+DST-2026-00444,BEN-0074,INV-0029,Clothes,16.3,pieces,2026-04-08,Completed,Manual,7,4
+DST-2026-00366,BEN-0096,INV-0004,Food,7.2,tins,2026-04-10,Completed,Manual,1,1
+DST-2026-00483,BEN-0086,INV-0020,Other resources,10.9,kits,2026-04-13,Completed,AI Optimized,7,2
+DST-2026-00552,BEN-0023,INV-0005,Food,24.6,liters,2026-04-13,Completed,Manual,6,4
+DST-2026-00476,BEN-0058,INV-0029,Clothes,4.6,pieces,2026-04-13,Completed,Manual,1,1
+DST-2026-00115,BEN-0022,INV-0013,Medicines,7.1,strips,2026-04-13,Completed,Manual,3,1
+DST-2026-00443,BEN-0055,INV-0016,Educational materials,10.6,sets,2026-04-15,Completed,AI Optimized,8,2
+DST-2026-00192,BEN-0108,INV-0001,Food,48.3,kg,2026-04-15,Completed,AI Optimized,8,1
+DST-2026-00137,BEN-0061,INV-0006,Clothes,7.7,pieces,2026-04-15,Completed,Manual,2,2
+DST-2026-00515,BEN-0074,INV-0005,Food,22.8,liters,2026-04-16,Completed,Manual,7,4
+DST-2026-00382,BEN-0003,INV-0030,Medicines,10.7,bottles,2026-04-17,Completed,Manual,4,1
+DST-2026-00508,BEN-0041,INV-0003,Food,19.7,kg,2026-04-19,Completed,AI Optimized,4,1
+DST-2026-00261,BEN-0119,INV-0027,Clothes,15.2,sets,2026-04-19,Completed,Manual,7,2
+DST-2026-00386,BEN-0076,INV-0012,Medicines,9.4,kits,2026-04-19,Completed,Manual,5,4
+DST-2026-00007,BEN-0064,INV-0013,Medicines,9.0,strips,2026-04-21,Completed,Manual,3,3
+DST-2026-00629,BEN-0046,INV-0029,Clothes,12.7,pieces,2026-04-23,Completed,Manual,8,3
+DST-2026-00689,BEN-0024,INV-0022,Food,9.7,kg,2026-04-25,Completed,AI Optimized,2,3
+DST-2026-00288,BEN-0072,INV-0020,Other resources,16.3,kits,2026-04-26,Completed,Manual,6,3
+DST-2026-00656,BEN-0006,INV-0007,Clothes,3.6,sets,2026-04-26,Completed,Manual,1,1
+DST-2026-00416,BEN-0047,INV-0022,Food,18.6,kg,2026-04-26,Completed,Manual,4,3
+DST-2026-00053,BEN-0076,INV-0014,Medicines,9.2,bottles,2026-04-26,Completed,Manual,5,4
+DST-2026-00049,BEN-0018,INV-0016,Educational materials,18.5,sets,2026-04-26,Completed,Manual,8,4
+DST-2026-00495,BEN-0038,INV-0015,Educational materials,2.3,packs,2026-04-27,Completed,Manual,3,2
+DST-2026-00482,BEN-0024,INV-0023,Food,13.8,kg,2026-04-29,Completed,Manual,2,3
+DST-2026-00020,BEN-0031,INV-0016,Educational materials,5.5,sets,2026-04-30,Completed,AI Optimized,6,4
+DST-2026-00573,BEN-0018,INV-0014,Medicines,21.0,bottles,2026-04-30,Completed,AI Optimized,8,4
+DST-2026-00464,BEN-0117,INV-0016,Educational materials,8.4,sets,2026-05-01,Completed,Manual,3,3
+DST-2026-00592,BEN-0006,INV-0027,Clothes,4.8,sets,2026-05-01,Completed,Manual,1,1
+DST-2026-00532,BEN-0096,INV-0015,Educational materials,6.1,packs,2026-05-02,Completed,Manual,1,1
+DST-2026-00233,BEN-0079,INV-0024,Food,9.1,tins,2026-05-02,Completed,Manual,1,2
+DST-2026-00413,BEN-0042,INV-0029,Clothes,6.3,pieces,2026-05-03,Completed,Manual,1,2
+DST-2026-00594,BEN-0097,INV-0011,Medicines,5.8,packs,2026-05-04,Completed,Manual,1,1
+DST-2026-00393,BEN-0077,INV-0002,Food,21.3,kg,2026-05-04,Completed,Manual,5,3
+DST-2026-00432,BEN-0045,INV-0013,Medicines,2.6,strips,2026-05-05,Completed,Manual,2,2
+DST-2026-00714,BEN-0044,INV-0005,Food,25.3,liters,2026-05-06,Completed,Manual,7,3
+DST-2026-00065,BEN-0114,INV-0018,Educational materials,5.3,units,2026-05-07,Completed,Manual,1,3
+DST-2026-00411,BEN-0053,INV-0028,Clothes,6.5,pieces,2026-05-08,Completed,Manual,2,2
+DST-2026-00551,BEN-0041,INV-0013,Medicines,8.5,strips,2026-05-09,Completed,AI Optimized,4,1
+DST-2026-00596,BEN-0093,INV-0024,Food,13.8,tins,2026-05-10,Completed,Manual,6,3
+DST-2026-00423,BEN-0018,INV-0027,Clothes,13.0,sets,2026-05-11,Completed,Manual,8,4
+DST-2026-00570,BEN-0082,INV-0022,Food,22.1,kg,2026-05-13,Completed,Manual,5,2
+DST-2026-00363,BEN-0058,INV-0005,Food,9.4,liters,2026-05-13,Completed,Manual,1,1
+DST-2026-00371,BEN-0105,INV-0021,Food,5.5,kg,2026-05-13,Completed,AI Optimized,1,2
+DST-2026-00156,BEN-0026,INV-0002,Food,14.5,kg,2026-05-14,Completed,Manual,3,3
+DST-2026-00178,BEN-0047,INV-0010,Medicines,9.2,bottles,2026-05-16,Completed,AI Optimized,4,3
+DST-2026-00235,BEN-0025,INV-0013,Medicines,7.1,strips,2026-05-16,Completed,Manual,3,2
+DST-2026-00509,BEN-0070,INV-0027,Clothes,12.0,sets,2026-05-21,Completed,Manual,6,4
+DST-2026-00534,BEN-0057,INV-0027,Clothes,10.2,sets,2026-05-21,Completed,Manual,4,3
+DST-2026-00435,BEN-0079,INV-0029,Clothes,5.7,pieces,2026-05-22,Completed,AI Optimized,1,2
+DST-2026-00694,BEN-0106,INV-0009,Clothes,19.6,pieces,2026-05-22,Completed,Manual,8,3
+DST-2026-00582,BEN-0073,INV-0027,Clothes,8.9,sets,2026-05-22,Completed,Manual,4,2
+DST-2026-00614,BEN-0077,INV-0026,Clothes,13.2,pieces,2026-05-24,Completed,Manual,5,3
+DST-2026-00525,BEN-0008,INV-0008,Clothes,3.4,pieces,2026-05-27,Completed,Manual,3,1
+DST-2026-00273,BEN-0003,INV-0024,Food,9.0,tins,2026-05-27,Completed,Manual,4,1
+DST-2026-00199,BEN-0028,INV-0030,Medicines,8.6,bottles,2026-05-28,Completed,AI Optimized,4,1
+DST-2026-00383,BEN-0108,INV-0004,Food,26.6,tins,2026-05-29,Completed,Manual,8,1
+DST-2026-00460,BEN-0027,INV-0027,Clothes,4.5,sets,2026-05-29,Completed,Manual,2,1
+DST-2026-00619,BEN-0066,INV-0025,Food,33.0,liters,2026-05-29,Completed,Manual,7,2
+DST-2026-00702,BEN-0023,INV-0027,Clothes,17.8,sets,2026-05-29,Completed,Manual,6,4
+DST-2026-00169,BEN-0041,INV-0018,Educational materials,10.1,units,2026-05-31,Completed,Manual,4,1
+DST-2026-00241,BEN-0008,INV-0014,Medicines,10.4,bottles,2026-06-01,Completed,Manual,3,1
+DST-2026-00488,BEN-0066,INV-0026,Clothes,11.3,pieces,2026-06-01,Completed,Manual,7,2
+DST-2026-00283,BEN-0031,INV-0012,Medicines,11.5,kits,2026-06-02,Completed,Manual,6,4
+DST-2026-00376,BEN-0002,INV-0006,Clothes,19.1,pieces,2026-06-02,Completed,Manual,8,2
+DST-2026-00183,BEN-0038,INV-0025,Food,8.0,liters,2026-06-02,Completed,Manual,3,2
+DST-2026-00116,BEN-0015,INV-0007,Clothes,11.8,sets,2026-06-02,Completed,Manual,6,3
+DST-2026-00396,BEN-0010,INV-0005,Food,28.0,liters,2026-06-04,Completed,Manual,8,4
+DST-2026-00520,BEN-0044,INV-0010,Medicines,10.4,bottles,2026-06-04,Completed,Manual,7,3
+DST-2026-00354,BEN-0039,INV-0002,Food,25.5,kg,2026-06-04,Completed,Manual,4,3
+DST-2026-00176,BEN-0020,INV-0005,Food,19.1,liters,2026-06-05,Completed,Manual,4,2
+DST-2026-00586,BEN-0050,INV-0002,Food,18.3,kg,2026-06-08,Completed,AI Optimized,5,4
+DST-2026-00372,BEN-0071,INV-0027,Clothes,6.6,sets,2026-06-08,Completed,Manual,3,2
+DST-2026-00226,BEN-0049,INV-0021,Food,12.9,kg,2026-06-09,Completed,Manual,4,1
+DST-2026-00593,BEN-0098,INV-0006,Clothes,9.7,pieces,2026-06-09,Completed,Manual,4,1
+DST-2026-00559,BEN-0117,INV-0010,Medicines,6.5,bottles,2026-06-10,Completed,Manual,3,3
+DST-2026-00083,BEN-0111,INV-0012,Medicines,7.8,kits,2026-06-13,Completed,Manual,5,3
+DST-2026-00527,BEN-0091,INV-0002,Food,9.5,kg,2026-06-13,Completed,Manual,5,3
+DST-2026-00071,BEN-0027,INV-0029,Clothes,4.2,pieces,2026-06-15,Completed,AI Optimized,2,1
+DST-2026-00706,BEN-0101,INV-0024,Food,12.5,tins,2026-06-15,Completed,Manual,4,4
+DST-2026-00277,BEN-0059,INV-0023,Food,21.9,kg,2026-06-15,Completed,Manual,5,3
+DST-2026-00248,BEN-0108,INV-0028,Clothes,10.8,pieces,2026-06-16,Completed,Manual,8,1
+DST-2026-00165,BEN-0041,INV-0004,Food,27.4,tins,2026-06-16,Completed,Manual,4,1
+DST-2026-00240,BEN-0054,INV-0023,Food,15.0,kg,2026-06-17,Completed,Manual,4,2
+DST-2026-00657,BEN-0037,INV-0006,Clothes,9.7,pieces,2026-06-17,Completed,Manual,6,3
+DST-2026-00308,BEN-0061,INV-0008,Clothes,6.7,pieces,2026-06-17,Completed,Manual,2,2
+DST-2026-00312,BEN-0107,INV-0006,Clothes,14.3,pieces,2026-06-18,Completed,Manual,5,2
+DST-2026-00145,BEN-0110,INV-0001,Food,29.2,kg,2026-06-19,Completed,Manual,6,3
+DST-2026-00109,BEN-0030,INV-0023,Food,19.2,kg,2026-06-20,Completed,Manual,5,4
+DST-2026-00369,BEN-0060,INV-0021,Food,12.3,kg,2026-06-20,Completed,AI Optimized,3,3
+DST-2026-00325,BEN-0108,INV-0010,Medicines,10.7,bottles,2026-06-20,Completed,AI Optimized,8,1
+DST-2026-00064,BEN-0028,INV-0006,Clothes,10.2,pieces,2026-06-21,Completed,Manual,4,1
+DST-2026-00666,BEN-0081,INV-0002,Food,16.9,kg,2026-06-22,Completed,Manual,3,1
+DST-2026-00236,BEN-0060,INV-0001,Food,14.7,kg,2026-06-25,Completed,Manual,3,3
+DST-2026-00673,BEN-0075,INV-0022,Food,24.4,kg,2026-06-27,Completed,Manual,6,4
+DST-2026-00674,BEN-0045,INV-0021,Food,8.9,kg,2026-06-29,Completed,Manual,2,2
+DST-2026-00421,BEN-0066,INV-0013,Medicines,11.4,strips,2026-06-29,Completed,Manual,7,2
+DST-2026-00032,BEN-0073,INV-0028,Clothes,12.2,pieces,2026-06-30,Completed,AI Optimized,4,2
+DST-2026-00630,BEN-0020,INV-0003,Food,23.6,kg,2026-07-02,Completed,Manual,4,2
+DST-2026-00311,BEN-0009,INV-0027,Clothes,21.0,sets,2026-07-03,Completed,Manual,6,3
+DST-2026-00427,BEN-0028,INV-0027,Clothes,12.2,sets,2026-07-03,Completed,AI Optimized,4,1
+DST-2026-00579,BEN-0114,INV-0012,Medicines,10.2,kits,2026-07-04,Completed,Manual,1,3
+DST-2026-00342,BEN-0021,INV-0015,Educational materials,8.1,packs,2026-07-05,Completed,Manual,2,3
+DST-2026-00598,BEN-0010,INV-0016,Educational materials,13.9,sets,2026-07-05,Completed,Manual,8,4
+DST-2026-00017,BEN-0091,INV-0017,Educational materials,15.6,kits,2026-07-06,Completed,Manual,5,3
+DST-2026-00061,BEN-0012,INV-0014,Medicines,11.1,bottles,2026-07-07,Completed,Manual,5,3
+DST-2026-00698,BEN-0073,INV-0001,Food,27.8,kg,2026-07-07,Completed,Manual,4,2
+DST-2026-00547,BEN-0106,INV-0030,Medicines,19.5,bottles,2026-07-08,Completed,Manual,8,3
+DST-2026-00627,BEN-0026,INV-0025,Food,21.0,liters,2026-07-09,Completed,Manual,3,3
+DST-2026-00600,BEN-0118,INV-0001,Food,18.7,kg,2026-07-09,Completed,Manual,6,3
+DST-2026-00415,BEN-0097,INV-0024,Food,17.3,tins,2026-07-09,Completed,AI Optimized,1,1
+DST-2026-00365,BEN-0036,INV-0017,Educational materials,7.7,kits,2026-07-10,Completed,Manual,2,2
+DST-2026-00250,BEN-0069,INV-0028,Clothes,6.3,pieces,2026-07-10,Completed,Manual,1,2
+DST-2026-00034,BEN-0074,INV-0003,Food,38.0,kg,2026-07-11,Completed,Manual,7,4
+DST-2026-00430,BEN-0043,INV-0029,Clothes,17.4,pieces,2026-07-12,Completed,Manual,6,3
+DST-2026-00398,BEN-0072,INV-0019,Other resources,22.7,units,2026-07-13,Completed,Manual,6,3
+DST-2026-00562,BEN-0105,INV-0004,Food,16.1,tins,2026-07-16,Completed,AI Optimized,1,2
+DST-2026-00359,BEN-0039,INV-0006,Clothes,7.9,pieces,2026-07-16,Completed,AI Optimized,4,3
+DST-2026-00202,BEN-0021,INV-0004,Food,17.1,tins,2026-07-17,Completed,AI Optimized,2,3
+DST-2026-00161,BEN-0005,INV-0006,Clothes,20.3,pieces,2026-07-17,Completed,Manual,6,4
+DST-2026-00073,BEN-0039,INV-0022,Food,22.2,kg,2026-07-18,Completed,Manual,4,3
+DST-2026-00151,BEN-0013,INV-0012,Medicines,12.8,kits,2026-07-18,Completed,AI Optimized,5,4
+DST-2026-00441,BEN-0047,INV-0027,Clothes,19.4,sets,2026-07-18,Completed,Manual,4,3
+DST-2026-00497,BEN-0022,INV-0017,Educational materials,5.9,kits,2026-07-19,Completed,AI Optimized,3,1
+DST-2026-00157,BEN-0082,INV-0024,Food,36.1,tins,2026-07-22,Completed,Manual,5,2
+DST-2026-00395,BEN-0037,INV-0014,Medicines,16.8,bottles,2026-07-27,Completed,Manual,6,3
+DST-2026-00565,BEN-0021,INV-0007,Clothes,11.2,sets,2026-07-27,Completed,Manual,2,3
+DST-2026-00079,BEN-0103,INV-0001,Food,22.8,kg,2026-07-27,Completed,Manual,6,3
+DST-2026-00560,BEN-0051,INV-0002,Food,18.3,kg,2026-07-28,Completed,Manual,6,3
+DST-2026-00466,BEN-0067,INV-0024,Food,23.3,tins,2026-07-28,Completed,Manual,3,2
+DST-2026-00160,BEN-0071,INV-0007,Clothes,7.7,sets,2026-07-30,Completed,Manual,3,2
+DST-2026-00473,BEN-0045,INV-0004,Food,16.8,tins,2026-07-30,Completed,Manual,2,2
+DST-2026-00546,BEN-0021,INV-0026,Clothes,7.9,pieces,2026-08-01,Completed,Manual,2,3
+DST-2026-00506,BEN-0067,INV-0028,Clothes,14.1,pieces,2026-08-01,Completed,Manual,3,2
+DST-2026-00345,BEN-0097,INV-0012,Medicines,3.6,kits,2026-08-01,Completed,Manual,1,1
+DST-2026-00710,BEN-0053,INV-0025,Food,19.3,liters,2026-08-02,Completed,Manual,2,2
+DST-2026-00075,BEN-0087,INV-0025,Food,27.7,liters,2026-08-02,Completed,AI Optimized,6,3
+DST-2026-00201,BEN-0020,INV-0022,Food,13.7,kg,2026-08-02,Completed,Manual,4,2
+DST-2026-00055,BEN-0015,INV-0020,Other resources,14.9,kits,2026-08-03,Completed,Manual,6,3
+DST-2026-00132,BEN-0110,INV-0007,Clothes,17.7,sets,2026-08-05,Completed,Manual,6,3
+DST-2026-00208,BEN-0053,INV-0010,Medicines,8.7,bottles,2026-08-06,Completed,Manual,2,2
+DST-2026-00401,BEN-0018,INV-0005,Food,27.7,liters,2026-08-07,Completed,Manual,8,4
+DST-2026-00260,BEN-0052,INV-0002,Food,29.0,kg,2026-08-08,Completed,Manual,5,1
+DST-2026-00445,BEN-0047,INV-0002,Food,29.1,kg,2026-08-09,Completed,Manual,4,3
+DST-2026-00436,BEN-0073,INV-0013,Medicines,10.0,strips,2026-08-09,Completed,Manual,4,2
+DST-2026-00659,BEN-0094,INV-0020,Other resources,24.0,kits,2026-08-10,Completed,Manual,7,2
+DST-2026-00572,BEN-0063,INV-0027,Clothes,21.0,sets,2026-08-10,Completed,Manual,5,2
+DST-2026-00522,BEN-0063,INV-0024,Food,25.5,tins,2026-08-12,Completed,Manual,5,2
+DST-2026-00279,BEN-0082,INV-0024,Food,15.8,tins,2026-08-13,Completed,Manual,5,2
+DST-2026-00563,BEN-0037,INV-0004,Food,30.3,tins,2026-08-14,Completed,AI Optimized,6,3
+DST-2026-00217,BEN-0063,INV-0021,Food,22.1,kg,2026-08-14,Completed,Manual,5,2
+DST-2026-00700,BEN-0042,INV-0024,Food,15.0,tins,2026-08-15,Completed,Manual,1,2
+DST-2026-00507,BEN-0107,INV-0002,Food,13.3,kg,2026-08-16,Completed,AI Optimized,5,2
+DST-2026-00558,BEN-0008,INV-0016,Educational materials,9.3,sets,2026-08-16,Completed,Manual,3,1
+DST-2026-00510,BEN-0026,INV-0022,Food,23.6,kg,2026-08-18,Completed,Manual,3,3
+DST-2026-00645,BEN-0068,INV-0029,Clothes,8.5,pieces,2026-08-20,Completed,Manual,3,2
+DST-2026-00389,BEN-0038,INV-0002,Food,18.5,kg,2026-08-21,Completed,Manual,3,2
+DST-2026-00634,BEN-0010,INV-0024,Food,33.8,tins,2026-08-21,Completed,Manual,8,4
+DST-2026-00543,BEN-0067,INV-0020,Other resources,18.3,kits,2026-08-21,Completed,AI Optimized,3,2
+DST-2026-00251,BEN-0030,INV-0001,Food,22.0,kg,2026-08-22,Completed,Manual,5,4
+DST-2026-00171,BEN-0034,INV-0013,Medicines,6.1,strips,2026-08-25,Completed,AI Optimized,1,1
+DST-2026-00504,BEN-0026,INV-0028,Clothes,8.9,pieces,2026-08-27,Completed,Manual,3,3
+DST-2026-00257,BEN-0024,INV-0019,Other resources,10.4,units,2026-08-28,Completed,AI Optimized,2,3
+DST-2026-00655,BEN-0033,INV-0012,Medicines,9.1,kits,2026-08-28,Completed,Manual,1,1
+DST-2026-00597,BEN-0015,INV-0012,Medicines,11.6,kits,2026-08-29,Completed,Manual,6,3
+DST-2026-00631,BEN-0120,INV-0030,Medicines,8.8,bottles,2026-08-31,Completed,Manual,4,3
+DST-2026-00530,BEN-0063,INV-0015,Educational materials,11.8,packs,2026-09-04,Completed,Manual,5,2
+DST-2026-00228,BEN-0034,INV-0007,Clothes,5.2,sets,2026-09-05,Completed,Manual,1,1
+DST-2026-00355,BEN-0036,INV-0029,Clothes,4.0,pieces,2026-09-05,Completed,Manual,2,2
+DST-2026-00635,BEN-0018,INV-0010,Medicines,12.7,bottles,2026-09-06,Completed,Manual,8,4
+DST-2026-00089,BEN-0019,INV-0001,Food,14.5,kg,2026-09-06,Completed,Manual,6,2
+DST-2026-00286,BEN-0086,INV-0019,Other resources,15.4,units,2026-09-06,Completed,Manual,7,2
+DST-2026-00690,BEN-0107,INV-0014,Medicines,13.2,bottles,2026-09-07,Completed,Manual,5,2
+DST-2026-00617,BEN-0085,INV-0029,Clothes,9.3,pieces,2026-09-08,Completed,Manual,3,3
+DST-2026-00609,BEN-0096,INV-0001,Food,8.5,kg,2026-09-09,Completed,Manual,1,1
+DST-2026-00209,BEN-0114,INV-0020,Other resources,6.0,kits,2026-09-09,Completed,Manual,1,3
+DST-2026-00309,BEN-0057,INV-0010,Medicines,8.7,bottles,2026-09-10,Completed,Manual,4,3
+DST-2026-00143,BEN-0029,INV-0029,Clothes,11.4,pieces,2026-09-10,Completed,Manual,4,1
+DST-2026-00499,BEN-0021,INV-0002,Food,17.0,kg,2026-09-10,Completed,Manual,2,3
+DST-2026-00378,BEN-0055,INV-0014,Medicines,14.7,bottles,2026-09-10,Completed,Manual,8,2
+DST-2026-00654,BEN-0015,INV-0029,Clothes,6.3,pieces,2026-09-11,Completed,Manual,6,3
+DST-2026-00077,BEN-0061,INV-0001,Food,8.7,kg,2026-09-11,Completed,Manual,2,2
+DST-2026-00362,BEN-0104,INV-0009,Clothes,15.7,pieces,2026-09-12,Completed,Manual,8,4
+DST-2026-00123,BEN-0053,INV-0002,Food,12.6,kg,2026-09-15,Completed,Manual,2,2
+DST-2026-00263,BEN-0015,INV-0013,Medicines,13.2,strips,2026-09-15,Completed,Manual,6,3
+DST-2026-00475,BEN-0089,INV-0028,Clothes,17.7,pieces,2026-09-17,Completed,Manual,7,1
+DST-2026-00505,BEN-0023,INV-0023,Food,17.9,kg,2026-09-20,Completed,Manual,6,4
+DST-2026-00545,BEN-0061,INV-0008,Clothes,5.0,pieces,2026-09-20,Completed,AI Optimized,2,2
+DST-2026-00375,BEN-0049,INV-0024,Food,16.2,tins,2026-09-22,Completed,Manual,4,1
+DST-2026-00314,BEN-0017,INV-0020,Other resources,14.2,kits,2026-09-22,Completed,AI Optimized,5,4
+DST-2026-00696,BEN-0011,INV-0018,Educational materials,9.0,units,2026-09-23,Completed,AI Optimized,4,3
+DST-2026-00186,BEN-0109,INV-0022,Food,6.5,kg,2026-09-24,Completed,AI Optimized,2,2
+DST-2026-00224,BEN-0018,INV-0027,Clothes,15.0,sets,2026-09-25,Completed,Manual,8,4
+DST-2026-00680,BEN-0084,INV-0001,Food,29.7,kg,2026-09-26,Completed,AI Optimized,7,3
+DST-2026-00127,BEN-0065,INV-0022,Food,5.6,kg,2026-09-26,Completed,Manual,1,1
+DST-2026-00454,BEN-0041,INV-0009,Clothes,9.3,pieces,2026-09-27,Completed,Manual,4,1
+DST-2026-00370,BEN-0115,INV-0026,Clothes,6.0,pieces,2026-09-27,Completed,AI Optimized,2,2
+DST-2026-00719,BEN-0033,INV-0006,Clothes,2.9,pieces,2026-10-03,Completed,AI Optimized,1,1
+DST-2026-00305,BEN-0045,INV-0004,Food,11.7,tins,2026-10-04,Completed,Manual,2,2
+DST-2026-00636,BEN-0061,INV-0024,Food,8.7,tins,2026-10-04,Completed,Manual,2,2
+DST-2026-00280,BEN-0044,INV-0024,Food,32.5,tins,2026-10-04,Completed,AI Optimized,7,3
+DST-2026-00419,BEN-0083,INV-0004,Food,24.6,tins,2026-10-05,Completed,Manual,5,3
+DST-2026-00278,BEN-0053,INV-0022,Food,11.1,kg,2026-10-05,Completed,Manual,2,2
+DST-2026-00216,BEN-0046,INV-0001,Food,18.9,kg,2026-10-05,Completed,Manual,8,3
+DST-2026-00313,BEN-0096,INV-0012,Medicines,4.3,kits,2026-10-05,Completed,Manual,1,1
+DST-2026-00457,BEN-0068,INV-0018,Educational materials,8.5,units,2026-10-05,Completed,AI Optimized,3,2
+DST-2026-00591,BEN-0051,INV-0021,Food,22.9,kg,2026-10-06,Completed,Manual,6,3
+DST-2026-00147,BEN-0079,INV-0017,Educational materials,4.4,kits,2026-10-06,Completed,Manual,1,2
+DST-2026-00479,BEN-0047,INV-0019,Other resources,14.8,units,2026-10-06,Completed,Manual,4,3
+DST-2026-00538,BEN-0094,INV-0011,Medicines,12.5,packs,2026-10-07,Completed,Manual,7,2
+DST-2026-00658,BEN-0049,INV-0016,Educational materials,5.2,sets,2026-10-07,Completed,Manual,4,1
+DST-2026-00326,BEN-0014,INV-0020,Other resources,11.4,kits,2026-10-07,Completed,Manual,5,3
+DST-2026-00242,BEN-0051,INV-0023,Food,21.3,kg,2026-10-08,Completed,AI Optimized,6,3
+DST-2026-00662,BEN-0119,INV-0002,Food,17.0,kg,2026-10-09,Completed,AI Optimized,7,2
+DST-2026-00088,BEN-0057,INV-0001,Food,11.1,kg,2026-10-12,Completed,Manual,4,3
+DST-2026-00197,BEN-0021,INV-0016,Educational materials,3.9,sets,2026-10-13,Completed,Manual,2,3
+DST-2026-00129,BEN-0027,INV-0006,Clothes,8.7,pieces,2026-10-14,Completed,Manual,2,1
+DST-2026-00298,BEN-0036,INV-0019,Other resources,6.8,units,2026-10-15,Completed,Manual,2,2
+DST-2026-00352,BEN-0084,INV-0015,Educational materials,14.7,packs,2026-10-15,Completed,Manual,7,3
+DST-2026-00472,BEN-0068,INV-0019,Other resources,8.4,units,2026-10-15,Completed,Manual,3,2
+DST-2026-00692,BEN-0116,INV-0002,Food,32.4,kg,2026-10-16,Completed,Manual,8,2
+DST-2026-00610,BEN-0064,INV-0024,Food,14.3,tins,2026-10-16,Completed,Manual,3,3
+DST-2026-00301,BEN-0037,INV-0002,Food,22.0,kg,2026-10-17,Completed,AI Optimized,6,3
+DST-2026-00699,BEN-0065,INV-0019,Other resources,4.1,units,2026-10-17,Completed,Manual,1,1
+DST-2026-00323,BEN-0079,INV-0011,Medicines,6.5,packs,2026-10-21,Completed,AI Optimized,1,2
+DST-2026-00511,BEN-0003,INV-0026,Clothes,7.2,pieces,2026-10-23,Completed,AI Optimized,4,1
+DST-2026-00447,BEN-0067,INV-0019,Other resources,6.1,units,2026-10-24,Completed,AI Optimized,3,2
+DST-2026-00262,BEN-0043,INV-0017,Educational materials,9.3,kits,2026-10-25,Completed,Manual,6,3
+DST-2026-00095,BEN-0098,INV-0018,Educational materials,10.5,units,2026-10-25,Completed,AI Optimized,4,1
+DST-2026-00139,BEN-0001,INV-0018,Educational materials,10.0,units,2026-10-26,Completed,Manual,5,3
+DST-2026-00185,BEN-0079,INV-0007,Clothes,3.7,sets,2026-10-26,Completed,Manual,1,2
+DST-2026-00554,BEN-0077,INV-0029,Clothes,10.1,pieces,2026-10-27,Completed,Manual,5,3
+DST-2026-00085,BEN-0014,INV-0017,Educational materials,14.4,kits,2026-10-28,Completed,Manual,5,3
+DST-2026-00026,BEN-0072,INV-0017,Educational materials,9.5,kits,2026-10-28,Completed,Manual,6,3
+DST-2026-00081,BEN-0092,INV-0011,Medicines,4.7,packs,2026-10-30,Completed,AI Optimized,1,2
+DST-2026-00691,BEN-0087,INV-0029,Clothes,18.1,pieces,2026-11-01,Completed,Manual,6,3
+DST-2026-00349,BEN-0025,INV-0018,Educational materials,15.7,units,2026-11-01,Completed,AI Optimized,3,2
+DST-2026-00290,BEN-0077,INV-0005,Food,15.1,liters,2026-11-05,Completed,Manual,5,3
+DST-2026-00387,BEN-0099,INV-0016,Educational materials,13.6,sets,2026-11-06,Completed,Manual,5,3
+DST-2026-00403,BEN-0030,INV-0025,Food,17.9,liters,2026-11-06,Completed,Manual,5,4
+DST-2026-00638,BEN-0019,INV-0030,Medicines,17.0,bottles,2026-11-07,Completed,Manual,6,2
+DST-2026-00414,BEN-0031,INV-0022,Food,30.6,kg,2026-11-09,Completed,Manual,6,4
+DST-2026-00434,BEN-0032,INV-0028,Clothes,16.4,pieces,2026-11-09,Completed,Manual,3,3
+DST-2026-00062,BEN-0026,INV-0015,Educational materials,7.8,packs,2026-11-10,Completed,Manual,3,3
+DST-2026-00653,BEN-0049,INV-0029,Clothes,11.1,pieces,2026-11-10,Completed,AI Optimized,4,1
+DST-2026-00030,BEN-0015,INV-0030,Medicines,10.8,bottles,2026-11-11,Completed,Manual,6,3
+DST-2026-00019,BEN-0086,INV-0015,Educational materials,16.7,packs,2026-11-12,Completed,Manual,7,2
+DST-2026-00231,BEN-0057,INV-0006,Clothes,13.0,pieces,2026-11-12,Completed,AI Optimized,4,3
+DST-2026-00213,BEN-0106,INV-0028,Clothes,28.4,pieces,2026-11-13,Completed,Manual,8,3
+DST-2026-00599,BEN-0089,INV-0001,Food,36.2,kg,2026-11-16,Completed,Manual,7,1
+DST-2026-00042,BEN-0112,INV-0003,Food,37.6,kg,2026-11-19,Completed,Manual,8,3
+DST-2026-00204,BEN-0048,INV-0005,Food,26.3,liters,2026-11-19,Completed,Manual,3,3
+DST-2026-00486,BEN-0058,INV-0012,Medicines,7.9,kits,2026-11-20,Completed,Manual,1,1
+DST-2026-00675,BEN-0070,INV-0007,Clothes,18.8,sets,2026-11-20,Completed,Manual,6,4
+DST-2026-00589,BEN-0090,INV-0019,Other resources,6.8,units,2026-11-21,Completed,Manual,1,2
+DST-2026-00188,BEN-0025,INV-0001,Food,12.4,kg,2026-11-22,Completed,Manual,3,2
+DST-2026-00045,BEN-0043,INV-0026,Clothes,20.1,pieces,2026-11-22,Completed,Manual,6,3
+DST-2026-00011,BEN-0049,INV-0025,Food,17.7,liters,2026-11-22,Completed,Manual,4,1
+DST-2026-00606,BEN-0082,INV-0008,Clothes,13.4,pieces,2026-11-23,Completed,Manual,5,2
+DST-2026-00461,BEN-0097,INV-0013,Medicines,6.0,strips,2026-11-27,Completed,Manual,1,1
+DST-2026-00274,BEN-0057,INV-0026,Clothes,14.9,pieces,2026-11-28,Completed,Manual,4,3
+DST-2026-00548,BEN-0006,INV-0013,Medicines,5.6,strips,2026-11-29,Completed,Manual,1,1
+DST-2026-00267,BEN-0064,INV-0023,Food,17.1,kg,2026-12-01,Completed,Manual,3,3
+DST-2026-00167,BEN-0045,INV-0003,Food,28.2,kg,2026-12-02,Completed,Manual,2,2
+DST-2026-00526,BEN-0066,INV-0025,Food,42.2,liters,2026-12-02,Completed,Manual,7,2
+DST-2026-00665,BEN-0072,INV-0017,Educational materials,21.8,kits,2026-12-07,Completed,Manual,6,3
+DST-2026-00385,BEN-0044,INV-0012,Medicines,15.0,kits,2026-12-08,Completed,Manual,7,3
+DST-2026-00099,BEN-0073,INV-0010,Medicines,8.1,bottles,2026-12-11,Completed,Manual,4,2
+DST-2026-00574,BEN-0091,INV-0018,Educational materials,16.4,units,2026-12-12,Completed,Manual,5,3
+DST-2026-00544,BEN-0084,INV-0022,Food,23.1,kg,2026-12-13,Completed,Manual,7,3
+DST-2026-00671,BEN-0109,INV-0006,Clothes,8.6,pieces,2026-12-14,Completed,Manual,2,2
+DST-2026-00076,BEN-0108,INV-0004,Food,55.6,tins,2026-12-15,Completed,Manual,8,1
+DST-2026-00705,BEN-0044,INV-0023,Food,42.2,kg,2026-12-16,Completed,Manual,7,3
+DST-2026-00292,BEN-0058,INV-0020,Other resources,7.4,kits,2026-12-19,Completed,Manual,1,1
+DST-2026-00074,BEN-0081,INV-0018,Educational materials,13.0,units,2026-12-19,Completed,Manual,3,1

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}AI Overview{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title"><i class="fa-solid fa-brain text-cyan me-2"></i>AI Intelligence Center</h1>
+    <p class="page-subtitle">12 live Python AI/ML models connected to real {{ db_backend_label }} records</p>
+  </div>
+  {% if current_user.is_admin() %}
+  <form method="post" action="{{ url_for('ai.retrain_models') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="btn-cyan" type="submit"><i class="fa-solid fa-rotate me-1"></i> Retrain All 12 Models</button>
+  </form>
+  {% endif %}
+</div>
+
+<div class="data-source-banner mb-4">
+  <i class="fa-solid fa-circle-info me-1"></i> <strong>Academic Transparency:</strong> Initial datasets are reproducible synthetic data (seed=42). Model metrics reflect holdout test evaluation on those datasets and do <em>not</em> prove real-world accuracy.
+</div>
+
+<div class="row g-3 mb-4">
+  {% for ins in insights %}
+    <div class="col-xl-4 col-md-6">
+      <a href="{{ ins.link }}" class="glass-card d-block h-100">
+        <div class="d-flex justify-content-between align-items-start mb-2">
+          <span class="kpi-label">{{ ins.title }}</span>
+          <span class="badge-glass badge-{{ 'success' if ins.severity == 'success' else ('danger' if ins.severity == 'danger' else ('warning' if ins.severity == 'warning' else 'cyan')) }}">{{ ins.value }}</span>
+        </div>
+        <div class="small text-muted-glass">{{ ins.detail }}</div>
+      </a>
+    </div>
+  {% endfor %}
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-8">
+    <div class="glass-card h-100">
+      <h5 class="mb-3">All 12 Registered AI/ML Models</h5>
+      <div class="table-responsive">
+        <table class="table-glass">
+          <thead><tr><th>Model</th><th>Algorithm</th><th>Task</th><th>N</th><th>Status</th></tr></thead>
+          <tbody>
+            {% for m in models %}
+              <tr>
+                <td class="fw-semibold">{{ m.model_name }}</td>
+                <td class="small text-muted-glass">{{ m.algorithm }}</td>
+                <td><span class="badge-glass badge-blue">{{ m.task_type }}</span></td>
+                <td>{{ m.dataset_size }}</td>
+                <td><span class="badge-glass badge-{{ 'success' if m.status in ['Trained','Ready'] else 'warning' }}">{{ m.status }}</span></td>
+              </tr>
+            {% else %}
+              <tr><td colspan="5" class="text-center text-muted-glass py-3">Models not yet trained.</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="glass-card h-100">
+      <h5 class="mb-3"><i class="fa-solid fa-magnifying-glass-chart text-cyan me-1"></i> Explainable AI Snapshot</h5>
+      <p class="small text-muted-glass">{{ explainability.algorithm }}</p>
+      {% for f in explainability.donation_explanation.features[:6] %}
+        <div class="mb-2">
+          <div class="d-flex justify-content-between small mb-1"><span>{{ f.feature }}</span><span class="text-cyan">{{ "%.3f"|format(f.importance) }}</span></div>
+          <div class="progress-glass"><div class="bar" style="width:{{ [f.importance * 220, 100]|min }}%"></div></div>
+        </div>
+      {% else %}
+        <p class="small text-muted-glass">Train models to inspect feature attributions.</p>
+      {% endfor %}
+      <a href="{{ url_for('ai.model_performance_page') }}" class="btn-glass w-100 mt-3 text-center">Open Model Performance →</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

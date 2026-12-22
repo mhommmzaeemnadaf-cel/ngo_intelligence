@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if beneficiary else 'Register' }} Beneficiary{% endblock %}
+{% block content %}
+<div class="page-header"><h1 class="page-title">{{ 'Edit Beneficiary' if beneficiary else 'Register Beneficiary' }}</h1><a href="{{ url_for('beneficiaries.list_beneficiaries') }}" class="btn-glass">← Back</a></div>
+<div class="glass-card" style="max-width:720px">
+  <div class="data-source-banner mb-3"><i class="fa-solid fa-shield-halved me-1"></i> Beneficiary names are masked by default using an anonymized identifier across tables and exported reports.</div>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label-glass">Name / Household Label *</label><input name="display_name" value="{{ beneficiary.display_name if beneficiary else '' }}" class="form-control form-control-glass" required></div>
+      <div class="col-md-6"><label class="form-label-glass">Location / Ward *</label><input name="location" value="{{ beneficiary.location if beneficiary else '' }}" class="form-control form-control-glass" required></div>
+      <div class="col-md-3"><label class="form-label-glass">Family Size</label><input name="family_size" type="number" min="1" value="{{ beneficiary.family_size if beneficiary else 4 }}" class="form-control form-control-glass"></div>
+      <div class="col-md-3"><label class="form-label-glass">Primary Need</label><select name="primary_need" class="form-select form-select-glass">{% for c in categories %}<option value="{{ c }}" {% if beneficiary and beneficiary.primary_need == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select></div>
+      <div class="col-md-3"><label class="form-label-glass">Urgency</label><select name="urgency_level" class="form-select form-select-glass">{% for u in ['Low','Medium','High','Critical'] %}<option value="{{ u }}" {% if beneficiary and beneficiary.urgency_level == u %}selected{% endif %}>{{ u }}</option>{% endfor %}</select></div>
+      <div class="col-md-3"><label class="form-label-glass">Status</label><select name="current_status" class="form-select form-select-glass">{% for s in ['Active','Supported','Pending Review','Closed'] %}<option value="{{ s }}" {% if beneficiary and beneficiary.current_status == s %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></div>
+      <div class="col-12"><label class="form-label-glass">Requirements Detail</label><textarea name="requirements_detail" rows="3" class="form-control form-control-glass">{{ beneficiary.requirements_detail if beneficiary else '' }}</textarea></div>
+    </div>
+    <div class="mt-4 d-flex gap-2"><button class="btn-cyan" type="submit">Save Beneficiary</button><a href="{{ url_for('beneficiaries.list_beneficiaries') }}" class="btn-glass">Cancel</a></div>
+  </form>
+</div>
+{% endblock %}

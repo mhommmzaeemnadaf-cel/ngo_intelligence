@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Sign In{% endblock %}
+{% block public_content %}
+<div class="auth-wrapper">
+  <div class="glass-card-static auth-card">
+    <div class="text-center mb-4">
+      <img src="{{ url_for('static', filename='images/logo.svg') }}" alt="NGO Intelligence" width="56" height="56" class="mb-3" style="filter:drop-shadow(0 0 18px rgba(0,229,255,0.4))">
+      <h2 class="mb-1">NGO Intelligence</h2>
+      <p class="text-muted-glass small mb-0">AI-Powered Donation, Resource &amp; Decision Support Platform</p>
+    </div>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, msg in messages %}
+          <div class="alert alert-glass alert-{{ category }} small mb-3">{{ msg }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="post" action="{{ url_for('auth.login') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="mb-3">
+        <label class="form-label-glass" for="email">Email Address</label>
+        <input id="email" name="email" type="email" class="form-control form-control-glass" placeholder="admin@ngointelligence.org" required autofocus>
+      </div>
+      <div class="mb-3">
+        <label class="form-label-glass" for="password">Password</label>
+        <input id="password" name="password" type="password" class="form-control form-control-glass" placeholder="••••••••" required>
+      </div>
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <label class="form-check-label small text-muted-glass d-flex align-items-center gap-2">
+          <input type="checkbox" name="remember" class="form-check-input mt-0"> Remember session
+        </label>
+        <a href="{{ url_for('auth.register') }}" class="small">Create volunteer account</a>
+      </div>
+      <button type="submit" class="btn-cyan w-100 py-2">
+        <i class="fa-solid fa-right-to-bracket me-2"></i>Sign In
+      </button>
+    </form>
+
+    <div class="mt-4 pt-3 border-top border-glass text-muted-glass" style="font-size:11.5px">
+      <div class="fw-semibold text-cyan mb-1">Academic Demo Credentials</div>
+      <div>Admin: <code>admin@ngointelligence.org</code> / <code>Admin@NGO2026!</code></div>
+      <div>Manager: <code>manager@ngointelligence.org</code> / <code>Manager@NGO2026!</code></div>
+      <div class="mt-2 opacity-75">Database target: <strong>{{ db_backend_label }}</strong></div>
+    </div>
+  </div>
+</div>
+{% endblock %}

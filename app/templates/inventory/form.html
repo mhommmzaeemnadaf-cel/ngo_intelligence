@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if item else 'Add' }} Inventory Item{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1 class="page-title">{{ 'Edit Inventory Item' if item else 'Add Inventory Batch' }}</h1>
+  <a href="{{ url_for('inventory.list_inventory') }}" class="btn-glass">← Back</a>
+</div>
+<div class="glass-card" style="max-width:760px">
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label-glass">Item Name *</label><input name="item_name" value="{{ item.item_name if item else '' }}" class="form-control form-control-glass" required></div>
+      <div class="col-md-6"><label class="form-label-glass">Category</label>
+        <select name="category" class="form-select form-select-glass">{% for c in categories %}<option value="{{ c }}" {% if item and item.category == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select>
+      </div>
+      {% if not item %}
+      <div class="col-md-4"><label class="form-label-glass">Initial Quantity *</label><input name="quantity" type="number" step="0.1" min="0" class="form-control form-control-glass" required></div>
+      {% endif %}
+      <div class="col-md-4"><label class="form-label-glass">Unit</label><input name="unit" value="{{ item.unit if item else 'kg' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-4"><label class="form-label-glass">Minimum Stock Alert</label><input name="minimum_stock" type="number" step="0.1" value="{{ item.minimum_stock if item else 15 }}" class="form-control form-control-glass"></div>
+      <div class="col-md-4"><label class="form-label-glass">Expiry Date</label><input name="expiry_date" type="date" value="{{ item.expiry_date.isoformat() if item and item.expiry_date else '' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-4"><label class="form-label-glass">Date Received</label><input name="date_received" type="date" value="{{ item.date_received.isoformat() if item else today }}" class="form-control form-control-glass"></div>
+      <div class="col-md-4"><label class="form-label-glass">Avg Daily Consumption</label><input name="avg_daily_consumption" type="number" step="0.1" value="{{ item.avg_daily_consumption if item else 2.0 }}" class="form-control form-control-glass"></div>
+      <div class="col-12"><label class="form-label-glass">Storage Location</label><input name="storage_location" value="{{ item.storage_location if item else 'Central Hub A' }}" class="form-control form-control-glass"></div>
+    </div>
+    <div class="mt-4 d-flex gap-2"><button class="btn-cyan" type="submit">Save Item</button><a href="{{ url_for('inventory.list_inventory') }}" class="btn-glass">Cancel</a></div>
+  </form>
+</div>
+{% endblock %}

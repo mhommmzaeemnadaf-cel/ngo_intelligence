@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}{{ donor.full_name }}{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">{{ donor.full_name }}</h1><p class="page-subtitle">{{ donor.donor_code }} • {{ donor.donor_type }} • {{ donor.city or 'Unknown City' }}</p></div>
+  <div class="d-flex gap-2">
+    <a href="{{ url_for('donors.edit_donor', donor_id=donor.id) }}" class="btn-glass"><i class="fa-solid fa-pen me-1"></i> Edit</a>
+    <a href="{{ url_for('donors.list_donors') }}" class="btn-glass">← Back</a>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Total Contributed</div><div class="kpi-value">{{ donor.total_contributed|inr }}</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Contributions</div><div class="kpi-value">{{ donor.donation_count }}</div><div class="small text-muted-glass">Avg {{ avg_contrib|inr }}</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">AI Segment</div><div class="kpi-value fs-4 text-cyan">{{ donor.segment_label }}</div></div></div>
+  <div class="col-md-3"><div class="glass-card kpi-card"><div class="kpi-label">Retention Prob.</div><div class="kpi-value">{% if donor.retention_probability is not none %}{{ "%.0f"|format(donor.retention_probability * 100) }}%{% else %}N/A{% endif %}</div></div></div>
+</div>
+
+<div class="glass-card">
+  <h5 class="mb-3">Donation History</h5>
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Receipt</th><th>Date</th><th>Category</th><th>Amount</th><th>Method</th><th>Status</th></tr></thead>
+      <tbody>
+        {% for d in history %}
+          <tr>
+            <td><a href="{{ url_for('donations.receipt', donation_id=d.id) }}">{{ d.receipt_number }}</a></td>
+            <td>{{ d.donation_date.isoformat() }}</td>
+            <td>{{ d.category }}</td>
+            <td class="fw-semibold">{{ d.amount|inr }}</td>
+            <td>{{ d.payment_method }}</td>
+            <td><span class="badge-glass badge-success">{{ d.status }}</span></td>
+          </tr>
+        {% else %}
+          <tr><td colspan="6" class="text-center text-muted-glass py-3">No donations recorded yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

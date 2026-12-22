@@ -1,0 +1,31 @@
+item_code,item_name,category,quantity,unit,expiry_date,storage_location,minimum_stock,date_received,avg_daily_consumption
+INV-0001,Rice Grain Bags (Batch 1),Food,20.5,kg,2027-02-28,North Depot,25.0,2026-09-26,4.88
+INV-0002,Wheat Flour Packs (Batch 1),Food,85.0,kg,2027-07-03,Cold Room B,20.0,2026-10-22,2.53
+INV-0003,Lentils & Pulses (Batch 1),Food,52.0,kg,2027-01-17,South Clinic Store,15.0,2026-09-28,4.3
+INV-0004,Baby Nutrition Formula (Batch 1),Food,29.0,tins,2027-01-13,Central Hub A,15.0,2026-12-08,1.98
+INV-0005,Cooking Oil Cans (Batch 1),Food,171.8,liters,2027-01-13,Cold Room B,20.0,2026-12-03,2.15
+INV-0006,Winter Blankets (Batch 1),Clothes,16.3,pieces,,North Depot,30.0,2026-10-09,3.32
+INV-0007,Children Uniform Sets (Batch 1),Clothes,114.3,sets,,Central Hub A,25.0,2026-11-28,1.53
+INV-0008,Adult Warm Jackets (Batch 1),Clothes,72.7,pieces,,North Depot,20.0,2026-10-22,3.67
+INV-0009,Raincoat Ponchos (Batch 1),Clothes,55.1,pieces,,South Clinic Store,25.0,2026-11-11,3.8
+INV-0010,Paracetamol Syrup (Batch 1),Medicines,104.1,bottles,2027-01-10,Central Hub A,30.0,2026-10-12,1.23
+INV-0011,ORS Hydration Sachets (Batch 1),Medicines,21.0,packs,2027-03-05,Central Hub A,50.0,2026-10-11,5.52
+INV-0012,First Aid Bandage Kits (Batch 1),Medicines,80.4,kits,2027-12-11,Cold Room B,20.0,2026-10-19,1.89
+INV-0013,Antibiotic Tablets (Batch 1),Medicines,152.8,strips,2027-03-01,Central Hub A,40.0,2026-09-24,1.32
+INV-0014,Vitamin C Drops (Batch 1),Medicines,98.0,bottles,2027-01-29,Cold Room B,25.0,2026-11-29,1.28
+INV-0015,School Notebooks (Batch 1),Educational materials,205.0,packs,,North Depot,40.0,2026-10-17,1.72
+INV-0016,Primary Textbooks Set (Batch 1),Educational materials,16.7,sets,,Cold Room B,20.0,2026-10-21,4.8
+INV-0017,Geometry & Pen Kits (Batch 1),Educational materials,143.6,kits,,Cold Room B,30.0,2026-12-14,3.26
+INV-0018,Solar Study Lamps (Batch 1),Educational materials,36.9,units,,Cold Room B,15.0,2026-11-01,2.26
+INV-0019,Water Filter Units (Batch 1),Other resources,33.9,units,2027-11-18,Central Hub A,10.0,2026-10-09,2.46
+INV-0020,Hygiene Essentials Kit (Batch 1),Other resources,119.6,kits,2027-01-02,Cold Room B,30.0,2026-11-26,1.91
+INV-0021,Rice Grain Bags (Batch 2),Food,7.9,kg,2027-04-04,Central Hub A,25.0,2026-12-07,5.34
+INV-0022,Wheat Flour Packs (Batch 2),Food,62.2,kg,2027-08-17,Cold Room B,20.0,2026-10-06,3.43
+INV-0023,Lentils & Pulses (Batch 2),Food,52.5,kg,2027-03-27,Central Hub A,15.0,2026-10-11,4.3
+INV-0024,Baby Nutrition Formula (Batch 2),Food,50.7,tins,2027-01-17,North Depot,15.0,2026-10-16,1.72
+INV-0025,Cooking Oil Cans (Batch 2),Food,136.6,liters,2027-01-15,North Depot,20.0,2026-09-30,2.04
+INV-0026,Winter Blankets (Batch 2),Clothes,15.7,pieces,,Central Hub A,30.0,2026-12-02,5.7
+INV-0027,Children Uniform Sets (Batch 2),Clothes,63.0,sets,,South Clinic Store,25.0,2026-10-04,1.56
+INV-0028,Adult Warm Jackets (Batch 2),Clothes,28.0,pieces,,Cold Room B,20.0,2026-10-26,3.38
+INV-0029,Raincoat Ponchos (Batch 2),Clothes,66.6,pieces,,South Clinic Store,25.0,2026-11-25,1.84
+INV-0030,Paracetamol Syrup (Batch 2),Medicines,200.4,bottles,2027-01-01,South Clinic Store,30.0,2026-11-21,1.54

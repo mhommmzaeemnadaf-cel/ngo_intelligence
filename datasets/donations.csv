@@ -1,0 +1,1340 @@
+receipt_number,donor_code,category,amount,quantity,unit,donation_date,payment_method,status,description
+RCPT-2024-01060,DNR-0130,Educational materials,6975.94,18.2,kits,2024-01-04,Bank Transfer,Verified,Synthetic educational materials contribution
+RCPT-2024-01077,DNR-0131,Food,5840.41,53.4,kg,2024-01-14,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00191,DNR-0029,Food,8839.87,34.4,kg,2024-01-19,UPI,Completed,Synthetic food contribution
+RCPT-2024-00430,DNR-0059,Money,14918.81,14918.81,INR,2024-01-21,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2024-00200,DNR-0029,Food,15745.35,67.9,kg,2024-01-29,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2024-00466,DNR-0062,Money,3859.67,3859.67,INR,2024-02-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00481,DNR-0065,Money,8279.83,8279.83,INR,2024-02-25,UPI,Completed,Synthetic money contribution
+RCPT-2024-01026,DNR-0128,Money,24678.98,24678.98,INR,2024-03-03,Card,Completed,Synthetic money contribution
+RCPT-2024-00155,DNR-0026,Clothes,5953.17,17.2,pieces,2024-03-08,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2024-00383,DNR-0051,Other resources,15435.7,117.8,units,2024-03-24,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2024-01075,DNR-0131,Food,7584.87,19.4,kg,2024-03-26,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2024-00162,DNR-0026,Money,4656.29,4656.29,INR,2024-04-16,UPI,Completed,Synthetic money contribution
+RCPT-2024-00070,DNR-0011,Educational materials,10398.8,49.9,kits,2024-04-16,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00372,DNR-0051,Money,12316.78,12316.78,INR,2024-04-18,Cheque,Completed,Synthetic money contribution
+RCPT-2024-01183,DNR-0145,Medicines,3224.63,10.3,packs,2024-04-21,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2024-00434,DNR-0059,Money,19242.42,19242.42,INR,2024-04-25,UPI,Completed,Synthetic money contribution
+RCPT-2024-00687,DNR-0088,Educational materials,2568.59,10.5,kits,2024-04-27,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00464,DNR-0062,Money,4302.84,4302.84,INR,2024-04-27,UPI,Completed,Synthetic money contribution
+RCPT-2024-00471,DNR-0063,Money,6411.66,6411.66,INR,2024-04-28,Card,Verified,Synthetic money contribution
+RCPT-2024-01112,DNR-0135,Food,3590.53,12.6,kg,2024-05-01,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-01030,DNR-0128,Money,16867.32,16867.32,INR,2024-05-04,Card,Verified,Synthetic money contribution
+RCPT-2024-00420,DNR-0058,Money,7489.38,7489.38,INR,2024-05-07,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01129,DNR-0136,Clothes,55744.1,220.4,pieces,2024-05-10,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2024-01269,DNR-0154,Money,6337.53,6337.53,INR,2024-05-14,Cheque,Completed,Synthetic money contribution
+RCPT-2024-00427,DNR-0059,Money,16576.62,16576.62,INR,2024-05-22,UPI,Verified,Synthetic money contribution
+RCPT-2024-00774,DNR-0097,Educational materials,4779.05,12.0,kits,2024-05-23,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00159,DNR-0026,Clothes,6206.95,21.4,pieces,2024-05-25,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2024-01116,DNR-0136,Money,76879.44,76879.44,INR,2024-06-01,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01213,DNR-0147,Money,17269.59,17269.59,INR,2024-06-05,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01069,DNR-0131,Money,5917.08,5917.08,INR,2024-06-06,UPI,Completed,Synthetic money contribution
+RCPT-2024-00432,DNR-0059,Money,11360.22,11360.22,INR,2024-06-08,UPI,Completed,Synthetic money contribution
+RCPT-2024-00186,DNR-0028,Educational materials,58265.98,137.2,kits,2024-06-13,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2024-00474,DNR-0063,Money,5671.62,5671.62,INR,2024-06-24,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01164,DNR-0142,Money,6914.39,6914.39,INR,2024-06-24,UPI,Completed,Synthetic money contribution
+RCPT-2024-01178,DNR-0145,Money,2944.17,2944.17,INR,2024-06-26,Cheque,Completed,Synthetic money contribution
+RCPT-2024-01125,DNR-0136,Clothes,51477.54,373.6,pieces,2024-06-26,UPI,Verified,Synthetic clothes contribution
+RCPT-2024-01177,DNR-0145,Money,3071.13,3071.13,INR,2024-06-29,Card,Completed,Synthetic money contribution
+RCPT-2024-00079,DNR-0014,Food,4737.77,21.2,kg,2024-06-30,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00062,DNR-0011,Money,14283.46,14283.46,INR,2024-06-30,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01102,DNR-0134,Money,14467.8,14467.8,INR,2024-07-02,UPI,Completed,Synthetic money contribution
+RCPT-2024-01179,DNR-0145,Money,2250.85,2250.85,INR,2024-07-04,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2024-01271,DNR-0154,Money,7454.71,7454.71,INR,2024-07-08,Cheque,Pending,Synthetic money contribution
+RCPT-2024-00180,DNR-0028,Money,56197.79,56197.79,INR,2024-07-09,UPI,Completed,Synthetic money contribution
+RCPT-2024-01246,DNR-0151,Other resources,4435.59,26.5,units,2024-07-10,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2024-00324,DNR-0045,Money,4038.47,4038.47,INR,2024-07-17,UPI,Verified,Synthetic money contribution
+RCPT-2024-01105,DNR-0134,Educational materials,11813.91,33.9,kits,2024-07-19,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00513,DNR-0068,Money,15679.4,15679.4,INR,2024-07-26,UPI,Completed,Synthetic money contribution
+RCPT-2024-00064,DNR-0011,Money,12281.93,12281.93,INR,2024-07-31,Card,Verified,Synthetic money contribution
+RCPT-2024-00092,DNR-0016,Money,15645.75,15645.75,INR,2024-08-04,UPI,Completed,Synthetic money contribution
+RCPT-2024-01274,DNR-0154,Money,6046.09,6046.09,INR,2024-08-04,Cheque,Completed,Synthetic money contribution
+RCPT-2024-01270,DNR-0154,Money,5212.43,5212.43,INR,2024-08-05,UPI,Pending,Synthetic money contribution
+RCPT-2024-01127,DNR-0136,Money,63607.18,63607.18,INR,2024-08-11,Cheque,Completed,Synthetic money contribution
+RCPT-2024-01247,DNR-0151,Other resources,5522.54,18.1,units,2024-08-15,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2024-00325,DNR-0045,Educational materials,2960.11,29.1,kits,2024-08-17,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00097,DNR-0016,Food,16787.88,103.2,kg,2024-08-24,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2024-01103,DNR-0134,Other resources,17655.26,46.3,units,2024-08-25,Bank Transfer,Verified,Synthetic other resources contribution
+RCPT-2024-00913,DNR-0114,Money,5064.2,5064.2,INR,2024-08-26,UPI,Completed,Synthetic money contribution
+RCPT-2024-01170,DNR-0143,Money,1804.98,1804.98,INR,2024-08-27,Card,Completed,Synthetic money contribution
+RCPT-2024-00377,DNR-0051,Food,8788.01,27.4,kg,2024-08-27,UPI,Completed,Synthetic food contribution
+RCPT-2024-00326,DNR-0045,Money,4757.15,4757.15,INR,2024-08-28,Card,Verified,Synthetic money contribution
+RCPT-2024-00469,DNR-0062,Food,3130.17,11.3,kg,2024-08-29,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2024-00946,DNR-0121,Money,7035.15,7035.15,INR,2024-08-31,UPI,Completed,Synthetic money contribution
+RCPT-2024-00586,DNR-0075,Money,85442.51,85442.51,INR,2024-09-01,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2024-01088,DNR-0133,Educational materials,2198.91,6.4,kits,2024-09-03,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00508,DNR-0068,Food,13896.92,42.3,kg,2024-09-07,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2024-01000,DNR-0126,Money,8411.26,8411.26,INR,2024-09-13,UPI,Verified,Synthetic money contribution
+RCPT-2024-00762,DNR-0096,Money,4488.56,4488.56,INR,2024-09-15,Cheque,Verified,Synthetic money contribution
+RCPT-2024-00700,DNR-0089,Money,8868.63,8868.63,INR,2024-09-19,Cheque,Completed,Synthetic money contribution
+RCPT-2024-00993,DNR-0125,Food,52019.86,294.7,kg,2024-09-21,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2024-00588,DNR-0075,Food,68031.83,199.1,kg,2024-09-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00997,DNR-0126,Money,8790.68,8790.68,INR,2024-09-23,Card,Pending,Synthetic money contribution
+RCPT-2024-00499,DNR-0068,Medicines,12856.75,33.0,packs,2024-09-25,Bank Transfer,Verified,Synthetic medicines contribution
+RCPT-2024-00056,DNR-0011,Money,11677.34,11677.34,INR,2024-09-26,UPI,Completed,Synthetic money contribution
+RCPT-2024-00706,DNR-0089,Food,14480.61,62.5,kg,2024-09-30,UPI,Completed,Synthetic food contribution
+RCPT-2024-00768,DNR-0097,Money,10578.88,10578.88,INR,2024-10-01,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00093,DNR-0016,Money,17663.43,17663.43,INR,2024-10-06,Card,Completed,Synthetic money contribution
+RCPT-2024-01076,DNR-0131,Medicines,4702.11,11.3,packs,2024-10-07,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2024-00045,DNR-0009,Money,7890.17,7890.17,INR,2024-10-08,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00237,DNR-0034,Food,11297.06,91.2,kg,2024-10-11,UPI,Completed,Synthetic food contribution
+RCPT-2024-00158,DNR-0026,Money,8252.49,8252.49,INR,2024-10-13,UPI,Verified,Synthetic money contribution
+RCPT-2024-01245,DNR-0151,Money,8235.88,8235.88,INR,2024-10-14,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01172,DNR-0143,Money,2827.15,2827.15,INR,2024-10-14,UPI,Verified,Synthetic money contribution
+RCPT-2024-00185,DNR-0028,Money,48712.52,48712.52,INR,2024-10-15,UPI,Completed,Synthetic money contribution
+RCPT-2024-00233,DNR-0034,Food,9510.35,74.6,kg,2024-10-15,UPI,Completed,Synthetic food contribution
+RCPT-2024-01128,DNR-0136,Clothes,95424.18,296.8,pieces,2024-10-15,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2024-00895,DNR-0112,Educational materials,20105.72,51.8,kits,2024-10-22,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-01110,DNR-0135,Money,6293.18,6293.18,INR,2024-10-22,Card,Pending,Synthetic money contribution
+RCPT-2024-00459,DNR-0061,Money,12704.91,12704.91,INR,2024-10-23,UPI,Completed,Synthetic money contribution
+RCPT-2024-00561,DNR-0073,Food,7514.73,19.0,kg,2024-10-25,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2024-00575,DNR-0075,Food,83219.45,209.0,kg,2024-10-26,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2024-01096,DNR-0134,Food,19600.82,69.7,kg,2024-10-26,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2024-00096,DNR-0016,Money,22170.07,22170.07,INR,2024-10-27,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01058,DNR-0130,Educational materials,5895.65,40.5,kits,2024-10-29,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2024-00181,DNR-0028,Food,85816.63,327.8,kg,2024-11-01,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00439,DNR-0059,Money,32233.1,32233.1,INR,2024-11-02,Card,Completed,Synthetic money contribution
+RCPT-2024-00230,DNR-0034,Money,11674.75,11674.75,INR,2024-11-02,UPI,Completed,Synthetic money contribution
+RCPT-2024-00977,DNR-0125,Food,59921.52,350.4,kg,2024-11-06,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2024-00663,DNR-0085,Other resources,104816.45,233.9,units,2024-11-09,UPI,Completed,Synthetic other resources contribution
+RCPT-2024-01268,DNR-0154,Money,8644.71,8644.71,INR,2024-11-09,Cheque,Completed,Synthetic money contribution
+RCPT-2024-00507,DNR-0068,Money,31956.27,31956.27,INR,2024-11-13,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00533,DNR-0070,Money,6970.53,6970.53,INR,2024-11-14,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2024-00916,DNR-0114,Money,3926.01,3926.01,INR,2024-11-17,Cheque,Completed,Synthetic money contribution
+RCPT-2024-00766,DNR-0097,Educational materials,10486.92,44.5,kits,2024-11-21,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2024-00693,DNR-0089,Food,15952.1,65.4,kg,2024-11-21,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00229,DNR-0034,Food,12743.19,33.1,kg,2024-11-22,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00559,DNR-0072,Money,3696.68,3696.68,INR,2024-11-22,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2024-00890,DNR-0112,Educational materials,16533.47,67.5,kits,2024-11-23,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00436,DNR-0059,Money,14849.71,14849.71,INR,2024-11-24,UPI,Completed,Synthetic money contribution
+RCPT-2024-00467,DNR-0062,Money,6691.17,6691.17,INR,2024-11-25,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00683,DNR-0088,Educational materials,1266.13,3.0,kits,2024-11-26,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00634,DNR-0082,Other resources,10621.31,24.2,units,2024-11-26,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2024-01281,DNR-0155,Food,46864.23,161.9,kg,2024-11-29,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00374,DNR-0051,Other resources,15023.11,80.7,units,2024-11-29,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2024-00145,DNR-0023,Money,4978.96,4978.96,INR,2024-11-30,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00759,DNR-0096,Food,11523.54,31.9,kg,2024-12-01,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2024-00560,DNR-0073,Food,5867.31,16.8,kg,2024-12-02,UPI,Completed,Synthetic food contribution
+RCPT-2024-00160,DNR-0026,Clothes,7004.46,20.6,pieces,2024-12-03,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2024-00067,DNR-0011,Money,7416.94,7416.94,INR,2024-12-03,UPI,Completed,Synthetic money contribution
+RCPT-2024-01121,DNR-0136,Clothes,103421.68,253.3,pieces,2024-12-04,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2024-00892,DNR-0112,Educational materials,22048.64,124.8,kits,2024-12-06,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2024-01210,DNR-0147,Money,24849.1,24849.1,INR,2024-12-08,UPI,Verified,Synthetic money contribution
+RCPT-2024-00148,DNR-0023,Money,6247.88,6247.88,INR,2024-12-10,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00773,DNR-0097,Money,5826.43,5826.43,INR,2024-12-11,Card,Completed,Synthetic money contribution
+RCPT-2024-00908,DNR-0113,Medicines,7363.62,50.6,packs,2024-12-12,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2024-00891,DNR-0112,Money,18771.41,18771.41,INR,2024-12-13,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-01202,DNR-0147,Money,25736.16,25736.16,INR,2024-12-14,UPI,Completed,Synthetic money contribution
+RCPT-2024-00531,DNR-0070,Money,5952.9,5952.9,INR,2024-12-17,UPI,Completed,Synthetic money contribution
+RCPT-2024-00515,DNR-0068,Money,23658.75,23658.75,INR,2024-12-17,UPI,Verified,Synthetic money contribution
+RCPT-2024-01144,DNR-0140,Money,69141.57,69141.57,INR,2024-12-18,UPI,Verified,Synthetic money contribution
+RCPT-2024-00988,DNR-0125,Food,61728.35,365.1,kg,2024-12-19,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2024-00051,DNR-0010,Money,13304.54,13304.54,INR,2024-12-19,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2024-00080,DNR-0014,Medicines,6363.85,31.9,packs,2024-12-20,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2024-01025,DNR-0128,Money,21291.76,21291.76,INR,2024-12-21,UPI,Verified,Synthetic money contribution
+RCPT-2024-00556,DNR-0072,Educational materials,4068.77,12.4,kits,2024-12-25,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2024-00927,DNR-0116,Money,9440.39,9440.39,INR,2024-12-28,Card,Completed,Synthetic money contribution
+RCPT-2024-00052,DNR-0010,Food,11246.47,27.8,kg,2024-12-29,UPI,Verified,Synthetic food contribution
+RCPT-2024-00898,DNR-0112,Educational materials,23009.68,90.6,kits,2024-12-30,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2024-00089,DNR-0016,Money,25137.14,25137.14,INR,2024-12-31,Cheque,Completed,Synthetic money contribution
+RCPT-2024-01244,DNR-0151,Food,9748.07,61.0,kg,2024-12-31,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00008,DNR-0002,Medicines,2040.51,11.3,packs,2025-01-03,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2025-01142,DNR-0140,Money,64411.73,64411.73,INR,2025-01-08,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00521,DNR-0069,Money,69630.65,69630.65,INR,2025-01-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00054,DNR-0010,Food,12257.29,35.4,kg,2025-01-11,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00178,DNR-0028,Money,37114.98,37114.98,INR,2025-01-12,UPI,Completed,Synthetic money contribution
+RCPT-2025-01151,DNR-0140,Money,45083.82,45083.82,INR,2025-01-14,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01184,DNR-0145,Food,4450.24,9.9,kg,2025-01-15,UPI,Completed,Synthetic food contribution
+RCPT-2025-00585,DNR-0075,Food,71646.64,375.7,kg,2025-01-16,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00711,DNR-0090,Educational materials,4801.2,20.8,kits,2025-01-17,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00826,DNR-0103,Educational materials,14421.54,42.2,kits,2025-01-17,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-01149,DNR-0140,Medicines,86626.1,213.4,packs,2025-01-19,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00437,DNR-0059,Money,15805.66,15805.66,INR,2025-01-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00506,DNR-0068,Food,9985.48,54.2,kg,2025-01-20,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00090,DNR-0016,Clothes,11215.09,25.4,pieces,2025-01-20,Bank Transfer,Verified,Synthetic clothes contribution
+RCPT-2025-00989,DNR-0125,Food,35991.34,299.7,kg,2025-01-21,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00431,DNR-0059,Money,13788.42,13788.42,INR,2025-01-22,UPI,Verified,Synthetic money contribution
+RCPT-2025-01123,DNR-0136,Clothes,72161.19,171.6,pieces,2025-01-23,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00376,DNR-0051,Food,10544.54,67.4,kg,2025-01-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00832,DNR-0104,Money,6052.77,6052.77,INR,2025-01-24,UPI,Completed,Synthetic money contribution
+RCPT-2025-00192,DNR-0029,Food,19234.52,85.1,kg,2025-01-24,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00424,DNR-0058,Money,4950.73,4950.73,INR,2025-01-26,Cheque,Verified,Synthetic money contribution
+RCPT-2025-01070,DNR-0131,Food,6551.66,23.1,kg,2025-01-27,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01108,DNR-0135,Money,2245.38,2245.38,INR,2025-01-30,UPI,Completed,Synthetic money contribution
+RCPT-2025-01161,DNR-0141,Money,4059.36,4059.36,INR,2025-02-01,Card,Completed,Synthetic money contribution
+RCPT-2025-00655,DNR-0085,Other resources,59717.08,285.3,units,2025-02-01,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00071,DNR-0011,Food,9312.48,43.4,kg,2025-02-01,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00578,DNR-0075,Food,72289.28,277.4,kg,2025-02-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00987,DNR-0125,Food,51988.01,160.2,kg,2025-02-03,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01251,DNR-0152,Medicines,1186.1,9.8,packs,2025-02-05,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00342,DNR-0048,Money,10009.49,10009.49,INR,2025-02-05,UPI,Verified,Synthetic money contribution
+RCPT-2025-00878,DNR-0110,Other resources,2118.35,20.1,units,2025-02-06,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00348,DNR-0048,Money,10151.41,10151.41,INR,2025-02-08,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00043,DNR-0009,Educational materials,6359.64,19.2,kits,2025-02-08,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00278,DNR-0037,Educational materials,6548.56,18.5,kits,2025-02-10,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00889,DNR-0112,Money,14530.98,14530.98,INR,2025-02-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00661,DNR-0085,Other resources,67539.21,208.8,units,2025-02-15,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00498,DNR-0067,Clothes,4683.22,22.4,pieces,2025-02-15,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00147,DNR-0023,Money,4332.89,4332.89,INR,2025-02-16,Card,Completed,Synthetic money contribution
+RCPT-2025-01098,DNR-0134,Educational materials,18342.93,40.8,kits,2025-02-17,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00361,DNR-0050,Money,15490.99,15490.99,INR,2025-02-20,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00652,DNR-0085,Other resources,60609.09,181.4,units,2025-02-23,Bank Transfer,Verified,Synthetic other resources contribution
+RCPT-2025-00996,DNR-0125,Food,35907.82,115.1,kg,2025-02-24,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00382,DNR-0051,Medicines,7003.92,16.8,packs,2025-02-25,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00422,DNR-0058,Money,3853.88,3853.88,INR,2025-02-26,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00102,DNR-0017,Food,9949.03,41.1,kg,2025-02-26,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00183,DNR-0028,Money,41045.18,41045.18,INR,2025-02-27,Card,Verified,Synthetic money contribution
+RCPT-2025-00050,DNR-0010,Food,9976.79,75.1,kg,2025-03-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00563,DNR-0073,Food,5539.48,29.0,kg,2025-03-02,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00511,DNR-0068,Other resources,19958.85,92.6,units,2025-03-04,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-01147,DNR-0140,Money,57222.21,57222.21,INR,2025-03-07,UPI,Completed,Synthetic money contribution
+RCPT-2025-00567,DNR-0074,Clothes,10306.22,81.6,pieces,2025-03-08,Bank Transfer,Verified,Synthetic clothes contribution
+RCPT-2025-00899,DNR-0113,Educational materials,6681.72,16.8,kits,2025-03-08,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-01090,DNR-0133,Money,3312.04,3312.04,INR,2025-03-09,Card,Verified,Synthetic money contribution
+RCPT-2025-00063,DNR-0011,Educational materials,5627.91,43.7,kits,2025-03-09,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00929,DNR-0116,Money,5947.27,5947.27,INR,2025-03-11,UPI,Pending,Synthetic money contribution
+RCPT-2025-00975,DNR-0125,Food,35259.0,96.9,kg,2025-03-13,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00291,DNR-0039,Educational materials,14593.52,33.2,kits,2025-03-13,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-01176,DNR-0144,Money,3055.74,3055.74,INR,2025-03-14,Card,Verified,Synthetic money contribution
+RCPT-2025-00323,DNR-0044,Food,14678.22,94.5,kg,2025-03-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00834,DNR-0104,Money,7548.81,7548.81,INR,2025-03-15,Card,Completed,Synthetic money contribution
+RCPT-2025-00509,DNR-0068,Medicines,22081.09,82.7,packs,2025-03-17,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-01285,DNR-0155,Money,49965.74,49965.74,INR,2025-03-19,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01023,DNR-0128,Money,14704.08,14704.08,INR,2025-03-19,UPI,Completed,Synthetic money contribution
+RCPT-2025-00005,DNR-0002,Medicines,1594.88,8.8,packs,2025-03-22,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00199,DNR-0029,Food,12530.83,38.6,kg,2025-03-25,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00985,DNR-0125,Medicines,36359.4,84.7,packs,2025-03-26,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00949,DNR-0122,Educational materials,5402.76,12.1,kits,2025-03-29,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00103,DNR-0017,Food,10612.86,23.9,kg,2025-03-31,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00442,DNR-0059,Money,11857.58,11857.58,INR,2025-04-01,Card,Completed,Synthetic money contribution
+RCPT-2025-00360,DNR-0050,Medicines,15138.39,62.9,packs,2025-04-01,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2025-00438,DNR-0059,Money,14371.2,14371.2,INR,2025-04-03,Card,Completed,Synthetic money contribution
+RCPT-2025-00658,DNR-0085,Other resources,80731.25,417.8,units,2025-04-04,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00094,DNR-0016,Food,14812.7,101.0,kg,2025-04-04,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00349,DNR-0048,Money,12015.43,12015.43,INR,2025-04-05,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00632,DNR-0082,Other resources,5606.7,12.5,units,2025-04-05,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2025-01139,DNR-0138,Food,4663.04,11.3,kg,2025-04-06,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00478,DNR-0065,Money,8520.45,8520.45,INR,2025-04-06,UPI,Completed,Synthetic money contribution
+RCPT-2025-01137,DNR-0138,Medicines,4279.95,31.3,packs,2025-04-06,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00479,DNR-0065,Money,8041.41,8041.41,INR,2025-04-08,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00319,DNR-0044,Food,10989.36,27.5,kg,2025-04-09,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00344,DNR-0048,Money,9561.12,9561.12,INR,2025-04-10,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00928,DNR-0116,Money,5363.91,5363.91,INR,2025-04-11,UPI,Pending,Synthetic money contribution
+RCPT-2025-00057,DNR-0011,Money,10781.4,10781.4,INR,2025-04-11,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-01248,DNR-0151,Other resources,5918.33,14.2,units,2025-04-12,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00689,DNR-0088,Money,1299.02,1299.02,INR,2025-04-12,UPI,Completed,Synthetic money contribution
+RCPT-2025-00411,DNR-0054,Money,1765.43,1765.43,INR,2025-04-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00231,DNR-0034,Money,8002.9,8002.9,INR,2025-04-13,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00553,DNR-0072,Money,2947.6,2947.6,INR,2025-04-15,Card,Completed,Synthetic money contribution
+RCPT-2025-00562,DNR-0073,Food,3479.62,7.9,kg,2025-04-17,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00484,DNR-0065,Money,11684.39,11684.39,INR,2025-04-18,Cheque,Completed,Synthetic money contribution
+RCPT-2025-01086,DNR-0133,Money,3711.86,3711.86,INR,2025-04-20,UPI,Completed,Synthetic money contribution
+RCPT-2025-01122,DNR-0136,Clothes,51697.44,471.5,pieces,2025-04-20,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00629,DNR-0081,Money,3446.5,3446.5,INR,2025-04-20,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00179,DNR-0028,Educational materials,55436.1,359.3,kits,2025-04-21,UPI,Completed,Synthetic educational materials contribution
+RCPT-2025-01032,DNR-0128,Money,18127.52,18127.52,INR,2025-04-21,UPI,Verified,Synthetic money contribution
+RCPT-2025-00806,DNR-0099,Medicines,60220.83,378.5,packs,2025-04-25,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-01238,DNR-0150,Food,37534.26,295.2,kg,2025-04-26,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00990,DNR-0125,Money,48377.23,48377.23,INR,2025-04-27,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00461,DNR-0061,Money,10770.62,10770.62,INR,2025-04-27,UPI,Pending,Synthetic money contribution
+RCPT-2025-01277,DNR-0155,Food,31210.33,72.5,kg,2025-04-28,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00833,DNR-0104,Money,4862.49,4862.49,INR,2025-04-28,UPI,Completed,Synthetic money contribution
+RCPT-2025-00941,DNR-0120,Food,10168.71,23.8,kg,2025-04-28,UPI,Completed,Synthetic food contribution
+RCPT-2025-00206,DNR-0032,Money,6116.58,6116.58,INR,2025-04-30,UPI,Verified,Synthetic money contribution
+RCPT-2025-00263,DNR-0037,Educational materials,12774.1,32.3,kits,2025-04-30,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-01201,DNR-0147,Money,14609.93,14609.93,INR,2025-05-01,Card,Completed,Synthetic money contribution
+RCPT-2025-00628,DNR-0081,Money,5348.78,5348.78,INR,2025-05-01,UPI,Completed,Synthetic money contribution
+RCPT-2025-00410,DNR-0054,Money,2521.66,2521.66,INR,2025-05-02,UPI,Completed,Synthetic money contribution
+RCPT-2025-01249,DNR-0152,Money,1555.67,1555.67,INR,2025-05-03,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00107,DNR-0018,Money,39988.2,39988.2,INR,2025-05-05,UPI,Completed,Synthetic money contribution
+RCPT-2025-00299,DNR-0040,Educational materials,7636.53,56.7,kits,2025-05-05,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-01091,DNR-0133,Money,3186.42,3186.42,INR,2025-05-05,Card,Completed,Synthetic money contribution
+RCPT-2025-00763,DNR-0096,Money,6560.26,6560.26,INR,2025-05-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00564,DNR-0073,Food,4518.37,14.0,kg,2025-05-06,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01208,DNR-0147,Money,15942.01,15942.01,INR,2025-05-07,UPI,Completed,Synthetic money contribution
+RCPT-2025-00038,DNR-0009,Money,5900.25,5900.25,INR,2025-05-07,UPI,Completed,Synthetic money contribution
+RCPT-2025-01163,DNR-0142,Money,5030.04,5030.04,INR,2025-05-07,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00060,DNR-0011,Money,8290.66,8290.66,INR,2025-05-08,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00550,DNR-0071,Food,19312.34,93.5,kg,2025-05-09,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01160,DNR-0141,Money,3471.18,3471.18,INR,2025-05-09,UPI,Completed,Synthetic money contribution
+RCPT-2025-01018,DNR-0128,Money,19775.61,19775.61,INR,2025-05-10,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00033,DNR-0006,Educational materials,2358.92,8.2,kits,2025-05-11,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-01237,DNR-0150,Money,34195.84,34195.84,INR,2025-05-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00548,DNR-0071,Food,14219.08,47.5,kg,2025-05-12,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00104,DNR-0018,Clothes,53220.81,218.0,pieces,2025-05-13,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2025-00227,DNR-0034,Food,11563.78,39.4,kg,2025-05-14,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00208,DNR-0032,Money,3059.85,3059.85,INR,2025-05-15,UPI,Completed,Synthetic money contribution
+RCPT-2025-00298,DNR-0040,Medicines,7293.27,34.7,packs,2025-05-22,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00552,DNR-0071,Money,15150.15,15150.15,INR,2025-05-24,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01168,DNR-0143,Food,2437.61,7.3,kg,2025-05-24,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00589,DNR-0076,Money,9317.69,9317.69,INR,2025-05-25,UPI,Completed,Synthetic money contribution
+RCPT-2025-00380,DNR-0051,Other resources,14422.83,35.4,units,2025-05-26,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00520,DNR-0069,Money,74347.91,74347.91,INR,2025-05-27,UPI,Completed,Synthetic money contribution
+RCPT-2025-00688,DNR-0088,Money,4624.88,4624.88,INR,2025-05-27,Card,Completed,Synthetic money contribution
+RCPT-2025-00915,DNR-0114,Money,4821.27,4821.27,INR,2025-05-28,Card,Verified,Synthetic money contribution
+RCPT-2025-00627,DNR-0081,Money,3845.57,3845.57,INR,2025-05-28,Card,Verified,Synthetic money contribution
+RCPT-2025-00207,DNR-0032,Money,7046.24,7046.24,INR,2025-05-28,Card,Completed,Synthetic money contribution
+RCPT-2025-00805,DNR-0099,Medicines,79995.61,523.4,packs,2025-05-28,UPI,Completed,Synthetic medicines contribution
+RCPT-2025-00068,DNR-0011,Money,10869.89,10869.89,INR,2025-05-31,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01206,DNR-0147,Medicines,13180.35,82.1,packs,2025-06-02,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00198,DNR-0029,Food,11326.11,47.4,kg,2025-06-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01031,DNR-0128,Money,11663.78,11663.78,INR,2025-06-03,Card,Completed,Synthetic money contribution
+RCPT-2025-00907,DNR-0113,Medicines,4126.73,14.0,packs,2025-06-05,Bank Transfer,Verified,Synthetic medicines contribution
+RCPT-2025-00164,DNR-0026,Clothes,5813.54,50.2,pieces,2025-06-06,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00519,DNR-0069,Money,59305.41,59305.41,INR,2025-06-07,UPI,Completed,Synthetic money contribution
+RCPT-2025-00315,DNR-0044,Food,7310.98,32.2,kg,2025-06-08,Bank Transfer,Pending,Synthetic food contribution
+RCPT-2025-00645,DNR-0084,Money,8276.79,8276.79,INR,2025-06-08,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00421,DNR-0058,Food,8511.43,32.1,kg,2025-06-09,UPI,Completed,Synthetic food contribution
+RCPT-2025-00011,DNR-0003,Money,5804.18,5804.18,INR,2025-06-09,UPI,Completed,Synthetic money contribution
+RCPT-2025-01166,DNR-0142,Money,6918.48,6918.48,INR,2025-06-10,UPI,Pending,Synthetic money contribution
+RCPT-2025-01093,DNR-0134,Money,9862.62,9862.62,INR,2025-06-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00829,DNR-0103,Food,15056.2,57.7,kg,2025-06-11,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00365,DNR-0050,Medicines,15333.26,56.4,packs,2025-06-11,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00184,DNR-0028,Money,39028.31,39028.31,INR,2025-06-12,UPI,Completed,Synthetic money contribution
+RCPT-2025-00771,DNR-0097,Food,5197.44,21.3,kg,2025-06-12,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00582,DNR-0075,Food,48784.92,168.2,kg,2025-06-14,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00034,DNR-0006,Medicines,2131.11,5.1,packs,2025-06-15,UPI,Verified,Synthetic medicines contribution
+RCPT-2025-01250,DNR-0152,Medicines,1362.35,4.0,packs,2025-06-17,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00937,DNR-0119,Money,2704.28,2704.28,INR,2025-06-18,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00419,DNR-0058,Money,6988.3,6988.3,INR,2025-06-19,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00616,DNR-0078,Food,4029.25,25.1,kg,2025-06-20,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00579,DNR-0075,Food,45770.33,278.0,kg,2025-06-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00010,DNR-0003,Money,5073.19,5073.19,INR,2025-06-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00423,DNR-0058,Money,6479.47,6479.47,INR,2025-06-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00784,DNR-0098,Other resources,78470.39,219.6,units,2025-06-22,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00823,DNR-0103,Food,8546.03,55.9,kg,2025-06-22,UPI,Completed,Synthetic food contribution
+RCPT-2025-00647,DNR-0084,Money,6962.11,6962.11,INR,2025-06-23,UPI,Completed,Synthetic money contribution
+RCPT-2025-00503,DNR-0068,Food,16456.65,104.1,kg,2025-06-23,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00258,DNR-0036,Money,11953.18,11953.18,INR,2025-06-23,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00893,DNR-0112,Money,9527.17,9527.17,INR,2025-06-23,UPI,Pending,Synthetic money contribution
+RCPT-2025-00517,DNR-0069,Money,59647.66,59647.66,INR,2025-06-24,UPI,Verified,Synthetic money contribution
+RCPT-2025-00808,DNR-0099,Medicines,50017.53,400.8,packs,2025-06-24,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00061,DNR-0011,Money,8148.79,8148.79,INR,2025-06-24,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00249,DNR-0036,Educational materials,12662.06,35.9,kits,2025-06-25,UPI,Completed,Synthetic educational materials contribution
+RCPT-2025-00009,DNR-0002,Money,1306.37,1306.37,INR,2025-06-25,UPI,Completed,Synthetic money contribution
+RCPT-2025-00100,DNR-0017,Food,8446.6,24.1,kg,2025-06-26,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00343,DNR-0048,Educational materials,7906.02,32.2,kits,2025-06-27,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00488,DNR-0066,Money,4893.77,4893.77,INR,2025-06-27,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00441,DNR-0059,Money,12610.8,12610.8,INR,2025-06-28,UPI,Pending,Synthetic money contribution
+RCPT-2025-00685,DNR-0088,Educational materials,2177.37,11.6,kits,2025-06-28,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00066,DNR-0011,Money,10694.45,10694.45,INR,2025-06-29,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2025-00084,DNR-0015,Money,4151.44,4151.44,INR,2025-06-29,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00346,DNR-0048,Money,12306.12,12306.12,INR,2025-06-30,UPI,Completed,Synthetic money contribution
+RCPT-2025-00345,DNR-0048,Money,10634.61,10634.61,INR,2025-06-30,UPI,Verified,Synthetic money contribution
+RCPT-2025-01272,DNR-0154,Money,3884.21,3884.21,INR,2025-07-01,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00433,DNR-0059,Money,14826.37,14826.37,INR,2025-07-01,UPI,Completed,Synthetic money contribution
+RCPT-2025-00577,DNR-0075,Food,47069.06,190.8,kg,2025-07-03,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00528,DNR-0069,Money,56367.5,56367.5,INR,2025-07-04,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00799,DNR-0099,Medicines,74735.66,327.0,packs,2025-07-04,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2025-00371,DNR-0051,Other resources,9396.24,48.1,units,2025-07-05,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2025-00127,DNR-0020,Money,2600.98,2600.98,INR,2025-07-09,Card,Completed,Synthetic money contribution
+RCPT-2025-00952,DNR-0122,Medicines,2238.74,15.3,packs,2025-07-09,Bank Transfer,Pending,Synthetic medicines contribution
+RCPT-2025-00261,DNR-0036,Clothes,12003.46,49.9,pieces,2025-07-09,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-01111,DNR-0135,Clothes,2628.42,11.7,pieces,2025-07-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00764,DNR-0096,Money,8711.46,8711.46,INR,2025-07-11,UPI,Completed,Synthetic money contribution
+RCPT-2025-00630,DNR-0082,Other resources,5790.1,19.3,units,2025-07-11,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2025-00081,DNR-0014,Money,4702.94,4702.94,INR,2025-07-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00943,DNR-0120,Clothes,11247.25,42.7,pieces,2025-07-11,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2025-01059,DNR-0130,Educational materials,3365.4,15.3,kits,2025-07-12,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00710,DNR-0090,Educational materials,4563.39,10.6,kits,2025-07-12,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00938,DNR-0119,Money,3342.27,3342.27,INR,2025-07-13,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00330,DNR-0047,Educational materials,17757.9,139.6,kits,2025-07-13,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00537,DNR-0070,Money,3072.01,3072.01,INR,2025-07-13,Card,Completed,Synthetic money contribution
+RCPT-2025-00044,DNR-0009,Medicines,6363.76,30.9,packs,2025-07-13,Bank Transfer,Verified,Synthetic medicines contribution
+RCPT-2025-01232,DNR-0150,Money,34945.68,34945.68,INR,2025-07-14,UPI,Completed,Synthetic money contribution
+RCPT-2025-00357,DNR-0050,Medicines,20500.76,60.1,packs,2025-07-15,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00111,DNR-0018,Money,61203.29,61203.29,INR,2025-07-15,UPI,Completed,Synthetic money contribution
+RCPT-2025-00202,DNR-0029,Food,13586.33,31.7,kg,2025-07-16,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00347,DNR-0048,Money,7674.41,7674.41,INR,2025-07-16,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00820,DNR-0103,Food,16407.57,56.9,kg,2025-07-17,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00274,DNR-0037,Money,5849.69,5849.69,INR,2025-07-18,UPI,Completed,Synthetic money contribution
+RCPT-2025-00353,DNR-0048,Money,11266.56,11266.56,INR,2025-07-19,UPI,Completed,Synthetic money contribution
+RCPT-2025-00542,DNR-0071,Food,14924.52,76.0,kg,2025-07-19,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00189,DNR-0028,Money,43861.29,43861.29,INR,2025-07-20,UPI,Completed,Synthetic money contribution
+RCPT-2025-00804,DNR-0099,Medicines,56163.73,259.1,packs,2025-07-20,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00165,DNR-0026,Clothes,5572.14,12.8,pieces,2025-07-20,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00007,DNR-0002,Medicines,1785.68,14.3,packs,2025-07-21,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00262,DNR-0037,Educational materials,9238.4,41.7,kits,2025-07-21,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00934,DNR-0119,Money,2037.85,2037.85,INR,2025-07-22,Card,Completed,Synthetic money contribution
+RCPT-2025-00920,DNR-0115,Money,10419.81,10419.81,INR,2025-07-22,UPI,Completed,Synthetic money contribution
+RCPT-2025-00534,DNR-0070,Food,5114.45,13.4,kg,2025-07-22,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00590,DNR-0076,Food,12848.18,88.6,kg,2025-07-25,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00288,DNR-0039,Educational materials,11020.08,26.6,kits,2025-07-25,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00013,DNR-0003,Educational materials,4666.85,16.9,kits,2025-07-26,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00320,DNR-0044,Money,7384.32,7384.32,INR,2025-07-26,UPI,Verified,Synthetic money contribution
+RCPT-2025-00640,DNR-0084,Money,11993.53,11993.53,INR,2025-07-27,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00265,DNR-0037,Educational materials,12213.85,33.7,kits,2025-07-27,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00695,DNR-0089,Food,8701.2,56.4,kg,2025-07-28,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00309,DNR-0042,Medicines,5374.1,12.7,packs,2025-07-29,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-01162,DNR-0142,Money,6468.22,6468.22,INR,2025-07-29,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00811,DNR-0100,Educational materials,1964.03,8.2,kits,2025-07-29,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00321,DNR-0044,Food,8623.26,24.2,kg,2025-07-29,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00310,DNR-0042,Educational materials,5776.74,14.7,kits,2025-07-30,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00557,DNR-0072,Money,2446.89,2446.89,INR,2025-07-30,UPI,Completed,Synthetic money contribution
+RCPT-2025-00316,DNR-0044,Money,11816.99,11816.99,INR,2025-07-31,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00053,DNR-0010,Food,6441.76,33.2,kg,2025-07-31,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-01063,DNR-0130,Food,5972.24,28.4,kg,2025-08-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00144,DNR-0023,Money,3214.18,3214.18,INR,2025-08-02,UPI,Pending,Synthetic money contribution
+RCPT-2025-01109,DNR-0135,Money,3137.76,3137.76,INR,2025-08-02,UPI,Completed,Synthetic money contribution
+RCPT-2025-00538,DNR-0071,Food,17970.29,46.3,kg,2025-08-02,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-01085,DNR-0133,Money,3159.89,3159.89,INR,2025-08-02,UPI,Verified,Synthetic money contribution
+RCPT-2025-00765,DNR-0096,Money,8066.73,8066.73,INR,2025-08-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00840,DNR-0107,Educational materials,3635.35,22.0,kits,2025-08-05,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00810,DNR-0100,Money,2506.04,2506.04,INR,2025-08-05,UPI,Completed,Synthetic money contribution
+RCPT-2025-00918,DNR-0115,Money,12266.53,12266.53,INR,2025-08-06,Card,Completed,Synthetic money contribution
+RCPT-2025-00998,DNR-0126,Medicines,4924.59,13.7,packs,2025-08-06,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00058,DNR-0011,Money,12264.0,12264.0,INR,2025-08-07,Card,Completed,Synthetic money contribution
+RCPT-2025-00146,DNR-0023,Medicines,3563.51,21.1,packs,2025-08-07,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00812,DNR-0100,Money,2205.14,2205.14,INR,2025-08-07,Card,Completed,Synthetic money contribution
+RCPT-2025-00549,DNR-0071,Food,10970.53,24.6,kg,2025-08-08,UPI,Pending,Synthetic food contribution
+RCPT-2025-00512,DNR-0068,Money,15321.81,15321.81,INR,2025-08-08,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00730,DNR-0093,Educational materials,7589.75,25.0,kits,2025-08-08,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00809,DNR-0100,Money,2196.98,2196.98,INR,2025-08-08,UPI,Completed,Synthetic money contribution
+RCPT-2025-00166,DNR-0027,Educational materials,3315.25,9.0,kits,2025-08-09,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00935,DNR-0119,Money,2902.48,2902.48,INR,2025-08-10,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00046,DNR-0009,Educational materials,4397.55,40.3,kits,2025-08-11,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00425,DNR-0058,Money,7542.36,7542.36,INR,2025-08-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01169,DNR-0143,Money,1219.76,1219.76,INR,2025-08-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00684,DNR-0088,Money,3551.62,3551.62,INR,2025-08-12,UPI,Completed,Synthetic money contribution
+RCPT-2025-00525,DNR-0069,Money,94223.16,94223.16,INR,2025-08-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01153,DNR-0140,Money,53353.58,53353.58,INR,2025-08-13,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00031,DNR-0006,Medicines,2983.14,14.5,packs,2025-08-13,UPI,Completed,Synthetic medicines contribution
+RCPT-2025-01104,DNR-0134,Money,14171.63,14171.63,INR,2025-08-14,UPI,Completed,Synthetic money contribution
+RCPT-2025-00921,DNR-0115,Money,11090.66,11090.66,INR,2025-08-15,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01227,DNR-0150,Medicines,26196.14,64.6,packs,2025-08-17,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-01171,DNR-0143,Money,2019.56,2019.56,INR,2025-08-17,UPI,Completed,Synthetic money contribution
+RCPT-2025-00945,DNR-0121,Money,10809.09,10809.09,INR,2025-08-18,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01154,DNR-0140,Medicines,79162.11,544.2,packs,2025-08-19,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00518,DNR-0069,Clothes,72932.99,720.8,pieces,2025-08-20,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2025-01228,DNR-0150,Money,29855.75,29855.75,INR,2025-08-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00115,DNR-0018,Money,31267.4,31267.4,INR,2025-08-20,Card,Completed,Synthetic money contribution
+RCPT-2025-00475,DNR-0063,Money,6815.14,6815.14,INR,2025-08-20,Card,Verified,Synthetic money contribution
+RCPT-2025-00240,DNR-0035,Money,1862.21,1862.21,INR,2025-08-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01020,DNR-0128,Money,11574.07,11574.07,INR,2025-08-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01132,DNR-0137,Money,1596.7,1596.7,INR,2025-08-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00904,DNR-0113,Medicines,6640.81,27.3,packs,2025-08-22,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00339,DNR-0047,Educational materials,19205.76,49.6,kits,2025-08-22,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00187,DNR-0028,Money,55319.27,55319.27,INR,2025-08-23,Cheque,Verified,Synthetic money contribution
+RCPT-2025-01131,DNR-0137,Money,3443.08,3443.08,INR,2025-08-24,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00426,DNR-0058,Money,5268.3,5268.3,INR,2025-08-25,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00032,DNR-0006,Money,2639.36,2639.36,INR,2025-08-25,Card,Completed,Synthetic money contribution
+RCPT-2025-00041,DNR-0009,Educational materials,6602.69,20.3,kits,2025-08-25,UPI,Pending,Synthetic educational materials contribution
+RCPT-2025-00373,DNR-0051,Other resources,9853.77,27.6,units,2025-08-25,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-01106,DNR-0134,Clothes,15835.6,55.3,pieces,2025-08-26,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2025-01072,DNR-0131,Food,8839.89,55.0,kg,2025-08-28,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00228,DNR-0034,Food,11788.68,31.6,kg,2025-08-29,UPI,Verified,Synthetic food contribution
+RCPT-2025-00884,DNR-0111,Medicines,1129.37,5.8,packs,2025-09-01,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00286,DNR-0038,Clothes,2336.2,13.4,pieces,2025-09-02,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2025-00329,DNR-0047,Money,15913.0,15913.0,INR,2025-09-03,UPI,Completed,Synthetic money contribution
+RCPT-2025-00248,DNR-0036,Clothes,10098.55,50.3,pieces,2025-09-03,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00611,DNR-0078,Medicines,3237.9,11.7,packs,2025-09-04,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-01230,DNR-0150,Money,48815.22,48815.22,INR,2025-09-04,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00848,DNR-0108,Money,14925.62,14925.62,INR,2025-09-05,Card,Completed,Synthetic money contribution
+RCPT-2025-00003,DNR-0002,Money,2651.82,2651.82,INR,2025-09-05,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00267,DNR-0037,Educational materials,11903.15,33.0,kits,2025-09-05,Bank Transfer,Verified,Synthetic educational materials contribution
+RCPT-2025-00175,DNR-0028,Money,29561.51,29561.51,INR,2025-09-05,Card,Completed,Synthetic money contribution
+RCPT-2025-01019,DNR-0128,Money,20796.68,20796.68,INR,2025-09-06,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00496,DNR-0067,Clothes,4312.75,17.8,pieces,2025-09-06,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00294,DNR-0039,Educational materials,14043.27,39.1,kits,2025-09-07,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-01138,DNR-0138,Food,4849.77,21.2,kg,2025-09-07,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00126,DNR-0020,Money,2528.89,2528.89,INR,2025-09-11,Cheque,Completed,Synthetic money contribution
+RCPT-2025-01097,DNR-0134,Money,13777.72,13777.72,INR,2025-09-11,UPI,Completed,Synthetic money contribution
+RCPT-2025-00852,DNR-0108,Money,17283.87,17283.87,INR,2025-09-12,Card,Completed,Synthetic money contribution
+RCPT-2025-00546,DNR-0071,Food,12074.96,84.9,kg,2025-09-12,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00110,DNR-0018,Money,65513.01,65513.01,INR,2025-09-13,Card,Completed,Synthetic money contribution
+RCPT-2025-00088,DNR-0016,Money,15422.36,15422.36,INR,2025-09-13,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2025-01083,DNR-0132,Clothes,6422.57,53.2,pieces,2025-09-13,In-Kind Dropoff,Pending,Synthetic clothes contribution
+RCPT-2025-00885,DNR-0111,Money,1364.16,1364.16,INR,2025-09-13,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00619,DNR-0079,Money,4838.33,4838.33,INR,2025-09-14,Card,Completed,Synthetic money contribution
+RCPT-2025-01080,DNR-0132,Money,10433.78,10433.78,INR,2025-09-14,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00576,DNR-0075,Food,53159.08,520.9,kg,2025-09-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00450,DNR-0060,Educational materials,68801.65,658.0,kits,2025-09-15,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00923,DNR-0115,Money,13015.5,13015.5,INR,2025-09-15,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01130,DNR-0137,Money,1810.47,1810.47,INR,2025-09-15,UPI,Completed,Synthetic money contribution
+RCPT-2025-00220,DNR-0033,Money,5930.16,5930.16,INR,2025-09-16,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00193,DNR-0029,Money,10376.35,10376.35,INR,2025-09-17,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00660,DNR-0085,Other resources,54686.34,341.3,units,2025-09-17,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00595,DNR-0076,Food,10474.78,37.3,kg,2025-09-17,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-01021,DNR-0128,Money,17763.99,17763.99,INR,2025-09-17,Card,Completed,Synthetic money contribution
+RCPT-2025-00662,DNR-0085,Money,99361.83,99361.83,INR,2025-09-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01276,DNR-0155,Clothes,28669.33,156.2,pieces,2025-09-18,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2025-00389,DNR-0052,Money,69356.01,69356.01,INR,2025-09-19,UPI,Completed,Synthetic money contribution
+RCPT-2025-01084,DNR-0132,Money,9252.11,9252.11,INR,2025-09-20,UPI,Completed,Synthetic money contribution
+RCPT-2025-01082,DNR-0132,Money,7354.95,7354.95,INR,2025-09-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00260,DNR-0036,Money,17211.86,17211.86,INR,2025-09-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00491,DNR-0066,Money,8603.21,8603.21,INR,2025-09-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01231,DNR-0150,Money,41300.87,41300.87,INR,2025-09-21,UPI,Completed,Synthetic money contribution
+RCPT-2025-01081,DNR-0132,Money,5739.19,5739.19,INR,2025-09-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00282,DNR-0038,Clothes,2550.03,5.9,pieces,2025-09-21,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00030,DNR-0006,Money,3390.96,3390.96,INR,2025-09-22,UPI,Pending,Synthetic money contribution
+RCPT-2025-00384,DNR-0051,Money,9296.3,9296.3,INR,2025-09-22,UPI,Completed,Synthetic money contribution
+RCPT-2025-00122,DNR-0019,Money,4214.56,4214.56,INR,2025-09-22,UPI,Verified,Synthetic money contribution
+RCPT-2025-01089,DNR-0133,Money,2322.64,2322.64,INR,2025-09-22,UPI,Completed,Synthetic money contribution
+RCPT-2025-00522,DNR-0069,Money,72034.16,72034.16,INR,2025-09-24,UPI,Pending,Synthetic money contribution
+RCPT-2025-01181,DNR-0145,Money,4437.17,4437.17,INR,2025-09-25,UPI,Completed,Synthetic money contribution
+RCPT-2025-00642,DNR-0084,Medicines,12116.41,34.5,packs,2025-09-27,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00569,DNR-0074,Money,10693.92,10693.92,INR,2025-09-29,UPI,Completed,Synthetic money contribution
+RCPT-2025-00295,DNR-0039,Educational materials,16066.53,49.3,kits,2025-09-30,UPI,Completed,Synthetic educational materials contribution
+RCPT-2025-01118,DNR-0136,Clothes,57600.6,167.8,pieces,2025-09-30,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2025-00903,DNR-0113,Medicines,9642.19,21.5,packs,2025-10-01,Bank Transfer,Verified,Synthetic medicines contribution
+RCPT-2025-01156,DNR-0141,Money,3999.27,3999.27,INR,2025-10-01,UPI,Completed,Synthetic money contribution
+RCPT-2025-00124,DNR-0019,Money,5191.64,5191.64,INR,2025-10-02,UPI,Verified,Synthetic money contribution
+RCPT-2025-00322,DNR-0044,Food,13767.67,151.3,kg,2025-10-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00300,DNR-0040,Medicines,12441.88,29.0,packs,2025-10-02,UPI,Completed,Synthetic medicines contribution
+RCPT-2025-00293,DNR-0039,Money,17001.93,17001.93,INR,2025-10-02,UPI,Completed,Synthetic money contribution
+RCPT-2025-00332,DNR-0047,Educational materials,16832.98,37.8,kits,2025-10-03,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00221,DNR-0033,Educational materials,10766.14,29.4,kits,2025-10-03,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00055,DNR-0011,Money,14634.84,14634.84,INR,2025-10-03,Card,Completed,Synthetic money contribution
+RCPT-2025-00679,DNR-0086,Money,55003.35,55003.35,INR,2025-10-04,Card,Completed,Synthetic money contribution
+RCPT-2025-00415,DNR-0057,Money,3680.89,3680.89,INR,2025-10-04,UPI,Completed,Synthetic money contribution
+RCPT-2025-00167,DNR-0027,Educational materials,3780.17,25.2,kits,2025-10-05,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00397,DNR-0052,Money,106680.99,106680.99,INR,2025-10-06,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2025-00340,DNR-0047,Educational materials,20533.05,91.7,kits,2025-10-06,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00881,DNR-0111,Money,2423.78,2423.78,INR,2025-10-07,Card,Completed,Synthetic money contribution
+RCPT-2025-00042,DNR-0009,Educational materials,10449.79,29.7,kits,2025-10-07,UPI,Completed,Synthetic educational materials contribution
+RCPT-2025-01314,DNR-0158,Money,7158.73,7158.73,INR,2025-10-08,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00120,DNR-0019,Money,7239.1,7239.1,INR,2025-10-08,Card,Completed,Synthetic money contribution
+RCPT-2025-00387,DNR-0052,Clothes,133980.19,640.0,pieces,2025-10-09,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-01217,DNR-0148,Clothes,2642.01,7.2,pieces,2025-10-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00675,DNR-0086,Money,76762.85,76762.85,INR,2025-10-10,Card,Completed,Synthetic money contribution
+RCPT-2025-01022,DNR-0128,Money,21183.89,21183.89,INR,2025-10-10,Card,Completed,Synthetic money contribution
+RCPT-2025-00123,DNR-0019,Money,6675.51,6675.51,INR,2025-10-10,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00446,DNR-0060,Money,163610.6,163610.6,INR,2025-10-11,Card,Completed,Synthetic money contribution
+RCPT-2025-01207,DNR-0147,Money,17222.11,17222.11,INR,2025-10-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00087,DNR-0015,Medicines,6432.28,16.5,packs,2025-10-12,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00244,DNR-0035,Money,2312.22,2312.22,INR,2025-10-15,Card,Completed,Synthetic money contribution
+RCPT-2025-00398,DNR-0052,Money,144388.75,144388.75,INR,2025-10-16,UPI,Completed,Synthetic money contribution
+RCPT-2025-00782,DNR-0098,Food,170090.17,1404.1,kg,2025-10-17,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-01027,DNR-0128,Money,15497.2,15497.2,INR,2025-10-17,Card,Completed,Synthetic money contribution
+RCPT-2025-00626,DNR-0081,Money,7911.12,7911.12,INR,2025-10-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00194,DNR-0029,Food,16372.84,77.1,kg,2025-10-18,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00901,DNR-0113,Educational materials,8365.79,20.3,kits,2025-10-18,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00451,DNR-0060,Medicines,112616.1,291.9,packs,2025-10-18,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-01316,DNR-0158,Money,5035.99,5035.99,INR,2025-10-18,UPI,Completed,Synthetic money contribution
+RCPT-2025-00919,DNR-0115,Money,15032.73,15032.73,INR,2025-10-19,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00618,DNR-0079,Food,4429.33,12.2,kg,2025-10-21,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00075,DNR-0013,Medicines,11474.48,124.8,packs,2025-10-21,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00490,DNR-0066,Money,6055.81,6055.81,INR,2025-10-21,Card,Verified,Synthetic money contribution
+RCPT-2025-00337,DNR-0047,Money,26405.48,26405.48,INR,2025-10-22,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2025-00239,DNR-0035,Money,2800.2,2800.2,INR,2025-10-22,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00350,DNR-0048,Money,14014.99,14014.99,INR,2025-10-24,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2025-00375,DNR-0051,Money,14747.52,14747.52,INR,2025-10-25,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2025-00879,DNR-0110,Clothes,5467.51,18.1,pieces,2025-10-25,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2025-00558,DNR-0072,Money,4321.15,4321.15,INR,2025-10-25,Card,Completed,Synthetic money contribution
+RCPT-2025-01257,DNR-0153,Food,9144.52,48.1,kg,2025-10-25,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00400,DNR-0052,Clothes,134489.72,402.6,pieces,2025-10-26,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2025-00819,DNR-0103,Food,13058.63,144.5,kg,2025-10-27,UPI,Completed,Synthetic food contribution
+RCPT-2025-00161,DNR-0026,Clothes,6678.66,55.1,pieces,2025-10-27,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00596,DNR-0076,Food,11655.57,26.8,kg,2025-10-28,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00247,DNR-0036,Educational materials,19925.42,54.6,kits,2025-10-29,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-01073,DNR-0131,Money,11579.23,11579.23,INR,2025-10-29,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00273,DNR-0037,Other resources,9335.76,28.4,units,2025-10-30,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-01143,DNR-0140,Food,88238.56,861.7,kg,2025-10-30,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01280,DNR-0155,Food,35208.27,108.7,kg,2025-10-31,UPI,Verified,Synthetic food contribution
+RCPT-2025-00940,DNR-0120,Medicines,9737.23,30.4,packs,2025-11-02,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00646,DNR-0084,Money,15359.89,15359.89,INR,2025-11-03,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00121,DNR-0019,Educational materials,4735.12,11.7,kits,2025-11-04,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00670,DNR-0086,Money,68860.94,68860.94,INR,2025-11-04,UPI,Verified,Synthetic money contribution
+RCPT-2025-00091,DNR-0016,Food,24117.41,58.3,kg,2025-11-06,UPI,Completed,Synthetic food contribution
+RCPT-2025-00182,DNR-0028,Money,97078.38,97078.38,INR,2025-11-06,UPI,Completed,Synthetic money contribution
+RCPT-2025-00789,DNR-0098,Other resources,104567.35,740.6,units,2025-11-06,UPI,Verified,Synthetic other resources contribution
+RCPT-2025-00083,DNR-0015,Money,3502.98,3502.98,INR,2025-11-06,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-01221,DNR-0149,Educational materials,3478.89,20.4,kits,2025-11-07,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00234,DNR-0034,Food,12172.86,100.1,kg,2025-11-07,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00118,DNR-0018,Money,46204.54,46204.54,INR,2025-11-08,Cheque,Completed,Synthetic money contribution
+RCPT-2025-01258,DNR-0153,Food,9742.55,24.8,kg,2025-11-09,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00370,DNR-0051,Other resources,8958.86,74.4,units,2025-11-09,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2025-00453,DNR-0060,Educational materials,127841.84,506.5,kits,2025-11-09,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-00351,DNR-0048,Money,21660.8,21660.8,INR,2025-11-10,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2025-00049,DNR-0010,Food,10988.46,42.7,kg,2025-11-10,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00678,DNR-0086,Money,48280.5,48280.5,INR,2025-11-10,Card,Completed,Synthetic money contribution
+RCPT-2025-00524,DNR-0069,Money,110006.01,110006.01,INR,2025-11-11,UPI,Completed,Synthetic money contribution
+RCPT-2025-01148,DNR-0140,Money,80958.85,80958.85,INR,2025-11-11,UPI,Completed,Synthetic money contribution
+RCPT-2025-00798,DNR-0099,Medicines,63531.0,180.6,packs,2025-11-12,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00740,DNR-0094,Food,5727.84,24.0,kg,2025-11-15,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00719,DNR-0091,Money,24009.45,24009.45,INR,2025-11-15,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00699,DNR-0089,Money,13829.77,13829.77,INR,2025-11-15,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00296,DNR-0039,Educational materials,16158.17,41.7,kits,2025-11-15,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00232,DNR-0034,Food,8200.92,19.9,kg,2025-11-16,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00151,DNR-0024,Food,13037.72,51.8,kg,2025-11-17,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00156,DNR-0026,Clothes,6609.96,17.5,pieces,2025-11-18,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00922,DNR-0115,Money,20591.4,20591.4,INR,2025-11-18,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00331,DNR-0047,Clothes,20816.54,48.8,pieces,2025-11-20,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2025-00972,DNR-0124,Money,11340.08,11340.08,INR,2025-11-20,UPI,Completed,Synthetic money contribution
+RCPT-2025-00073,DNR-0012,Food,3504.52,32.2,kg,2025-11-20,UPI,Completed,Synthetic food contribution
+RCPT-2025-00705,DNR-0089,Food,18698.34,88.0,kg,2025-11-21,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2025-00649,DNR-0084,Other resources,12353.22,65.5,units,2025-11-21,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2025-01278,DNR-0155,Food,26512.08,113.8,kg,2025-11-21,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00072,DNR-0012,Food,3642.43,12.5,kg,2025-11-22,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00718,DNR-0091,Money,20990.5,20990.5,INR,2025-11-22,UPI,Completed,Synthetic money contribution
+RCPT-2025-01284,DNR-0155,Food,45073.63,151.9,kg,2025-11-23,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-01293,DNR-0156,Food,6316.88,31.9,kg,2025-11-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00074,DNR-0012,Food,3115.68,30.0,kg,2025-11-24,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00385,DNR-0052,Other resources,158312.89,1478.3,units,2025-11-25,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00603,DNR-0077,Food,7019.22,27.0,kg,2025-11-25,Bank Transfer,Pending,Synthetic food contribution
+RCPT-2025-00900,DNR-0113,Medicines,6730.84,50.5,packs,2025-11-26,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00720,DNR-0091,Money,20267.96,20267.96,INR,2025-11-26,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00681,DNR-0086,Money,65402.62,65402.62,INR,2025-11-26,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00149,DNR-0024,Money,10019.69,10019.69,INR,2025-11-28,Card,Completed,Synthetic money contribution
+RCPT-2025-01243,DNR-0150,Other resources,51874.87,478.8,units,2025-11-28,UPI,Completed,Synthetic other resources contribution
+RCPT-2025-00497,DNR-0067,Clothes,6178.36,34.7,pieces,2025-11-30,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-01261,DNR-0153,Money,12251.06,12251.06,INR,2025-12-01,UPI,Completed,Synthetic money contribution
+RCPT-2025-00723,DNR-0091,Money,20542.76,20542.76,INR,2025-12-01,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-01312,DNR-0158,Money,5025.15,5025.15,INR,2025-12-01,Card,Completed,Synthetic money contribution
+RCPT-2025-01209,DNR-0147,Money,28161.17,28161.17,INR,2025-12-03,UPI,Completed,Synthetic money contribution
+RCPT-2025-01299,DNR-0157,Food,13989.08,62.4,kg,2025-12-04,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2025-00171,DNR-0027,Educational materials,5474.89,19.5,kits,2025-12-04,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2025-01167,DNR-0142,Money,14907.61,14907.61,INR,2025-12-04,UPI,Completed,Synthetic money contribution
+RCPT-2025-01291,DNR-0156,Money,8371.01,8371.01,INR,2025-12-04,Card,Completed,Synthetic money contribution
+RCPT-2025-00659,DNR-0085,Other resources,118959.76,278.0,units,2025-12-05,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2025-01173,DNR-0144,Money,4459.84,4459.84,INR,2025-12-05,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00514,DNR-0068,Money,18449.63,18449.63,INR,2025-12-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00845,DNR-0108,Money,19442.48,19442.48,INR,2025-12-06,Card,Completed,Synthetic money contribution
+RCPT-2025-00565,DNR-0074,Clothes,11003.98,43.6,pieces,2025-12-06,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-01220,DNR-0148,Clothes,1568.89,8.8,pieces,2025-12-06,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2025-01155,DNR-0141,Money,8308.41,8308.41,INR,2025-12-09,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00214,DNR-0033,Clothes,6218.68,29.2,pieces,2025-12-09,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00814,DNR-0101,Money,4017.8,4017.8,INR,2025-12-11,UPI,Verified,Synthetic money contribution
+RCPT-2025-00292,DNR-0039,Educational materials,19986.95,74.1,kits,2025-12-11,In-Kind Dropoff,Pending,Synthetic educational materials contribution
+RCPT-2025-00783,DNR-0098,Other resources,136967.13,446.4,units,2025-12-11,UPI,Completed,Synthetic other resources contribution
+RCPT-2025-00999,DNR-0126,Money,9981.07,9981.07,INR,2025-12-12,Card,Completed,Synthetic money contribution
+RCPT-2025-00815,DNR-0101,Other resources,3683.4,14.2,units,2025-12-12,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00813,DNR-0101,Other resources,3725.72,13.7,units,2025-12-13,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00447,DNR-0060,Educational materials,123975.52,442.3,kits,2025-12-13,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2025-00487,DNR-0066,Money,10008.49,10008.49,INR,2025-12-13,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00527,DNR-0069,Money,109855.72,109855.72,INR,2025-12-14,UPI,Completed,Synthetic money contribution
+RCPT-2025-01235,DNR-0150,Money,57407.25,57407.25,INR,2025-12-14,Card,Pending,Synthetic money contribution
+RCPT-2025-00796,DNR-0099,Medicines,78471.35,549.7,packs,2025-12-15,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-00786,DNR-0098,Other resources,163920.7,547.0,units,2025-12-15,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00128,DNR-0020,Money,2759.19,2759.19,INR,2025-12-15,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00986,DNR-0125,Food,53137.27,370.5,kg,2025-12-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00856,DNR-0109,Clothes,125060.78,346.4,pieces,2025-12-16,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-01234,DNR-0150,Money,60861.29,60861.29,INR,2025-12-16,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00712,DNR-0090,Food,6567.99,39.1,kg,2025-12-16,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00817,DNR-0101,Other resources,3711.38,11.2,units,2025-12-17,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2025-00457,DNR-0060,Medicines,86564.86,253.1,packs,2025-12-17,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00816,DNR-0101,Money,3434.46,3434.46,INR,2025-12-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00673,DNR-0086,Other resources,85736.2,402.1,units,2025-12-17,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00065,DNR-0011,Money,16632.27,16632.27,INR,2025-12-18,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2025-00743,DNR-0094,Food,6693.35,21.5,kg,2025-12-18,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2025-00119,DNR-0018,Medicines,99531.73,834.9,packs,2025-12-19,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2025-01223,DNR-0149,Educational materials,4367.06,21.3,kits,2025-12-19,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00269,DNR-0037,Food,15977.25,60.2,kg,2025-12-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-00399,DNR-0052,Money,166821.26,166821.26,INR,2025-12-20,UPI,Pending,Synthetic money contribution
+RCPT-2025-00702,DNR-0089,Clothes,10778.52,55.1,pieces,2025-12-21,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2025-00352,DNR-0048,Money,10922.94,10922.94,INR,2025-12-21,UPI,Completed,Synthetic money contribution
+RCPT-2025-00022,DNR-0005,Medicines,80068.66,261.8,packs,2025-12-21,In-Kind Dropoff,Pending,Synthetic medicines contribution
+RCPT-2025-01264,DNR-0153,Money,10261.32,10261.32,INR,2025-12-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01064,DNR-0130,Money,6247.22,6247.22,INR,2025-12-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00992,DNR-0125,Food,48667.56,123.4,kg,2025-12-22,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01296,DNR-0157,Money,14408.02,14408.02,INR,2025-12-22,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01150,DNR-0140,Money,69340.85,69340.85,INR,2025-12-22,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01034,DNR-0128,Money,24337.47,24337.47,INR,2025-12-23,UPI,Completed,Synthetic money contribution
+RCPT-2025-00734,DNR-0094,Food,7382.01,25.4,kg,2025-12-23,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00516,DNR-0069,Money,145657.44,145657.44,INR,2025-12-23,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01204,DNR-0147,Money,26142.76,26142.76,INR,2025-12-24,UPI,Completed,Synthetic money contribution
+RCPT-2025-00218,DNR-0033,Money,4795.69,4795.69,INR,2025-12-24,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00429,DNR-0059,Money,26135.17,26135.17,INR,2025-12-25,UPI,Completed,Synthetic money contribution
+RCPT-2025-01302,DNR-0157,Medicines,16007.71,98.7,packs,2025-12-25,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2025-00223,DNR-0033,Money,8561.54,8561.54,INR,2025-12-25,Card,Completed,Synthetic money contribution
+RCPT-2025-01157,DNR-0141,Money,5565.17,5565.17,INR,2025-12-25,UPI,Completed,Synthetic money contribution
+RCPT-2025-00776,DNR-0098,Other resources,175904.63,472.1,units,2025-12-26,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2025-00303,DNR-0041,Medicines,5303.82,13.3,packs,2025-12-26,Bank Transfer,Verified,Synthetic medicines contribution
+RCPT-2025-00704,DNR-0089,Food,11569.48,34.5,kg,2025-12-26,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01295,DNR-0157,Food,13961.68,36.5,kg,2025-12-27,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2025-00255,DNR-0036,Educational materials,20157.35,52.0,kits,2025-12-28,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2025-00831,DNR-0103,Money,15703.7,15703.7,INR,2025-12-29,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-01051,DNR-0129,Money,64216.43,64216.43,INR,2025-12-29,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2025-00456,DNR-0060,Educational materials,70536.79,169.0,kits,2025-12-29,UPI,Completed,Synthetic educational materials contribution
+RCPT-2025-00724,DNR-0091,Money,20583.49,20583.49,INR,2025-12-30,Card,Completed,Synthetic money contribution
+RCPT-2025-00405,DNR-0052,Money,125360.77,125360.77,INR,2025-12-30,Cheque,Completed,Synthetic money contribution
+RCPT-2025-00877,DNR-0109,Clothes,159888.61,1041.6,pieces,2025-12-31,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2025-01224,DNR-0149,Food,3746.26,12.6,kg,2025-12-31,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2025-01313,DNR-0158,Money,7120.78,7120.78,INR,2025-12-31,UPI,Verified,Synthetic money contribution
+RCPT-2026-00268,DNR-0037,Educational materials,10816.93,54.9,kits,2026-01-01,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2026-00855,DNR-0108,Money,13687.51,13687.51,INR,2026-01-01,Cheque,Pending,Synthetic money contribution
+RCPT-2026-00620,DNR-0079,Medicines,5167.35,53.3,packs,2026-01-01,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00238,DNR-0034,Money,6982.52,6982.52,INR,2026-01-01,UPI,Completed,Synthetic money contribution
+RCPT-2026-01289,DNR-0156,Food,5462.58,20.0,kg,2026-01-01,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00529,DNR-0069,Money,81630.11,81630.11,INR,2026-01-02,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00235,DNR-0034,Food,6327.62,25.0,kg,2026-01-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00252,DNR-0036,Educational materials,16094.29,83.2,kits,2026-01-02,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00197,DNR-0029,Food,13478.38,39.9,kg,2026-01-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00085,DNR-0015,Clothes,3566.23,14.5,pieces,2026-01-02,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00770,DNR-0097,Money,7090.03,7090.03,INR,2026-01-02,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00851,DNR-0108,Medicines,16379.77,50.5,packs,2026-01-02,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00116,DNR-0018,Money,59160.18,59160.18,INR,2026-01-03,UPI,Completed,Synthetic money contribution
+RCPT-2026-01010,DNR-0127,Food,8403.03,20.0,kg,2026-01-03,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00210,DNR-0033,Money,5165.56,5165.56,INR,2026-01-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00736,DNR-0094,Food,4116.33,29.0,kg,2026-01-04,UPI,Completed,Synthetic food contribution
+RCPT-2026-00393,DNR-0052,Educational materials,89472.55,242.0,kits,2026-01-06,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01119,DNR-0136,Money,63999.15,63999.15,INR,2026-01-06,UPI,Completed,Synthetic money contribution
+RCPT-2026-01241,DNR-0150,Money,50825.44,50825.44,INR,2026-01-06,Card,Completed,Synthetic money contribution
+RCPT-2026-00554,DNR-0072,Money,3109.08,3109.08,INR,2026-01-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01300,DNR-0157,Money,10795.43,10795.43,INR,2026-01-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00894,DNR-0112,Money,13078.01,13078.01,INR,2026-01-07,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01185,DNR-0146,Money,18563.62,18563.62,INR,2026-01-08,Card,Completed,Synthetic money contribution
+RCPT-2026-01211,DNR-0147,Food,15652.21,48.6,kg,2026-01-08,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00785,DNR-0098,Clothes,82665.36,212.7,pieces,2026-01-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00152,DNR-0024,Medicines,3325.41,11.1,packs,2026-01-10,In-Kind Dropoff,Pending,Synthetic medicines contribution
+RCPT-2026-00452,DNR-0060,Educational materials,74889.84,167.6,kits,2026-01-10,Bank Transfer,Verified,Synthetic educational materials contribution
+RCPT-2026-00631,DNR-0082,Other resources,5817.54,13.3,units,2026-01-10,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00571,DNR-0074,Clothes,11755.5,32.0,pieces,2026-01-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00483,DNR-0065,Clothes,9303.27,22.8,pieces,2026-01-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00593,DNR-0076,Medicines,15677.62,60.0,packs,2026-01-10,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00761,DNR-0096,Money,7587.33,7587.33,INR,2026-01-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00615,DNR-0078,Food,4087.0,14.9,kg,2026-01-11,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01323,DNR-0011,Medicines,568196.47,2841.0,units,2026-01-11,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00276,DNR-0037,Clothes,8864.25,28.1,pieces,2026-01-12,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00476,DNR-0063,Money,7193.76,7193.76,INR,2026-01-12,Card,Completed,Synthetic money contribution
+RCPT-2026-00971,DNR-0124,Money,6430.62,6430.62,INR,2026-01-13,UPI,Completed,Synthetic money contribution
+RCPT-2026-00016,DNR-0005,Medicines,80659.08,344.5,packs,2026-01-13,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00864,DNR-0109,Clothes,113158.55,311.1,pieces,2026-01-13,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00006,DNR-0002,Educational materials,2709.34,6.1,kits,2026-01-15,UPI,Completed,Synthetic educational materials contribution
+RCPT-2026-01050,DNR-0129,Money,42527.48,42527.48,INR,2026-01-15,UPI,Completed,Synthetic money contribution
+RCPT-2026-00217,DNR-0033,Money,5776.47,5776.47,INR,2026-01-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00948,DNR-0121,Money,5079.6,5079.6,INR,2026-01-17,UPI,Completed,Synthetic money contribution
+RCPT-2026-00979,DNR-0125,Food,45657.38,102.1,kg,2026-01-17,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01092,DNR-0133,Money,2747.08,2747.08,INR,2026-01-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01190,DNR-0146,Money,8048.0,8048.0,INR,2026-01-17,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00280,DNR-0038,Clothes,5911.77,13.8,pieces,2026-01-18,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00082,DNR-0015,Money,5246.16,5246.16,INR,2026-01-18,UPI,Completed,Synthetic money contribution
+RCPT-2026-00338,DNR-0047,Medicines,19636.57,116.1,packs,2026-01-18,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00947,DNR-0121,Money,7159.83,7159.83,INR,2026-01-18,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01057,DNR-0129,Other resources,55260.85,298.5,units,2026-01-19,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00748,DNR-0095,Clothes,8454.26,32.3,pieces,2026-01-19,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00612,DNR-0078,Food,3065.38,28.2,kg,2026-01-21,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00584,DNR-0075,Money,61545.87,61545.87,INR,2026-01-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00150,DNR-0024,Money,6957.98,6957.98,INR,2026-01-21,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00139,DNR-0022,Medicines,10865.91,28.2,packs,2026-01-21,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00936,DNR-0119,Money,3029.21,3029.21,INR,2026-01-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00212,DNR-0033,Money,7726.07,7726.07,INR,2026-01-22,UPI,Completed,Synthetic money contribution
+RCPT-2026-01165,DNR-0142,Money,8343.83,8343.83,INR,2026-01-22,UPI,Completed,Synthetic money contribution
+RCPT-2026-00486,DNR-0066,Money,8213.26,8213.26,INR,2026-01-23,Card,Completed,Synthetic money contribution
+RCPT-2026-00460,DNR-0061,Clothes,7429.26,21.3,pieces,2026-01-23,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00750,DNR-0095,Clothes,14559.01,69.6,pieces,2026-01-23,Bank Transfer,Verified,Synthetic clothes contribution
+RCPT-2026-00696,DNR-0089,Food,8628.97,25.7,kg,2026-01-23,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-01066,DNR-0131,Food,8679.8,28.5,kg,2026-01-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00858,DNR-0109,Educational materials,56477.74,236.5,kits,2026-01-24,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01126,DNR-0136,Money,47820.62,47820.62,INR,2026-01-25,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00897,DNR-0112,Other resources,12381.62,41.8,units,2026-01-25,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00408,DNR-0054,Money,2468.21,2468.21,INR,2026-01-26,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01159,DNR-0141,Money,3898.18,3898.18,INR,2026-01-26,UPI,Completed,Synthetic money contribution
+RCPT-2026-00137,DNR-0022,Medicines,19874.92,99.3,packs,2026-01-26,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00492,DNR-0067,Clothes,3370.36,17.1,pieces,2026-01-27,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00307,DNR-0041,Medicines,3935.01,10.8,packs,2026-01-28,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-01055,DNR-0129,Money,61133.63,61133.63,INR,2026-01-28,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01003,DNR-0127,Food,9214.94,26.5,kg,2026-01-28,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00572,DNR-0074,Clothes,6799.67,16.9,pieces,2026-01-29,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00668,DNR-0086,Money,51849.6,51849.6,INR,2026-01-29,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01236,DNR-0150,Money,35396.48,35396.48,INR,2026-01-30,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00086,DNR-0015,Other resources,4636.53,13.5,units,2026-02-01,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2026-00676,DNR-0086,Money,66122.82,66122.82,INR,2026-02-01,UPI,Completed,Synthetic money contribution
+RCPT-2026-00844,DNR-0108,Money,13898.19,13898.19,INR,2026-02-01,Card,Verified,Synthetic money contribution
+RCPT-2026-00677,DNR-0086,Money,45511.74,45511.74,INR,2026-02-01,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00443,DNR-0059,Clothes,16290.48,41.7,pieces,2026-02-01,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00304,DNR-0041,Other resources,4444.88,10.4,units,2026-02-02,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00697,DNR-0089,Food,11073.67,82.5,kg,2026-02-02,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-01288,DNR-0155,Food,33695.21,287.5,kg,2026-02-03,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00863,DNR-0109,Clothes,96161.07,230.8,pieces,2026-02-03,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00264,DNR-0037,Educational materials,9338.85,25.6,kits,2026-02-03,UPI,Completed,Synthetic educational materials contribution
+RCPT-2026-01290,DNR-0156,Money,5932.54,5932.54,INR,2026-02-03,UPI,Verified,Synthetic money contribution
+RCPT-2026-01039,DNR-0129,Money,57774.49,57774.49,INR,2026-02-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00691,DNR-0089,Food,9244.99,86.7,kg,2026-02-05,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-01182,DNR-0145,Money,4957.56,4957.56,INR,2026-02-05,UPI,Completed,Synthetic money contribution
+RCPT-2026-00254,DNR-0036,Educational materials,4747.4,28.7,kits,2026-02-06,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00694,DNR-0089,Food,12576.92,43.5,kg,2026-02-06,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00256,DNR-0036,Educational materials,21861.05,74.3,kits,2026-02-07,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00495,DNR-0067,Food,4417.11,42.5,kg,2026-02-07,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00924,DNR-0115,Money,13018.84,13018.84,INR,2026-02-07,Card,Completed,Synthetic money contribution
+RCPT-2026-00501,DNR-0068,Other resources,10619.72,30.7,units,2026-02-08,Bank Transfer,Verified,Synthetic other resources contribution
+RCPT-2026-00535,DNR-0070,Money,5618.02,5618.02,INR,2026-02-08,Card,Completed,Synthetic money contribution
+RCPT-2026-00797,DNR-0099,Medicines,43245.17,112.5,packs,2026-02-08,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01068,DNR-0131,Food,5813.18,22.2,kg,2026-02-08,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00896,DNR-0112,Educational materials,14830.23,65.6,kits,2026-02-09,UPI,Completed,Synthetic educational materials contribution
+RCPT-2026-00504,DNR-0068,Money,12924.75,12924.75,INR,2026-02-10,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-01141,DNR-0140,Money,75000.89,75000.89,INR,2026-02-10,UPI,Completed,Synthetic money contribution
+RCPT-2026-00883,DNR-0111,Money,1750.45,1750.45,INR,2026-02-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01199,DNR-0147,Money,21093.43,21093.43,INR,2026-02-12,UPI,Completed,Synthetic money contribution
+RCPT-2026-00289,DNR-0039,Educational materials,13639.12,142.2,kits,2026-02-12,UPI,Completed,Synthetic educational materials contribution
+RCPT-2026-00402,DNR-0052,Money,70813.65,70813.65,INR,2026-02-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01326,DNR-0057,Food,512410.97,2562.1,units,2026-02-12,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00701,DNR-0089,Food,10445.22,38.4,kg,2026-02-12,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00211,DNR-0033,Food,4604.97,11.6,kg,2026-02-12,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00966,DNR-0123,Medicines,39614.23,136.4,packs,2026-02-13,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00951,DNR-0122,Medicines,3301.98,27.1,packs,2026-02-13,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00822,DNR-0103,Educational materials,16817.65,80.1,kits,2026-02-13,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01219,DNR-0148,Clothes,1815.4,6.7,pieces,2026-02-14,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00644,DNR-0084,Money,11576.81,11576.81,INR,2026-02-14,Card,Completed,Synthetic money contribution
+RCPT-2026-01061,DNR-0130,Educational materials,4310.72,14.0,kits,2026-02-14,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00983,DNR-0125,Money,47029.06,47029.06,INR,2026-02-16,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00968,DNR-0123,Clothes,36678.16,220.6,pieces,2026-02-16,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01336,DNR-0116,Medicines,586047.2,2930.2,units,2026-02-18,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00728,DNR-0093,Educational materials,5254.82,19.3,kits,2026-02-18,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00170,DNR-0027,Educational materials,2808.97,6.3,kits,2026-02-18,UPI,Completed,Synthetic educational materials contribution
+RCPT-2026-00841,DNR-0107,Medicines,2944.39,7.3,packs,2026-02-19,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00368,DNR-0050,Medicines,11949.91,31.0,packs,2026-02-19,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00608,DNR-0077,Food,8842.61,22.5,kg,2026-02-20,UPI,Completed,Synthetic food contribution
+RCPT-2026-00540,DNR-0071,Food,16571.33,61.6,kg,2026-02-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00143,DNR-0022,Medicines,15702.55,60.3,packs,2026-02-21,UPI,Completed,Synthetic medicines contribution
+RCPT-2026-00830,DNR-0103,Educational materials,16044.48,55.3,kits,2026-02-21,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00887,DNR-0111,Money,1783.71,1783.71,INR,2026-02-22,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00485,DNR-0065,Money,6384.16,6384.16,INR,2026-02-22,Card,Completed,Synthetic money contribution
+RCPT-2026-01195,DNR-0146,Educational materials,17221.53,68.3,kits,2026-02-23,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2026-00857,DNR-0109,Clothes,58317.9,534.3,pieces,2026-02-23,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00995,DNR-0125,Food,44896.9,338.8,kg,2026-02-23,UPI,Completed,Synthetic food contribution
+RCPT-2026-00077,DNR-0013,Medicines,7477.02,17.1,packs,2026-02-24,UPI,Verified,Synthetic medicines contribution
+RCPT-2026-01134,DNR-0137,Money,2527.49,2527.49,INR,2026-02-24,Card,Completed,Synthetic money contribution
+RCPT-2026-00594,DNR-0076,Food,7390.49,75.8,kg,2026-02-25,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00101,DNR-0017,Food,5109.44,18.4,kg,2026-02-25,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00984,DNR-0125,Food,22990.59,76.4,kg,2026-02-25,UPI,Completed,Synthetic food contribution
+RCPT-2026-00458,DNR-0060,Money,85692.01,85692.01,INR,2026-02-26,Card,Completed,Synthetic money contribution
+RCPT-2026-00665,DNR-0086,Money,56922.38,56922.38,INR,2026-02-26,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00914,DNR-0114,Money,3557.14,3557.14,INR,2026-02-26,UPI,Completed,Synthetic money contribution
+RCPT-2026-00530,DNR-0070,Clothes,3131.72,7.1,pieces,2026-02-26,In-Kind Dropoff,Pending,Synthetic clothes contribution
+RCPT-2026-00791,DNR-0098,Other resources,115846.31,357.5,units,2026-02-27,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00669,DNR-0086,Money,51281.65,51281.65,INR,2026-02-27,Card,Completed,Synthetic money contribution
+RCPT-2026-00395,DNR-0052,Clothes,110287.33,706.2,pieces,2026-02-28,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00912,DNR-0113,Medicines,2889.12,23.2,packs,2026-02-28,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-01004,DNR-0127,Food,12058.3,89.2,kg,2026-02-28,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00012,DNR-0003,Educational materials,9978.18,35.5,kits,2026-03-01,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01330,DNR-0086,Money,299070.23,299070.23,INR,2026-03-01,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00733,DNR-0094,Money,7341.76,7341.76,INR,2026-03-02,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2026-00745,DNR-0094,Educational materials,4946.34,11.7,kits,2026-03-03,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00333,DNR-0047,Educational materials,16264.34,44.3,kits,2026-03-04,UPI,Completed,Synthetic educational materials contribution
+RCPT-2026-00963,DNR-0123,Clothes,43604.51,108.0,pieces,2026-03-04,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00470,DNR-0062,Money,6724.56,6724.56,INR,2026-03-04,UPI,Completed,Synthetic money contribution
+RCPT-2026-01087,DNR-0133,Money,3053.67,3053.67,INR,2026-03-05,UPI,Verified,Synthetic money contribution
+RCPT-2026-01255,DNR-0153,Money,6118.2,6118.2,INR,2026-03-06,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-01339,DNR-0145,Money,547784.9,547784.9,INR,2026-03-06,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00777,DNR-0098,Other resources,143819.82,359.0,units,2026-03-06,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00416,DNR-0057,Money,3340.33,3340.33,INR,2026-03-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01002,DNR-0127,Food,11611.57,32.8,kg,2026-03-07,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-01006,DNR-0127,Food,11757.63,36.6,kg,2026-03-07,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01133,DNR-0137,Money,3029.67,3029.67,INR,2026-03-08,UPI,Completed,Synthetic money contribution
+RCPT-2026-00024,DNR-0005,Medicines,90365.63,321.2,packs,2026-03-10,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01216,DNR-0148,Clothes,1718.69,5.1,pieces,2026-03-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01014,DNR-0127,Food,11507.48,46.7,kg,2026-03-10,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00196,DNR-0029,Food,13069.03,40.3,kg,2026-03-12,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00251,DNR-0036,Educational materials,20411.49,45.5,kits,2026-03-12,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00871,DNR-0109,Clothes,121683.41,413.5,pieces,2026-03-12,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00195,DNR-0029,Food,10826.06,27.4,kg,2026-03-13,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00136,DNR-0022,Money,20931.87,20931.87,INR,2026-03-14,Card,Verified,Synthetic money contribution
+RCPT-2026-01047,DNR-0129,Money,90084.21,90084.21,INR,2026-03-14,UPI,Pending,Synthetic money contribution
+RCPT-2026-00500,DNR-0068,Food,19617.93,71.2,kg,2026-03-14,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-01117,DNR-0136,Money,76697.35,76697.35,INR,2026-03-15,UPI,Verified,Synthetic money contribution
+RCPT-2026-00138,DNR-0022,Medicines,21332.35,49.9,packs,2026-03-15,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00953,DNR-0122,Food,4484.68,13.0,kg,2026-03-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01094,DNR-0134,Clothes,24166.98,132.6,pieces,2026-03-15,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00767,DNR-0097,Money,9456.08,9456.08,INR,2026-03-16,UPI,Completed,Synthetic money contribution
+RCPT-2026-00455,DNR-0060,Food,83178.21,288.0,kg,2026-03-16,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01205,DNR-0147,Money,19651.96,19651.96,INR,2026-03-16,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01318,DNR-0158,Money,7407.48,7407.48,INR,2026-03-16,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00409,DNR-0054,Medicines,4517.35,32.3,packs,2026-03-17,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00950,DNR-0122,Clothes,4264.09,9.7,pieces,2026-03-17,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00025,DNR-0005,Medicines,102833.06,437.3,packs,2026-03-17,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00976,DNR-0125,Food,45664.49,138.3,kg,2026-03-18,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00875,DNR-0109,Clothes,145154.16,374.6,pieces,2026-03-18,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00366,DNR-0050,Clothes,17400.8,56.0,pieces,2026-03-18,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00505,DNR-0068,Money,21580.52,21580.52,INR,2026-03-18,UPI,Completed,Synthetic money contribution
+RCPT-2026-00964,DNR-0123,Clothes,51723.98,273.3,pieces,2026-03-18,In-Kind Dropoff,Pending,Synthetic clothes contribution
+RCPT-2026-01273,DNR-0154,Educational materials,6891.72,26.9,kits,2026-03-19,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00390,DNR-0052,Money,119306.16,119306.16,INR,2026-03-19,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00392,DNR-0052,Educational materials,97322.15,234.9,kits,2026-03-20,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00664,DNR-0086,Medicines,58647.46,435.1,packs,2026-03-21,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00547,DNR-0071,Food,17635.23,125.8,kg,2026-03-21,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00981,DNR-0125,Food,35611.66,100.4,kg,2026-03-22,UPI,Verified,Synthetic food contribution
+RCPT-2026-01253,DNR-0153,Food,7064.01,17.1,kg,2026-03-22,UPI,Pending,Synthetic food contribution
+RCPT-2026-00168,DNR-0027,Educational materials,3556.34,9.8,kits,2026-03-23,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2026-01306,DNR-0157,Money,14241.54,14241.54,INR,2026-03-23,UPI,Completed,Synthetic money contribution
+RCPT-2026-00174,DNR-0028,Money,58323.96,58323.96,INR,2026-03-23,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00739,DNR-0094,Food,6591.03,43.1,kg,2026-03-24,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00638,DNR-0084,Money,12824.61,12824.61,INR,2026-03-24,UPI,Completed,Synthetic money contribution
+RCPT-2026-00335,DNR-0047,Educational materials,18407.72,173.4,kits,2026-03-25,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2026-00622,DNR-0079,Money,2249.65,2249.65,INR,2026-03-25,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00967,DNR-0123,Clothes,45967.74,287.1,pieces,2026-03-27,Bank Transfer,Pending,Synthetic clothes contribution
+RCPT-2026-00157,DNR-0026,Money,7170.45,7170.45,INR,2026-03-28,Card,Completed,Synthetic money contribution
+RCPT-2026-00245,DNR-0036,Money,18809.44,18809.44,INR,2026-03-28,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-01252,DNR-0153,Money,7315.46,7315.46,INR,2026-03-29,Card,Verified,Synthetic money contribution
+RCPT-2026-00004,DNR-0002,Medicines,2773.69,26.1,packs,2026-03-30,In-Kind Dropoff,Pending,Synthetic medicines contribution
+RCPT-2026-01222,DNR-0149,Educational materials,3451.02,34.2,kits,2026-04-01,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00270,DNR-0037,Educational materials,8436.6,19.8,kits,2026-04-01,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01283,DNR-0155,Food,30272.61,184.2,kg,2026-04-01,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00306,DNR-0041,Clothes,3516.26,14.4,pieces,2026-04-01,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01015,DNR-0127,Money,7544.09,7544.09,INR,2026-04-03,UPI,Verified,Synthetic money contribution
+RCPT-2026-00969,DNR-0124,Money,10354.14,10354.14,INR,2026-04-03,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00780,DNR-0098,Money,71746.8,71746.8,INR,2026-04-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01052,DNR-0129,Money,67052.49,67052.49,INR,2026-04-04,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00568,DNR-0074,Clothes,10232.29,49.6,pieces,2026-04-04,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00867,DNR-0109,Clothes,74868.3,189.8,pieces,2026-04-04,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00290,DNR-0039,Money,11422.86,11422.86,INR,2026-04-04,UPI,Completed,Synthetic money contribution
+RCPT-2026-01309,DNR-0157,Money,16387.8,16387.8,INR,2026-04-05,UPI,Completed,Synthetic money contribution
+RCPT-2026-01114,DNR-0136,Clothes,76433.9,457.7,pieces,2026-04-05,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01158,DNR-0141,Money,3850.31,3850.31,INR,2026-04-06,Cheque,Completed,Synthetic money contribution
+RCPT-2026-01240,DNR-0150,Money,48438.03,48438.03,INR,2026-04-06,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00726,DNR-0093,Educational materials,6075.61,24.5,kits,2026-04-06,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2026-00028,DNR-0005,Money,46474.83,46474.83,INR,2026-04-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00216,DNR-0033,Money,6113.15,6113.15,INR,2026-04-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00468,DNR-0062,Money,5255.19,5255.19,INR,2026-04-06,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00865,DNR-0109,Medicines,100595.62,278.1,packs,2026-04-06,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00363,DNR-0050,Other resources,10216.26,33.7,units,2026-04-06,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00970,DNR-0124,Money,7535.4,7535.4,INR,2026-04-07,UPI,Verified,Synthetic money contribution
+RCPT-2026-00592,DNR-0076,Medicines,9293.6,61.2,packs,2026-04-07,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00772,DNR-0097,Money,7392.93,7392.93,INR,2026-04-08,Card,Completed,Synthetic money contribution
+RCPT-2026-01056,DNR-0129,Money,77162.67,77162.67,INR,2026-04-08,UPI,Completed,Synthetic money contribution
+RCPT-2026-00106,DNR-0018,Money,64184.39,64184.39,INR,2026-04-08,Card,Completed,Synthetic money contribution
+RCPT-2026-00358,DNR-0050,Medicines,14121.93,42.8,packs,2026-04-08,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01175,DNR-0144,Clothes,3868.08,22.8,pieces,2026-04-09,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00860,DNR-0109,Clothes,104648.34,363.8,pieces,2026-04-10,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00868,DNR-0109,Clothes,104973.03,311.3,pieces,2026-04-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00125,DNR-0020,Money,2685.89,2685.89,INR,2026-04-10,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00753,DNR-0095,Clothes,7472.0,17.4,pieces,2026-04-10,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00821,DNR-0103,Food,13703.25,121.1,kg,2026-04-11,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00732,DNR-0094,Money,4304.7,4304.7,INR,2026-04-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01115,DNR-0136,Money,64673.74,64673.74,INR,2026-04-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00843,DNR-0108,Money,12575.85,12575.85,INR,2026-04-12,UPI,Completed,Synthetic money contribution
+RCPT-2026-00795,DNR-0099,Medicines,68860.59,204.0,packs,2026-04-13,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01095,DNR-0134,Clothes,16426.95,55.8,pieces,2026-04-13,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01007,DNR-0127,Money,9039.58,9039.58,INR,2026-04-13,UPI,Verified,Synthetic money contribution
+RCPT-2026-01259,DNR-0153,Money,6122.83,6122.83,INR,2026-04-13,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00994,DNR-0125,Food,35166.34,88.5,kg,2026-04-14,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-01045,DNR-0129,Money,75563.28,75563.28,INR,2026-04-14,UPI,Completed,Synthetic money contribution
+RCPT-2026-00978,DNR-0125,Food,27235.2,68.4,kg,2026-04-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00886,DNR-0111,Educational materials,1540.46,3.4,kits,2026-04-15,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00828,DNR-0103,Food,17404.85,57.9,kg,2026-04-16,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00674,DNR-0086,Money,62582.77,62582.77,INR,2026-04-16,UPI,Completed,Synthetic money contribution
+RCPT-2026-00021,DNR-0005,Medicines,66941.35,158.7,packs,2026-04-17,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01042,DNR-0129,Money,53519.77,53519.77,INR,2026-04-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00756,DNR-0095,Clothes,11816.17,43.5,pieces,2026-04-17,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01036,DNR-0129,Money,62006.66,62006.66,INR,2026-04-18,UPI,Completed,Synthetic money contribution
+RCPT-2026-00428,DNR-0059,Money,9608.21,9608.21,INR,2026-04-18,Cheque,Completed,Synthetic money contribution
+RCPT-2026-01317,DNR-0158,Money,5083.83,5083.83,INR,2026-04-18,Card,Completed,Synthetic money contribution
+RCPT-2026-00472,DNR-0063,Money,6130.76,6130.76,INR,2026-04-19,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00954,DNR-0123,Money,24436.06,24436.06,INR,2026-04-19,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00708,DNR-0090,Food,4306.87,27.8,kg,2026-04-19,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00872,DNR-0109,Money,28833.82,28833.82,INR,2026-04-19,Card,Pending,Synthetic money contribution
+RCPT-2026-01101,DNR-0134,Clothes,20758.05,56.8,pieces,2026-04-19,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00462,DNR-0061,Educational materials,7802.38,25.2,kits,2026-04-20,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00463,DNR-0061,Clothes,10850.9,83.8,pieces,2026-04-20,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01152,DNR-0140,Medicines,56773.09,163.3,packs,2026-04-20,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00341,DNR-0048,Money,11252.64,11252.64,INR,2026-04-21,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00099,DNR-0017,Food,8666.73,42.2,kg,2026-04-21,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00334,DNR-0047,Educational materials,18763.78,141.2,kits,2026-04-21,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00653,DNR-0085,Medicines,70583.85,168.6,packs,2026-04-21,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00735,DNR-0094,Food,4912.62,16.0,kg,2026-04-22,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00807,DNR-0099,Medicines,66230.13,602.8,packs,2026-04-22,Bank Transfer,Verified,Synthetic medicines contribution
+RCPT-2026-00861,DNR-0109,Food,61817.87,347.9,kg,2026-04-22,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2026-00846,DNR-0108,Money,24988.35,24988.35,INR,2026-04-22,Card,Verified,Synthetic money contribution
+RCPT-2026-00543,DNR-0071,Money,10534.01,10534.01,INR,2026-04-23,Cheque,Verified,Synthetic money contribution
+RCPT-2026-01048,DNR-0129,Clothes,45223.37,129.1,pieces,2026-04-23,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00302,DNR-0041,Medicines,3166.89,8.2,packs,2026-04-23,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00613,DNR-0078,Food,2012.2,5.6,kg,2026-04-24,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00959,DNR-0123,Clothes,34383.1,126.0,pieces,2026-04-24,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00359,DNR-0050,Medicines,14282.41,32.1,packs,2026-04-25,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00965,DNR-0123,Clothes,41256.23,201.5,pieces,2026-04-25,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00973,DNR-0124,Money,8368.77,8368.77,INR,2026-04-25,UPI,Completed,Synthetic money contribution
+RCPT-2026-00172,DNR-0027,Educational materials,4199.2,9.4,kits,2026-04-25,UPI,Verified,Synthetic educational materials contribution
+RCPT-2026-00566,DNR-0074,Money,10296.76,10296.76,INR,2026-04-25,Card,Completed,Synthetic money contribution
+RCPT-2026-00880,DNR-0111,Money,2611.92,2611.92,INR,2026-04-26,UPI,Completed,Synthetic money contribution
+RCPT-2026-01292,DNR-0156,Food,5258.47,20.9,kg,2026-04-26,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00279,DNR-0038,Medicines,3789.95,17.0,packs,2026-04-27,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00744,DNR-0094,Food,5048.86,18.5,kg,2026-04-27,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00942,DNR-0120,Food,7716.11,47.1,kg,2026-04-27,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01192,DNR-0146,Money,17841.14,17841.14,INR,2026-04-27,UPI,Completed,Synthetic money contribution
+RCPT-2026-00650,DNR-0085,Other resources,61570.94,207.1,units,2026-04-28,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2026-00301,DNR-0040,Medicines,7862.64,77.6,packs,2026-04-28,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00911,DNR-0113,Medicines,3613.43,9.1,packs,2026-04-28,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01333,DNR-0149,Money,425946.51,425946.51,INR,2026-04-29,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00242,DNR-0035,Medicines,2217.42,9.1,packs,2026-04-29,In-Kind Dropoff,Pending,Synthetic medicines contribution
+RCPT-2026-00367,DNR-0050,Medicines,10800.24,96.6,packs,2026-04-29,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01180,DNR-0145,Money,4009.46,4009.46,INR,2026-04-29,UPI,Completed,Synthetic money contribution
+RCPT-2026-01016,DNR-0127,Food,6041.29,35.5,kg,2026-04-30,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00801,DNR-0099,Medicines,73778.63,295.8,packs,2026-04-30,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01287,DNR-0155,Money,29543.01,29543.01,INR,2026-04-30,Cheque,Completed,Synthetic money contribution
+RCPT-2026-01265,DNR-0153,Money,6945.03,6945.03,INR,2026-05-01,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00095,DNR-0016,Money,18950.23,18950.23,INR,2026-05-01,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00305,DNR-0041,Medicines,3579.13,20.2,packs,2026-05-02,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00778,DNR-0098,Other resources,74244.37,419.7,units,2026-05-03,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00489,DNR-0066,Money,8136.2,8136.2,INR,2026-05-03,UPI,Verified,Synthetic money contribution
+RCPT-2026-00758,DNR-0095,Clothes,12660.24,42.8,pieces,2026-05-03,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01215,DNR-0148,Clothes,1894.13,5.6,pieces,2026-05-04,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00219,DNR-0033,Money,6841.21,6841.21,INR,2026-05-04,Cheque,Verified,Synthetic money contribution
+RCPT-2026-00142,DNR-0022,Medicines,17438.42,40.0,packs,2026-05-06,Bank Transfer,Verified,Synthetic medicines contribution
+RCPT-2026-00604,DNR-0077,Food,5837.54,43.2,kg,2026-05-06,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00539,DNR-0071,Food,16593.88,161.2,kg,2026-05-06,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00917,DNR-0115,Money,12734.81,12734.81,INR,2026-05-06,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00369,DNR-0051,Other resources,12652.41,101.0,units,2026-05-06,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2026-00536,DNR-0070,Money,4303.54,4303.54,INR,2026-05-07,UPI,Completed,Synthetic money contribution
+RCPT-2026-00962,DNR-0123,Clothes,43052.72,263.1,pieces,2026-05-09,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00960,DNR-0123,Clothes,39413.83,288.8,pieces,2026-05-09,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00133,DNR-0022,Medicines,16755.54,40.2,packs,2026-05-09,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-01071,DNR-0131,Money,10397.23,10397.23,INR,2026-05-10,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00502,DNR-0068,Food,21201.49,141.1,kg,2026-05-10,UPI,Completed,Synthetic food contribution
+RCPT-2026-00048,DNR-0010,Food,6755.54,54.7,kg,2026-05-10,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00059,DNR-0011,Money,15404.23,15404.23,INR,2026-05-10,UPI,Completed,Synthetic money contribution
+RCPT-2026-01053,DNR-0129,Money,57255.01,57255.01,INR,2026-05-12,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00847,DNR-0108,Money,11837.77,11837.77,INR,2026-05-13,Card,Completed,Synthetic money contribution
+RCPT-2026-00982,DNR-0125,Food,31765.98,326.2,kg,2026-05-14,UPI,Completed,Synthetic food contribution
+RCPT-2026-00882,DNR-0111,Clothes,2158.57,11.1,pieces,2026-05-16,In-Kind Dropoff,Pending,Synthetic clothes contribution
+RCPT-2026-00551,DNR-0071,Food,10984.02,70.9,kg,2026-05-16,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00635,DNR-0082,Other resources,9214.46,48.3,units,2026-05-16,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2026-00243,DNR-0035,Money,1582.14,1582.14,INR,2026-05-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00746,DNR-0094,Food,4700.82,15.0,kg,2026-05-17,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00266,DNR-0037,Educational materials,8237.1,45.1,kits,2026-05-18,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00570,DNR-0074,Money,11157.18,11157.18,INR,2026-05-19,UPI,Verified,Synthetic money contribution
+RCPT-2026-00680,DNR-0086,Money,36398.0,36398.0,INR,2026-05-19,UPI,Completed,Synthetic money contribution
+RCPT-2026-00114,DNR-0018,Food,51027.32,288.8,kg,2026-05-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00738,DNR-0094,Food,4570.72,10.3,kg,2026-05-21,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00271,DNR-0037,Educational materials,9654.09,27.5,kits,2026-05-21,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01218,DNR-0148,Clothes,1524.35,3.5,pieces,2026-05-22,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00112,DNR-0018,Money,50386.16,50386.16,INR,2026-05-22,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01079,DNR-0131,Food,7229.76,72.5,kg,2026-05-23,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2026-00648,DNR-0084,Money,8616.67,8616.67,INR,2026-05-23,Card,Completed,Synthetic money contribution
+RCPT-2026-01107,DNR-0134,Clothes,17344.72,39.4,pieces,2026-05-23,UPI,Completed,Synthetic clothes contribution
+RCPT-2026-01044,DNR-0129,Clothes,49887.15,187.3,pieces,2026-05-24,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00257,DNR-0036,Money,18296.56,18296.56,INR,2026-05-24,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00754,DNR-0095,Clothes,7067.08,31.8,pieces,2026-05-24,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00850,DNR-0108,Other resources,12399.18,98.3,units,2026-05-24,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2026-00023,DNR-0005,Medicines,74135.29,187.9,packs,2026-05-25,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00224,DNR-0033,Money,6918.2,6918.2,INR,2026-05-25,UPI,Completed,Synthetic money contribution
+RCPT-2026-00308,DNR-0041,Medicines,3303.18,9.4,packs,2026-05-25,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00849,DNR-0108,Food,14460.68,42.9,kg,2026-05-26,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00225,DNR-0033,Money,7322.51,7322.51,INR,2026-05-26,UPI,Verified,Synthetic money contribution
+RCPT-2026-00134,DNR-0022,Medicines,15914.91,114.8,packs,2026-05-28,UPI,Completed,Synthetic medicines contribution
+RCPT-2026-00532,DNR-0070,Money,5642.63,5642.63,INR,2026-05-28,UPI,Completed,Synthetic money contribution
+RCPT-2026-00609,DNR-0077,Food,8104.25,20.6,kg,2026-05-28,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00573,DNR-0074,Educational materials,10111.15,22.5,kits,2026-05-29,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00727,DNR-0093,Educational materials,8151.14,29.0,kits,2026-05-30,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01099,DNR-0134,Clothes,18159.83,55.1,pieces,2026-05-30,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00717,DNR-0091,Money,12248.65,12248.65,INR,2026-05-30,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01233,DNR-0150,Money,34040.87,34040.87,INR,2026-05-30,UPI,Completed,Synthetic money contribution
+RCPT-2026-00272,DNR-0037,Educational materials,10271.45,26.5,kits,2026-05-31,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2026-01282,DNR-0155,Food,34431.82,187.8,kg,2026-05-31,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01327,DNR-0034,Money,604746.09,604746.09,INR,2026-05-31,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-01035,DNR-0129,Money,46370.08,46370.08,INR,2026-06-01,UPI,Completed,Synthetic money contribution
+RCPT-2026-01054,DNR-0129,Money,44513.03,44513.03,INR,2026-06-01,UPI,Completed,Synthetic money contribution
+RCPT-2026-00715,DNR-0091,Money,14999.0,14999.0,INR,2026-06-01,UPI,Verified,Synthetic money contribution
+RCPT-2026-00714,DNR-0091,Clothes,14497.13,36.3,pieces,2026-06-01,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01191,DNR-0146,Money,15660.34,15660.34,INR,2026-06-01,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00905,DNR-0113,Food,4118.66,17.8,kg,2026-06-01,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00752,DNR-0095,Clothes,13172.07,144.2,pieces,2026-06-02,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00448,DNR-0060,Medicines,62597.7,215.3,packs,2026-06-02,UPI,Completed,Synthetic medicines contribution
+RCPT-2026-00396,DNR-0052,Money,93386.59,93386.59,INR,2026-06-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01332,DNR-0055,Food,480330.97,2401.7,units,2026-06-03,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-01136,DNR-0138,Medicines,3905.94,35.6,packs,2026-06-03,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00109,DNR-0018,Money,34851.05,34851.05,INR,2026-06-05,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00493,DNR-0067,Clothes,5344.71,28.1,pieces,2026-06-06,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00599,DNR-0076,Food,11460.27,48.6,kg,2026-06-06,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00285,DNR-0038,Educational materials,3233.65,10.1,kits,2026-06-07,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01187,DNR-0146,Educational materials,11430.64,32.0,kits,2026-06-07,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01100,DNR-0134,Clothes,11639.3,83.8,pieces,2026-06-07,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00108,DNR-0018,Money,51143.17,51143.17,INR,2026-06-08,UPI,Verified,Synthetic money contribution
+RCPT-2026-01024,DNR-0128,Money,13792.49,13792.49,INR,2026-06-08,UPI,Completed,Synthetic money contribution
+RCPT-2026-01275,DNR-0155,Food,31137.46,192.6,kg,2026-06-08,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00277,DNR-0037,Educational materials,8495.82,21.0,kits,2026-06-09,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00526,DNR-0069,Money,79717.16,79717.16,INR,2026-06-09,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-01046,DNR-0129,Money,21771.67,21771.67,INR,2026-06-10,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2026-01324,DNR-0064,Food,273842.66,1369.2,units,2026-06-10,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00869,DNR-0109,Money,121103.31,121103.31,INR,2026-06-10,UPI,Completed,Synthetic money contribution
+RCPT-2026-00250,DNR-0036,Educational materials,6102.11,24.7,kits,2026-06-10,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00297,DNR-0040,Money,4220.73,4220.73,INR,2026-06-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01011,DNR-0127,Food,7703.1,34.1,kg,2026-06-11,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2026-00336,DNR-0047,Educational materials,13201.41,45.3,kits,2026-06-11,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01335,DNR-0067,Food,568106.04,2840.5,units,2026-06-12,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00957,DNR-0123,Educational materials,49885.69,259.5,kits,2026-06-12,In-Kind Dropoff,Pending,Synthetic educational materials contribution
+RCPT-2026-00888,DNR-0112,Food,10803.84,28.1,kg,2026-06-12,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00259,DNR-0036,Educational materials,13857.74,36.8,kits,2026-06-13,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00591,DNR-0076,Food,11321.13,62.2,kg,2026-06-13,UPI,Completed,Synthetic food contribution
+RCPT-2026-00209,DNR-0033,Money,5963.05,5963.05,INR,2026-06-14,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00482,DNR-0065,Money,5365.58,5365.58,INR,2026-06-14,UPI,Completed,Synthetic money contribution
+RCPT-2026-00933,DNR-0119,Food,2627.85,18.4,kg,2026-06-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00749,DNR-0095,Clothes,8205.45,20.9,pieces,2026-06-15,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01037,DNR-0129,Money,66881.03,66881.03,INR,2026-06-16,UPI,Completed,Synthetic money contribution
+RCPT-2026-00131,DNR-0022,Other resources,15545.07,66.1,units,2026-06-16,UPI,Completed,Synthetic other resources contribution
+RCPT-2026-01135,DNR-0138,Medicines,2817.53,20.5,packs,2026-06-17,UPI,Completed,Synthetic medicines contribution
+RCPT-2026-00379,DNR-0051,Other resources,9778.85,58.3,units,2026-06-17,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00418,DNR-0057,Clothes,2933.97,11.1,pieces,2026-06-18,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00825,DNR-0103,Food,9045.6,43.6,kg,2026-06-18,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2026-00651,DNR-0085,Other resources,51423.58,324.2,units,2026-06-19,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2026-01338,DNR-0005,Medicines,648910.47,3244.6,units,2026-06-19,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00201,DNR-0029,Food,11713.05,42.5,kg,2026-06-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01239,DNR-0150,Money,25857.07,25857.07,INR,2026-06-20,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00435,DNR-0059,Money,14955.63,14955.63,INR,2026-06-21,UPI,Completed,Synthetic money contribution
+RCPT-2026-01067,DNR-0131,Clothes,6713.56,22.1,pieces,2026-06-22,UPI,Completed,Synthetic clothes contribution
+RCPT-2026-00787,DNR-0098,Clothes,101148.27,241.5,pieces,2026-06-22,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00190,DNR-0029,Food,12359.24,61.1,kg,2026-06-22,UPI,Completed,Synthetic food contribution
+RCPT-2026-00906,DNR-0113,Medicines,3457.88,12.1,packs,2026-06-22,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00698,DNR-0089,Food,9936.22,40.6,kg,2026-06-22,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00757,DNR-0095,Clothes,7945.34,72.5,pieces,2026-06-23,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00597,DNR-0076,Food,7881.32,23.4,kg,2026-06-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01294,DNR-0157,Food,9590.62,29.0,kg,2026-06-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01315,DNR-0158,Educational materials,2602.97,7.6,kits,2026-06-23,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2026-01226,DNR-0150,Money,44110.88,44110.88,INR,2026-06-23,UPI,Completed,Synthetic money contribution
+RCPT-2026-00098,DNR-0017,Food,5706.61,33.3,kg,2026-06-23,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00176,DNR-0028,Money,54013.57,54013.57,INR,2026-06-24,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01337,DNR-0061,Food,490600.05,2453.0,units,2026-06-25,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-01200,DNR-0147,Money,13326.99,13326.99,INR,2026-06-25,UPI,Completed,Synthetic money contribution
+RCPT-2026-01311,DNR-0158,Money,3872.3,3872.3,INR,2026-06-25,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00105,DNR-0018,Money,55326.85,55326.85,INR,2026-06-27,UPI,Pending,Synthetic money contribution
+RCPT-2026-01329,DNR-0025,Money,269828.43,269828.43,INR,2026-06-27,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00313,DNR-0044,Money,7933.68,7933.68,INR,2026-06-27,Card,Completed,Synthetic money contribution
+RCPT-2026-00465,DNR-0062,Money,4819.89,4819.89,INR,2026-06-27,UPI,Verified,Synthetic money contribution
+RCPT-2026-00721,DNR-0091,Money,12191.37,12191.37,INR,2026-06-29,UPI,Completed,Synthetic money contribution
+RCPT-2026-01009,DNR-0127,Money,6319.41,6319.41,INR,2026-06-30,UPI,Completed,Synthetic money contribution
+RCPT-2026-01260,DNR-0153,Money,5358.59,5358.59,INR,2026-06-30,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00956,DNR-0123,Clothes,42962.83,203.3,pieces,2026-07-01,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00614,DNR-0078,Other resources,2572.0,9.8,units,2026-07-01,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-01303,DNR-0157,Money,9796.3,9796.3,INR,2026-07-02,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00747,DNR-0095,Clothes,6575.08,15.7,pieces,2026-07-02,UPI,Completed,Synthetic clothes contribution
+RCPT-2026-01040,DNR-0129,Money,49570.9,49570.9,INR,2026-07-03,UPI,Completed,Synthetic money contribution
+RCPT-2026-00284,DNR-0038,Clothes,3196.47,7.4,pieces,2026-07-05,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00803,DNR-0099,Medicines,60213.46,156.5,packs,2026-07-05,Bank Transfer,Pending,Synthetic medicines contribution
+RCPT-2026-00633,DNR-0082,Other resources,6598.71,24.6,units,2026-07-05,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00925,DNR-0115,Medicines,8506.09,38.8,packs,2026-07-05,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00617,DNR-0078,Food,2261.95,8.7,kg,2026-07-06,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2026-00394,DNR-0052,Money,110561.05,110561.05,INR,2026-07-06,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00788,DNR-0098,Educational materials,98546.75,323.7,kits,2026-07-06,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00944,DNR-0120,Food,7547.03,22.0,kg,2026-07-07,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00222,DNR-0033,Money,7792.9,7792.9,INR,2026-07-07,Card,Completed,Synthetic money contribution
+RCPT-2026-00692,DNR-0089,Food,8194.62,33.2,kg,2026-07-07,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00404,DNR-0052,Money,55040.59,55040.59,INR,2026-07-08,UPI,Completed,Synthetic money contribution
+RCPT-2026-01065,DNR-0130,Clothes,7078.04,17.0,pieces,2026-07-09,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00741,DNR-0094,Food,4397.65,12.1,kg,2026-07-10,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01038,DNR-0129,Money,82341.87,82341.87,INR,2026-07-10,UPI,Completed,Synthetic money contribution
+RCPT-2026-00019,DNR-0005,Medicines,57770.7,233.3,packs,2026-07-10,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00672,DNR-0086,Money,48339.73,48339.73,INR,2026-07-10,UPI,Completed,Synthetic money contribution
+RCPT-2026-00607,DNR-0077,Food,9363.87,84.2,kg,2026-07-10,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00621,DNR-0079,Money,3321.64,3321.64,INR,2026-07-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00587,DNR-0075,Food,70702.77,196.2,kg,2026-07-11,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00473,DNR-0063,Money,3669.52,3669.52,INR,2026-07-11,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00281,DNR-0038,Clothes,2758.35,12.1,pieces,2026-07-12,Bank Transfer,Verified,Synthetic clothes contribution
+RCPT-2026-00449,DNR-0060,Educational materials,59017.89,286.4,kits,2026-07-12,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00401,DNR-0052,Money,76634.7,76634.7,INR,2026-07-13,Cheque,Completed,Synthetic money contribution
+RCPT-2026-01298,DNR-0157,Money,7426.91,7426.91,INR,2026-07-13,UPI,Verified,Synthetic money contribution
+RCPT-2026-01008,DNR-0127,Food,12283.04,35.8,kg,2026-07-14,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00842,DNR-0107,Educational materials,3488.96,23.4,kits,2026-07-15,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00779,DNR-0098,Other resources,70624.23,335.1,units,2026-07-15,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00605,DNR-0077,Food,5805.42,15.4,kg,2026-07-16,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-01267,DNR-0153,Food,4158.66,20.8,kg,2026-07-16,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2026-00760,DNR-0096,Money,4903.62,4903.62,INR,2026-07-16,UPI,Completed,Synthetic money contribution
+RCPT-2026-00047,DNR-0009,Educational materials,4651.55,12.0,kits,2026-07-17,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00709,DNR-0090,Money,5256.2,5256.2,INR,2026-07-17,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00961,DNR-0123,Clothes,31271.65,91.2,pieces,2026-07-18,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00314,DNR-0044,Food,9018.16,25.3,kg,2026-07-18,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00283,DNR-0038,Food,2794.86,16.8,kg,2026-07-20,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00226,DNR-0034,Food,7687.28,28.4,kg,2026-07-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01322,DNR-0040,Food,474682.1,2373.4,units,2026-07-21,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00731,DNR-0094,Food,5169.35,12.5,kg,2026-07-22,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00275,DNR-0037,Educational materials,8843.06,29.5,kits,2026-07-22,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01328,DNR-0051,Food,414564.95,2072.8,units,2026-07-22,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00132,DNR-0022,Medicines,17660.52,68.3,packs,2026-07-22,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01325,DNR-0037,Food,314742.35,1573.7,units,2026-07-23,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00623,DNR-0079,Money,3501.16,3501.16,INR,2026-07-24,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00078,DNR-0013,Medicines,4904.4,12.1,packs,2026-07-25,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00769,DNR-0097,Money,5235.16,5235.16,INR,2026-07-25,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00902,DNR-0113,Educational materials,4616.93,35.0,kits,2026-07-25,UPI,Completed,Synthetic educational materials contribution
+RCPT-2026-00859,DNR-0109,Medicines,81437.41,459.0,packs,2026-07-26,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00876,DNR-0109,Clothes,82353.42,424.1,pieces,2026-07-27,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00671,DNR-0086,Money,19050.77,19050.77,INR,2026-07-28,UPI,Verified,Synthetic money contribution
+RCPT-2026-00480,DNR-0065,Money,8241.57,8241.57,INR,2026-07-28,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00113,DNR-0018,Money,38836.27,38836.27,INR,2026-07-31,Card,Completed,Synthetic money contribution
+RCPT-2026-01188,DNR-0146,Money,18338.03,18338.03,INR,2026-07-31,Cheque,Verified,Synthetic money contribution
+RCPT-2026-00253,DNR-0036,Money,9741.69,9741.69,INR,2026-07-31,UPI,Completed,Synthetic money contribution
+RCPT-2026-00215,DNR-0033,Money,7051.95,7051.95,INR,2026-07-31,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-01043,DNR-0129,Money,62439.46,62439.46,INR,2026-08-01,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00974,DNR-0124,Food,4522.07,10.8,kg,2026-08-01,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2026-00177,DNR-0028,Money,59183.5,59183.5,INR,2026-08-01,UPI,Completed,Synthetic money contribution
+RCPT-2026-01078,DNR-0131,Food,10162.45,110.5,kg,2026-08-02,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00853,DNR-0108,Money,22148.65,22148.65,INR,2026-08-02,UPI,Completed,Synthetic money contribution
+RCPT-2026-01304,DNR-0157,Clothes,6615.66,15.5,pieces,2026-08-02,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00391,DNR-0052,Money,68512.98,68512.98,INR,2026-08-03,UPI,Completed,Synthetic money contribution
+RCPT-2026-00939,DNR-0120,Money,6347.96,6347.96,INR,2026-08-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00027,DNR-0005,Medicines,63851.18,519.0,packs,2026-08-04,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00494,DNR-0067,Clothes,3803.41,14.3,pieces,2026-08-04,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01331,DNR-0127,Money,488056.24,488056.24,INR,2026-08-04,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-01194,DNR-0146,Medicines,17269.77,122.3,packs,2026-08-05,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01307,DNR-0157,Money,11031.11,11031.11,INR,2026-08-06,UPI,Completed,Synthetic money contribution
+RCPT-2026-00639,DNR-0084,Money,9153.71,9153.71,INR,2026-08-06,UPI,Verified,Synthetic money contribution
+RCPT-2026-01001,DNR-0127,Food,7118.79,30.7,kg,2026-08-06,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00657,DNR-0085,Other resources,60253.45,150.2,units,2026-08-07,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00381,DNR-0051,Other resources,16066.84,63.9,units,2026-08-07,In-Kind Dropoff,Pending,Synthetic other resources contribution
+RCPT-2026-01062,DNR-0130,Educational materials,6880.04,21.2,kits,2026-08-07,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00686,DNR-0088,Educational materials,3254.42,10.1,kits,2026-08-08,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00641,DNR-0084,Money,13190.19,13190.19,INR,2026-08-08,UPI,Completed,Synthetic money contribution
+RCPT-2026-00794,DNR-0098,Other resources,105028.15,359.3,units,2026-08-08,In-Kind Dropoff,Pending,Synthetic other resources contribution
+RCPT-2026-01263,DNR-0153,Money,2898.09,2898.09,INR,2026-08-08,UPI,Completed,Synthetic money contribution
+RCPT-2026-00523,DNR-0069,Clothes,49082.71,255.7,pieces,2026-08-08,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00246,DNR-0036,Educational materials,16118.22,102.2,kits,2026-08-10,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00444,DNR-0060,Educational materials,86820.59,319.0,kits,2026-08-10,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01301,DNR-0157,Money,9752.54,9752.54,INR,2026-08-11,UPI,Completed,Synthetic money contribution
+RCPT-2026-00039,DNR-0009,Money,5432.86,5432.86,INR,2026-08-12,Card,Completed,Synthetic money contribution
+RCPT-2026-01017,DNR-0127,Food,10359.02,41.0,kg,2026-08-13,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-01124,DNR-0136,Medicines,58707.67,179.8,packs,2026-08-13,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01146,DNR-0140,Money,62471.5,62471.5,INR,2026-08-14,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01297,DNR-0157,Money,9725.7,9725.7,INR,2026-08-16,UPI,Completed,Synthetic money contribution
+RCPT-2026-00117,DNR-0018,Money,60985.98,60985.98,INR,2026-08-18,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00378,DNR-0051,Money,10163.35,10163.35,INR,2026-08-18,Card,Completed,Synthetic money contribution
+RCPT-2026-00839,DNR-0107,Medicines,3536.23,9.9,packs,2026-08-19,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01049,DNR-0129,Money,55795.96,55795.96,INR,2026-08-19,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2026-00318,DNR-0044,Money,9411.09,9411.09,INR,2026-08-21,UPI,Pending,Synthetic money contribution
+RCPT-2026-01305,DNR-0157,Money,9067.94,9067.94,INR,2026-08-21,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00729,DNR-0093,Medicines,6572.47,20.8,packs,2026-08-24,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01266,DNR-0153,Food,5104.16,22.0,kg,2026-08-26,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2026-00866,DNR-0109,Clothes,100529.29,267.5,pieces,2026-08-26,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00790,DNR-0098,Food,110345.2,284.3,kg,2026-08-28,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00910,DNR-0113,Medicines,5037.1,32.3,packs,2026-08-28,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00076,DNR-0013,Money,8358.99,8358.99,INR,2026-08-28,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00751,DNR-0095,Money,13865.03,13865.03,INR,2026-08-29,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00364,DNR-0050,Medicines,12207.25,41.2,packs,2026-08-29,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00955,DNR-0123,Clothes,34210.01,125.2,pieces,2026-09-01,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00824,DNR-0103,Money,12646.61,12646.61,INR,2026-09-02,Card,Completed,Synthetic money contribution
+RCPT-2026-00580,DNR-0075,Money,59467.08,59467.08,INR,2026-09-02,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00236,DNR-0034,Money,8608.61,8608.61,INR,2026-09-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01256,DNR-0153,Money,7402.36,7402.36,INR,2026-09-03,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01214,DNR-0147,Money,19234.69,19234.69,INR,2026-09-04,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01197,DNR-0146,Money,20069.09,20069.09,INR,2026-09-04,UPI,Completed,Synthetic money contribution
+RCPT-2026-01212,DNR-0147,Money,15597.12,15597.12,INR,2026-09-06,Card,Completed,Synthetic money contribution
+RCPT-2026-01229,DNR-0150,Money,47309.2,47309.2,INR,2026-09-06,UPI,Verified,Synthetic money contribution
+RCPT-2026-01198,DNR-0147,Other resources,13315.36,52.7,units,2026-09-06,Bank Transfer,Completed,Synthetic other resources contribution
+RCPT-2026-00601,DNR-0077,Food,9076.12,29.5,kg,2026-09-06,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01041,DNR-0129,Medicines,63821.2,147.7,packs,2026-09-06,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-01225,DNR-0150,Money,36404.39,36404.39,INR,2026-09-07,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2026-00602,DNR-0077,Food,7926.97,20.8,kg,2026-09-08,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00666,DNR-0086,Food,63380.97,212.3,kg,2026-09-11,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-01279,DNR-0155,Money,26823.9,26823.9,INR,2026-09-12,UPI,Completed,Synthetic money contribution
+RCPT-2026-00600,DNR-0076,Money,8221.73,8221.73,INR,2026-09-12,UPI,Completed,Synthetic money contribution
+RCPT-2026-00020,DNR-0005,Money,53390.25,53390.25,INR,2026-09-13,UPI,Completed,Synthetic money contribution
+RCPT-2026-01174,DNR-0144,Money,3196.73,3196.73,INR,2026-09-14,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00703,DNR-0089,Food,7341.12,21.6,kg,2026-09-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00555,DNR-0072,Money,2261.08,2261.08,INR,2026-09-15,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00169,DNR-0027,Educational materials,1783.51,10.5,kits,2026-09-17,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00241,DNR-0035,Money,2214.82,2214.82,INR,2026-09-17,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00775,DNR-0097,Money,5747.32,5747.32,INR,2026-09-17,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00827,DNR-0103,Other resources,12211.47,62.3,units,2026-09-17,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00690,DNR-0088,Educational materials,3155.35,7.3,kits,2026-09-18,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00870,DNR-0109,Clothes,55043.6,200.5,pieces,2026-09-18,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00510,DNR-0068,Other resources,11449.34,29.3,units,2026-09-18,UPI,Completed,Synthetic other resources contribution
+RCPT-2026-01013,DNR-0127,Medicines,13246.79,83.2,packs,2026-09-19,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00454,DNR-0060,Educational materials,86013.83,229.1,kits,2026-09-19,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01203,DNR-0147,Money,16828.49,16828.49,INR,2026-09-19,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00713,DNR-0091,Money,14480.24,14480.24,INR,2026-09-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01310,DNR-0157,Food,8282.05,43.6,kg,2026-09-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00610,DNR-0077,Food,6080.65,15.9,kg,2026-09-20,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00213,DNR-0033,Money,7458.82,7458.82,INR,2026-09-20,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00606,DNR-0077,Food,8066.23,18.9,kg,2026-09-20,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2026-01005,DNR-0127,Food,8257.84,43.8,kg,2026-09-21,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00742,DNR-0094,Food,4015.48,12.5,kg,2026-09-22,Bank Transfer,Verified,Synthetic food contribution
+RCPT-2026-00001,DNR-0001,Food,3899.97,17.3,kg,2026-09-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00386,DNR-0052,Money,75903.48,75903.48,INR,2026-09-23,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00722,DNR-0091,Educational materials,13890.43,81.4,kits,2026-09-24,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01308,DNR-0157,Money,10671.41,10671.41,INR,2026-09-24,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00188,DNR-0028,Food,60088.02,151.8,kg,2026-09-25,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00173,DNR-0027,Educational materials,3412.09,11.7,kits,2026-09-25,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00362,DNR-0050,Medicines,11419.65,77.9,packs,2026-09-25,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00583,DNR-0075,Medicines,60458.87,176.9,packs,2026-09-25,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00440,DNR-0059,Money,10820.44,10820.44,INR,2026-09-26,UPI,Verified,Synthetic money contribution
+RCPT-2026-01242,DNR-0150,Money,28130.61,28130.61,INR,2026-09-26,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00141,DNR-0022,Educational materials,20564.26,57.9,kits,2026-09-27,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00598,DNR-0076,Medicines,12139.28,27.0,packs,2026-09-28,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-01145,DNR-0140,Money,51179.63,51179.63,INR,2026-09-28,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00317,DNR-0044,Food,10404.83,27.2,kg,2026-09-30,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-00755,DNR-0095,Clothes,19827.68,185.5,pieces,2026-10-01,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00854,DNR-0108,Money,16099.69,16099.69,INR,2026-10-01,UPI,Verified,Synthetic money contribution
+RCPT-2026-00403,DNR-0052,Money,138613.17,138613.17,INR,2026-10-02,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00017,DNR-0005,Medicines,54668.91,376.9,packs,2026-10-02,UPI,Completed,Synthetic medicines contribution
+RCPT-2026-00140,DNR-0022,Medicines,14892.57,54.9,packs,2026-10-03,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00040,DNR-0009,Clothes,5369.97,13.8,pieces,2026-10-03,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01012,DNR-0127,Food,9310.63,22.8,kg,2026-10-04,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00667,DNR-0086,Money,73579.08,73579.08,INR,2026-10-05,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01286,DNR-0155,Food,34406.58,202.3,kg,2026-10-07,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00656,DNR-0085,Other resources,103512.39,302.7,units,2026-10-07,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2026-00873,DNR-0109,Clothes,127729.44,1209.5,pieces,2026-10-08,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-01033,DNR-0128,Money,20653.03,20653.03,INR,2026-10-08,Card,Completed,Synthetic money contribution
+RCPT-2026-01029,DNR-0128,Money,13805.59,13805.59,INR,2026-10-08,UPI,Completed,Synthetic money contribution
+RCPT-2026-00926,DNR-0115,Money,19771.65,19771.65,INR,2026-10-08,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00654,DNR-0085,Other resources,134946.39,382.6,units,2026-10-09,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00417,DNR-0057,Money,6491.8,6491.8,INR,2026-10-09,UPI,Completed,Synthetic money contribution
+RCPT-2026-00737,DNR-0094,Food,6917.34,25.5,kg,2026-10-09,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00802,DNR-0099,Money,59885.95,59885.95,INR,2026-10-10,Bank Transfer,Verified,Synthetic money contribution
+RCPT-2026-00637,DNR-0083,Clothes,2844.03,7.1,pieces,2026-10-10,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00388,DNR-0052,Money,116497.52,116497.52,INR,2026-10-10,UPI,Completed,Synthetic money contribution
+RCPT-2026-00793,DNR-0098,Other resources,87299.0,235.6,units,2026-10-13,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00874,DNR-0109,Clothes,150394.92,831.5,pieces,2026-10-15,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00069,DNR-0011,Food,20436.93,86.2,kg,2026-10-15,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01262,DNR-0153,Other resources,6219.7,20.5,units,2026-10-16,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00958,DNR-0123,Food,63457.74,172.4,kg,2026-10-17,UPI,Completed,Synthetic food contribution
+RCPT-2026-00991,DNR-0125,Food,42127.2,102.4,kg,2026-10-19,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00643,DNR-0084,Money,13716.77,13716.77,INR,2026-10-19,UPI,Completed,Synthetic money contribution
+RCPT-2026-00135,DNR-0022,Money,18462.46,18462.46,INR,2026-10-20,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-01113,DNR-0136,Food,94484.65,824.7,kg,2026-10-21,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00356,DNR-0050,Medicines,19748.56,59.4,packs,2026-10-21,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-01189,DNR-0146,Food,28332.85,69.2,kg,2026-10-22,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01254,DNR-0153,Money,10588.19,10588.19,INR,2026-10-22,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00682,DNR-0087,Food,6173.24,24.7,kg,2026-10-22,In-Kind Dropoff,Verified,Synthetic food contribution
+RCPT-2026-00541,DNR-0071,Food,16396.38,106.5,kg,2026-10-24,Bank Transfer,Completed,Synthetic food contribution
+RCPT-2026-01074,DNR-0131,Food,11337.95,123.4,kg,2026-10-24,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01028,DNR-0128,Money,15939.76,15939.76,INR,2026-10-26,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00980,DNR-0125,Food,52505.47,216.5,kg,2026-10-26,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01193,DNR-0146,Money,25094.95,25094.95,INR,2026-10-27,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00800,DNR-0099,Medicines,86812.29,269.1,packs,2026-10-28,UPI,Verified,Synthetic medicines contribution
+RCPT-2026-00354,DNR-0049,Food,6719.71,46.8,kg,2026-10-28,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-01140,DNR-0139,Educational materials,1585.04,8.0,kits,2026-10-29,Bank Transfer,Completed,Synthetic educational materials contribution
+RCPT-2026-00163,DNR-0026,Clothes,8596.42,20.3,pieces,2026-10-29,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-01120,DNR-0136,Clothes,106052.93,342.2,pieces,2026-10-29,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00909,DNR-0113,Medicines,4841.89,25.0,packs,2026-10-30,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00355,DNR-0049,Money,11473.51,11473.51,INR,2026-10-30,Card,Completed,Synthetic money contribution
+RCPT-2026-00445,DNR-0060,Educational materials,112835.03,570.4,kits,2026-10-31,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-01186,DNR-0146,Clothes,21192.54,90.1,pieces,2026-10-31,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00636,DNR-0083,Clothes,4048.58,9.0,pieces,2026-10-31,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00002,DNR-0001,Money,4904.72,4904.72,INR,2026-11-01,Bank Transfer,Pending,Synthetic money contribution
+RCPT-2026-01196,DNR-0146,Money,23449.17,23449.17,INR,2026-11-02,Cheque,Completed,Synthetic money contribution
+RCPT-2026-00544,DNR-0071,Food,24969.73,122.6,kg,2026-11-04,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00836,DNR-0105,Money,3343.51,3343.51,INR,2026-11-04,UPI,Verified,Synthetic money contribution
+RCPT-2026-00130,DNR-0021,Money,10776.18,10776.18,INR,2026-11-06,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00931,DNR-0118,Money,2032.43,2032.43,INR,2026-11-08,UPI,Verified,Synthetic money contribution
+RCPT-2026-00414,DNR-0056,Other resources,2339.33,8.8,units,2026-11-09,In-Kind Dropoff,Verified,Synthetic other resources contribution
+RCPT-2026-00574,DNR-0074,Clothes,11243.34,27.0,pieces,2026-11-09,Bank Transfer,Completed,Synthetic clothes contribution
+RCPT-2026-00725,DNR-0092,Educational materials,7116.0,32.8,kits,2026-11-09,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00203,DNR-0030,Educational materials,3128.09,7.1,kits,2026-11-09,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00029,DNR-0005,Medicines,68276.48,499.9,packs,2026-11-12,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00036,DNR-0007,Medicines,7722.74,32.5,packs,2026-11-12,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00035,DNR-0007,Food,4902.97,27.8,kg,2026-11-12,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00581,DNR-0075,Food,109900.5,251.9,kg,2026-11-13,Bank Transfer,Pending,Synthetic food contribution
+RCPT-2026-01321,DNR-0160,Money,1688.14,1688.14,INR,2026-11-13,Card,Completed,Synthetic money contribution
+RCPT-2026-00026,DNR-0005,Medicines,90589.86,376.0,packs,2026-11-16,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00716,DNR-0091,Clothes,11777.59,33.0,pieces,2026-11-16,In-Kind Dropoff,Pending,Synthetic clothes contribution
+RCPT-2026-00412,DNR-0055,Educational materials,7398.53,17.9,kits,2026-11-17,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2026-01320,DNR-0160,Medicines,2191.26,7.8,packs,2026-11-17,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00930,DNR-0117,Clothes,7322.83,70.9,pieces,2026-11-19,In-Kind Dropoff,Verified,Synthetic clothes contribution
+RCPT-2026-00932,DNR-0118,Medicines,3442.73,13.0,packs,2026-11-19,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00015,DNR-0005,Medicines,106272.36,800.1,packs,2026-11-21,UPI,Completed,Synthetic medicines contribution
+RCPT-2026-01334,DNR-0068,Medicines,247996.79,1240.0,units,2026-11-21,Bank Transfer,Verified,High-value contribution flagged for routine audit review
+RCPT-2026-00204,DNR-0031,Medicines,6897.89,72.0,packs,2026-11-22,In-Kind Dropoff,Verified,Synthetic medicines contribution
+RCPT-2026-00818,DNR-0102,Medicines,2268.01,5.8,packs,2026-11-22,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00311,DNR-0043,Money,3614.76,3614.76,INR,2026-11-22,UPI,Completed,Synthetic money contribution
+RCPT-2026-00707,DNR-0089,Food,14007.78,41.3,kg,2026-11-23,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00287,DNR-0039,Educational materials,20809.13,93.5,kits,2026-11-24,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2026-00205,DNR-0031,Medicines,7694.4,29.5,packs,2026-11-25,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00129,DNR-0021,Educational materials,8624.58,22.6,kits,2026-11-25,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00835,DNR-0105,Educational materials,2336.43,17.9,kits,2026-11-26,In-Kind Dropoff,Completed,Synthetic educational materials contribution
+RCPT-2026-00477,DNR-0064,Clothes,3337.4,7.4,pieces,2026-11-27,Bank Transfer,Verified,Synthetic clothes contribution
+RCPT-2026-00624,DNR-0080,Medicines,6152.39,20.3,packs,2026-11-28,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00154,DNR-0026,Clothes,7045.72,18.2,pieces,2026-11-28,In-Kind Dropoff,Completed,Synthetic clothes contribution
+RCPT-2026-00413,DNR-0056,Other resources,2735.39,6.7,units,2026-11-30,In-Kind Dropoff,Pending,Synthetic other resources contribution
+RCPT-2026-01319,DNR-0159,Money,4037.95,4037.95,INR,2026-11-30,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00014,DNR-0004,Food,5459.77,12.6,kg,2026-12-01,In-Kind Dropoff,Pending,Synthetic food contribution
+RCPT-2026-00862,DNR-0109,Medicines,149827.88,389.0,packs,2026-12-02,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00312,DNR-0043,Money,4670.27,4670.27,INR,2026-12-02,UPI,Completed,Synthetic money contribution
+RCPT-2026-00545,DNR-0071,Food,16782.18,62.3,kg,2026-12-02,In-Kind Dropoff,Completed,Synthetic food contribution
+RCPT-2026-00625,DNR-0080,Medicines,3334.96,16.6,packs,2026-12-03,UPI,Verified,Synthetic medicines contribution
+RCPT-2026-00018,DNR-0005,Medicines,114607.39,304.8,packs,2026-12-03,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00781,DNR-0098,Other resources,132908.61,620.5,units,2026-12-04,In-Kind Dropoff,Completed,Synthetic other resources contribution
+RCPT-2026-00792,DNR-0098,Money,171966.38,171966.38,INR,2026-12-05,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00407,DNR-0053,Medicines,10718.17,31.3,packs,2026-12-05,Bank Transfer,Completed,Synthetic medicines contribution
+RCPT-2026-00328,DNR-0046,Clothes,6244.96,15.9,pieces,2026-12-06,UPI,Completed,Synthetic clothes contribution
+RCPT-2026-00327,DNR-0046,Educational materials,7722.03,37.9,kits,2026-12-07,In-Kind Dropoff,Verified,Synthetic educational materials contribution
+RCPT-2026-00153,DNR-0025,Money,5910.58,5910.58,INR,2026-12-07,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00837,DNR-0106,Money,2796.21,2796.21,INR,2026-12-10,Bank Transfer,Completed,Synthetic money contribution
+RCPT-2026-00037,DNR-0008,Medicines,2918.4,7.4,packs,2026-12-12,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00406,DNR-0053,Medicines,9616.41,40.1,packs,2026-12-13,In-Kind Dropoff,Completed,Synthetic medicines contribution
+RCPT-2026-00838,DNR-0106,Money,4300.28,4300.28,INR,2026-12-14,UPI,Completed,Synthetic money contribution

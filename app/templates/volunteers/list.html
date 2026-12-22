@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Volunteers{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div><h1 class="page-title">Volunteer Management</h1><p class="page-subtitle">Total logged contribution: <strong class="text-cyan">{{ "{:,.1f}".format(total_hours) }} hrs</strong></p></div>
+  <a href="{{ url_for('volunteers.add_volunteer') }}" class="btn-cyan"><i class="fa-solid fa-plus me-1"></i> Register Volunteer</a>
+</div>
+<div class="glass-card mb-3 py-3">
+  <form class="row g-2" method="get">
+    <div class="col-md-7"><input name="q" value="{{ filters.q }}" class="form-control form-control-glass" placeholder="Search name, skills, city..."></div>
+    <div class="col-md-3"><select name="status" class="form-select form-select-glass"><option value="">All Statuses</option><option value="Active" {% if filters.status == 'Active' %}selected{% endif %}>Active</option><option value="On Leave" {% if filters.status == 'On Leave' %}selected{% endif %}>On Leave</option></select></div>
+    <div class="col-md-2"><button class="btn-cyan w-100" type="submit">Filter</button></div>
+  </form>
+</div>
+<div class="glass-card">
+  <div class="table-responsive">
+    <table class="table-glass">
+      <thead><tr><th>Code</th><th>Name</th><th>Skills</th><th>Availability</th><th>City</th><th>Hours</th><th>Attendance</th><th>Status</th></tr></thead>
+      <tbody>
+        {% for v in volunteers %}
+          <tr>
+            <td class="text-cyan small">{{ v.volunteer_code }}</td>
+            <td><a href="{{ url_for('volunteers.detail', vol_id=v.id) }}" class="fw-semibold">{{ v.full_name }}</a></td>
+            <td class="small">{{ v.skills or '-' }}</td>
+            <td>{{ v.availability }}</td>
+            <td>{{ v.city or '-' }}</td>
+            <td class="fw-semibold">{{ "{:.1f}".format(v.total_hours) }}</td>
+            <td>{{ "{:.0f}".format(v.attendance_rate) }}%</td>
+            <td><span class="badge-glass badge-{{ 'success' if v.status == 'Active' else 'warning' }}">{{ v.status }}</span></td>
+          </tr>
+        {% else %}
+          <tr><td colspan="8" class="text-center text-muted-glass py-4">No volunteers registered.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

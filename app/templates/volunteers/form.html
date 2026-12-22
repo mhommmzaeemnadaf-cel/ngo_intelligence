@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if volunteer else 'Register' }} Volunteer{% endblock %}
+{% block content %}
+<div class="page-header"><h1 class="page-title">{{ 'Edit Volunteer' if volunteer else 'Register Volunteer' }}</h1><a href="{{ url_for('volunteers.list_volunteers') }}" class="btn-glass">← Back</a></div>
+<div class="glass-card" style="max-width:700px">
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label-glass">Full Name *</label><input name="full_name" value="{{ volunteer.full_name if volunteer else '' }}" class="form-control form-control-glass" required></div>
+      <div class="col-md-6"><label class="form-label-glass">Email</label><input name="email" type="email" value="{{ volunteer.email if volunteer else '' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-6"><label class="form-label-glass">Phone</label><input name="phone" value="{{ volunteer.phone if volunteer else '' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-6"><label class="form-label-glass">City</label><input name="city" value="{{ volunteer.city if volunteer else '' }}" class="form-control form-control-glass"></div>
+      <div class="col-md-6"><label class="form-label-glass">Skills</label><input name="skills" value="{{ volunteer.skills if volunteer else '' }}" class="form-control form-control-glass" placeholder="Logistics, First Aid, Teaching..."></div>
+      <div class="col-md-3"><label class="form-label-glass">Availability</label><select name="availability" class="form-select form-select-glass">{% for a in ['Weekends','Weekdays','Evenings','Flexible'] %}<option value="{{ a }}" {% if volunteer and volunteer.availability == a %}selected{% endif %}>{{ a }}</option>{% endfor %}</select></div>
+      <div class="col-md-3"><label class="form-label-glass">Status</label><select name="status" class="form-select form-select-glass">{% for s in ['Active','On Leave','Inactive'] %}<option value="{{ s }}" {% if volunteer and volunteer.status == s %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></div>
+    </div>
+    <div class="mt-4 d-flex gap-2"><button class="btn-cyan" type="submit">Save Volunteer</button><a href="{{ url_for('volunteers.list_volunteers') }}" class="btn-glass">Cancel</a></div>
+  </form>
+</div>
+{% endblock %}
